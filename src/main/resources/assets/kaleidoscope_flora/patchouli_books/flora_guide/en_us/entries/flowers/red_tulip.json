@@ -14,7 +14,7 @@
     {
       "type": "patchouli:text",
       "title": "Effect",
-      "text": "20% of your melee damage returns as health.$(br2)$(br2)Vampiric 3:00"
+      "text": "Grants Regeneration when drunk.$(br2)$(br2)Regeneration 3:00"
     },
     {
       "type": "patchouli:crafting",

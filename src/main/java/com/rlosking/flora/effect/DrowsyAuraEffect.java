@@ -1,10 +1,6 @@
 package com.rlosking.flora.effect;
 
-import com.rlosking.flora.FloraConfig;
-import com.rlosking.flora.init.ModEffects;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.config.KSFCommonConfig;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -12,77 +8,64 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.monster.Phantom;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
+/**
+ * 困倦。
+ * <p>
+ * 周期性让附近的敌对生物陷入缓慢，并令幻翼消失。
+ */
 public class DrowsyAuraEffect extends MobEffect {
 
-    private static final int CUP_SECONDS = 180;
+    /** 两次结算之间的间隔（刻）。 */
+    private static final int PULSE_TICKS = 100;
+    /** 单次施加的缓慢时长（刻）。 */
+    private static final int SLOW_TICKS = 120;
 
-    private static final Map<UUID, long[]> LAST_CUP = new HashMap<>();
-
-    private static boolean stacking;
-
-    public DrowsyAuraEffect() {
-        super(MobEffectCategory.BENEFICIAL, 0x9C8FB8);
+    /**
+     * 构造困倦效果。
+     *
+     * @param category 效果类别
+     * @param color    效果颜色
+     */
+    public DrowsyAuraEffect(MobEffectCategory category, int color) {
+        super(category, color);
     }
 
+    /**
+     * 判断本刻是否结算效果。
+     *
+     * @param duration 剩余时长
+     * @param amplifier 效果等级
+     * @return 每 5 秒返回一次 true
+     */
     @Override
     public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
-        return duration % 10 == 0;
+        return duration % PULSE_TICKS == 0;
     }
 
+    /**
+     * 结算一次效果，减速附近的敌对生物并清除幻翼。
+     *
+     * @param entity 持有者
+     * @param amplifier 效果等级
+     * @return 是否继续结算
+     */
     @Override
     public boolean applyEffectTick(LivingEntity entity, int amplifier) {
         if (entity.level().isClientSide) {
             return true;
         }
         Level level = entity.level();
-        double range = 7.0 * FloraConfig.auraRangeMultiplier();
-        for (Monster monster : level.getEntitiesOfClass(Monster.class,
-                entity.getBoundingBox().inflate(range))) {
-            monster.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 30, 2));
-        }
+        double range = 7.0 * KSFCommonConfig.AURA_RANGE_MULTIPLIER.get();
         for (Phantom phantom : level.getEntitiesOfClass(Phantom.class,
                 entity.getBoundingBox().inflate(range))) {
-            if (phantom.getTarget() == entity) {
-                phantom.setTarget(null);
-            }
+            phantom.discard();
+        }
+        for (Monster monster : level.getEntitiesOfClass(Monster.class,
+                entity.getBoundingBox().inflate(range))) {
+            monster.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, SLOW_TICKS, amplifier));
         }
         return true;
-    }
-
-    @Override
-    public void onEffectStarted(LivingEntity entity, int amplifier) {
-        if (entity.level().isClientSide || stacking) {
-            return;
-        }
-        if (!(entity instanceof Player player)) {
-            return;
-        }
-        MobEffectInstance active = player.getEffect(ModEffects.DROWSY);
-        if (active == null) {
-            return;
-        }
-        long now = entity.level().getGameTime();
-        long[] last = LAST_CUP.get(player.getUUID());
-        if (last == null) {
-            LAST_CUP.put(player.getUUID(), new long[] {now, active.getDuration()});
-            return;
-        }
-        long remaining = Math.max(0L, last[1] - (now - last[0]));
-        if (remaining == 0) {
-            LAST_CUP.put(player.getUUID(), new long[] {now, active.getDuration()});
-            return;
-        }
-        int desired = (int) Math.min(remaining + (long) CUP_SECONDS * 20, Integer.MAX_VALUE);
-        stacking = true;
-        try {
-            player.addEffect(new MobEffectInstance(ModEffects.DROWSY, desired,
-                    active.getAmplifier()));
-        } finally {
-            stacking = false;
-        }
-        LAST_CUP.put(player.getUUID(), new long[] {now, desired});
     }
 }

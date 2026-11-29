@@ -1,0 +1,30 @@
+{
+  "parent": "kaleidoscope_flora:full_garden",
+  "criteria": {
+    "bouquet": {
+      "conditions": {
+        "event": "full_bouquet"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.full_bouquet.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.full_bouquet"
+    }
+  },
+  "requirements": [
+    [
+      "bouquet"
+    ]
+  ]
+}

@@ -4,19 +4,11 @@
   "package": "com.rlosking.flora.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "PetalFilmMixin",
-    "AirSwimEntityMixin",
-    "AirSwimFluidMixin",
-    "AirSwimPlayerMixin",
-    "PinJumpMixin",
-    "PinHoldMixin",
-    "ToastedHungerMixin"
+    "PetalFilmMixin"
   ],
   "client": [
-    "client.AirSwimLocalPlayerMixin",
-    "client.DoubleJumpLocalPlayerMixin",
-    "client.CreativeModeInventoryScreenAccessor",
-    "client.CreativeModeInventoryScreenMixin"
+    "client.CreativeSectionButtonsMixin",
+    "client.CreativeModeInventoryScreenInvoker"
   ],
   "injectors": {
     "defaultRequire": 1

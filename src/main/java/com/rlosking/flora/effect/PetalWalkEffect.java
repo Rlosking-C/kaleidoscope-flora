@@ -1,8 +1,6 @@
 package com.rlosking.flora.effect;
 
-import java.util.HashMap;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.event.PlayerEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -14,33 +12,74 @@ import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
-import com.rlosking.flora.event.PlayerEvents;
 
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
+
+/**
+ * 凌波。
+ * <p>
+ * 可以在水面站立与行走，潜行时下潜。
+ */
 public class PetalWalkEffect extends MobEffect {
+
+    /** 落水时的下潜速度。 */
+    public static final double PLUNGE_SPEED = 0.55;
+
+    /** 记录每位玩家上次播放水声的时间戳。 */
     private static final Map<UUID, Long> SPLASH_CLOCK = new HashMap<>();
 
+    /**
+     * 清理指定玩家的溅水记录。
+     *
+     * @param uuid 玩家 UUID
+     */
     public static void clearPlayer(UUID uuid) {
         SPLASH_CLOCK.remove(uuid);
     }
 
-    public static final double PLUNGE_SPEED = 0.55;
-
-    public PetalWalkEffect() {
-        super(MobEffectCategory.BENEFICIAL, 0xEBA2C8);
+    /**
+     * 构造凌波效果。
+     *
+     * @param category 效果类别
+     * @param color    效果颜色
+     */
+    public PetalWalkEffect(MobEffectCategory category, int color) {
+        super(category, color);
     }
 
+    /**
+     * 判断本刻是否结算效果。
+     *
+     * @param duration 剩余时长
+     * @param amplifier 效果等级
+     * @return 始终为 true，即每刻结算
+     */
     @Override
     public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
         return true;
     }
 
+    /**
+     * 每刻结算效果，在水面行走时生成粒子与声音。
+     *
+     * @param entity 持有者
+     * @param amplifier 效果等级
+     * @return 是否继续结算
+     */
     @Override
     public boolean applyEffectTick(LivingEntity entity, int amplifier) {
         Level level = entity.level();
+        BlockPos under = BlockPos.containing(entity.getX(), entity.getY() - 0.15, entity.getZ());
+        if (entity instanceof Player player && player.isShiftKeyDown()
+                && (level.getFluidState(under).is(FluidTags.WATER) || PlayerEvents.isOnPetalFilm(player))) {
+            player.setDeltaMovement(player.getDeltaMovement().x, -PLUNGE_SPEED,
+                    player.getDeltaMovement().z);
+        }
         if (level.isClientSide()) {
             return true;
         }
-        BlockPos under = BlockPos.containing(entity.getX(), entity.getY() - 0.15, entity.getZ());
         if (!entity.onGround() || !level.getFluidState(under).is(FluidTags.WATER)) {
             return true;
         }

@@ -1,0 +1,15 @@
+{
+  "name": "一盘鲜花饼",
+  "category": "kaleidoscope_flora:food",
+  "icon": "kaleidoscope_flora:plate_flower_cake",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_flora:plate_flower_cake",
+      "link_recipe": false,
+      "text": "把鲜花饼放进盘子，最多可放 4 个。$(br2)手持鲜花饼右击放上一个，空手右击取回一个，破坏时整盘掉落。"
+    }
+  ]
+}

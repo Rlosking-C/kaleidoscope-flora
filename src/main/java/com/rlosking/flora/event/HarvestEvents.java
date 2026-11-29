@@ -1,14 +1,11 @@
 package com.rlosking.flora.event;
 
+import com.rlosking.flora.KaleidoscopeFlora;
 import com.rlosking.flora.effect.FlowerPathEffect;
-import com.rlosking.flora.init.FloraAdvancements;
-import com.rlosking.flora.init.ModEffects;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.init.KSFAdvancements;
+import com.rlosking.flora.init.KSFEffects;
+import com.rlosking.flora.init.KSFItemTags;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.protocol.game.ClientboundStopSoundPacket;
@@ -17,10 +14,11 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.ItemEntity;
@@ -29,8 +27,6 @@ import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.level.Level;
-import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CropBlock;
@@ -38,26 +34,60 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 import net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent;
+import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.level.BlockDropsEvent;
-import net.neoforged.neoforge.event.level.BlockEvent;
 import net.neoforged.neoforge.event.level.LevelEvent;
 
-import com.rlosking.flora.KaleidoscopeFlora;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
-import com.rlosking.flora.event.DrinkEvents;
+import java.util.*;
 
-@EventBusSubscriber(modid = KaleidoscopeFlora.MOD_ID)
+/**
+ * 收获事件。
+ * <p>
+ * 处理消化与丰收效果带来的额外掉落、花径方块的掉落抑制，
+ * 以及嗅探者之魂效果下的刷子挖掘与考古战利品。
+ */
+@EventBusSubscriber(modid = KaleidoscopeFlora.MODID)
 public final class HarvestEvents {
 
+    /** 刷子挖掘所需的时长（刻）。 */
+    public static final int BRUSH_DIG_TICKS = 48;
+    /** 丰收效果每级提供的初始充能次数。 */
+    public static final int HARVEST_CHARGES_PER_LEVEL = 10;
+    /** 丰收掉落的最小倍率。 */
+    public static final int HARVEST_MIN_MULTIPLIER = 2;
+    /** 丰收掉落的最大倍率。 */
+    public static final int HARVEST_MAX_MULTIPLIER = 3;
+    /** 嗅探挖掘抽中稀有战利品的概率。 */
+    public static final float SNIFFER_RARE_CHANCE = 0.25F;
+    /** 挖到稀有战利品时消耗的效果时长（刻）。 */
+    public static final int SNIFFER_RARE_COST_TICKS = 10 * 20;
+    /** 挖到普通战利品时消耗的效果时长（刻）。 */
+    public static final int SNIFFER_COMMON_COST_TICKS = 5 * 20;
+
+    /** 玩家当前的刷子挖掘目标位置。 */
+    public static final Map<UUID, BlockPos> BRUSH_TARGET = new HashMap<>();
+    /** 玩家剩余的丰收充能次数。 */
+    public static final Map<UUID, Integer> HARVEST_CHARGES_LEFT = new HashMap<>();
+
+    /** 缓存的苍白苔藓块引用，首次查询后复用。 */
+    static Block paleMossBlock;
+
+    /**
+     * 生物掉落时触发。
+     * <p>
+     * 消化效果下提高堆叠类掉落数量，并有概率将整份掉落翻倍。
+     *
+     * @param event 掉落事件
+     */
     @SubscribeEvent
     public static void onLivingDrops(LivingDropsEvent event) {
         if (!event.isRecentlyHit()
                 || !(event.getSource().getEntity() instanceof Player player)
-                || !player.hasEffect(ModEffects.DIGESTION)) {
+                || !player.hasEffect(KSFEffects.DIGESTION)) {
             return;
         }
         for (ItemEntity drop : event.getDrops()) {
@@ -77,34 +107,32 @@ public final class HarvestEvents {
             }
         }
         if (multiplier > 1 && player instanceof ServerPlayer urnBearer) {
-            FloraAdvancements.urnDoubleDrop(urnBearer);
+            KSFAdvancements.urnDoubleDrop(urnBearer);
         }
     }
 
+    /**
+     * 方块掉落时触发。
+     * <p>
+     * 丰收效果收获成熟作物时额外复制掉落，并按次数消耗充能。
+     *
+     * @param event 方块掉落事件
+     */
     @SubscribeEvent
     public static void onBlockDrops(BlockDropsEvent event) {
         BlockState state = event.getState();
         if (!(state.getBlock() instanceof CropBlock crop) || !crop.isMaxAge(state)) {
             return;
         }
-        if (!(event.getBreaker() instanceof Player breaker) || !breaker.hasEffect(ModEffects.HARVEST)) {
+        if (!(event.getBreaker() instanceof Player breaker) || !breaker.hasEffect(KSFEffects.HARVEST)) {
             return;
         }
         UUID uuid = breaker.getUUID();
-        if (chargeHarvestOnce(breaker)) {
-            int left = HARVEST_CHARGES_LEFT.getOrDefault(uuid, HARVEST_CHARGES);
-            if (left <= 0) {
-                HARVEST_CHARGES_LEFT.remove(uuid);
-                breaker.removeEffect(ModEffects.HARVEST);
-                return;
-            }
-            left--;
-            if (left <= 0) {
-                HARVEST_CHARGES_LEFT.remove(uuid);
-                breaker.removeEffect(ModEffects.HARVEST);
-            } else {
-                HARVEST_CHARGES_LEFT.put(uuid, left);
-            }
+        int left = HARVEST_CHARGES_LEFT.getOrDefault(uuid, harvestCharges(breaker));
+        if (left <= 0) {
+            HARVEST_CHARGES_LEFT.remove(uuid);
+            breaker.removeEffect(KSFEffects.HARVEST);
+            return;
         }
         int multiplier = HARVEST_MIN_MULTIPLIER
                 + breaker.getRandom().nextInt(HARVEST_MAX_MULTIPLIER - HARVEST_MIN_MULTIPLIER + 1);
@@ -117,32 +145,82 @@ public final class HarvestEvents {
                 event.getLevel().addFreshEntity(copy);
             }
         }
+        left--;
+        if (left <= 0) {
+            HARVEST_CHARGES_LEFT.remove(uuid);
+            breaker.removeEffect(KSFEffects.HARVEST);
+        } else {
+            HARVEST_CHARGES_LEFT.put(uuid, left);
+        }
     }
 
+    /**
+     * 效果添加时触发，为丰收效果初始化充能次数。
+     *
+     * @param event 效果添加事件
+     */
     @SubscribeEvent
-    public static void onFarmlandTrample(BlockEvent.FarmlandTrampleEvent event) {
-        if (event.getEntity() instanceof LivingEntity walker && walker.hasEffect(ModEffects.HARVEST)) {
-            event.setCanceled(true);
+    public static void onEffectAdded(MobEffectEvent.Added event) {
+        MobEffectInstance instance = event.getEffectInstance();
+        if (!instance.is(KSFEffects.HARVEST)) {
+            return;
+        }
+        HARVEST_CHARGES_LEFT.put(event.getEntity().getUUID(),
+                HARVEST_CHARGES_PER_LEVEL * (instance.getAmplifier() + 1));
+    }
+
+    /**
+     * 效果被移除时触发，清理丰收效果的充能记录。
+     *
+     * @param event 效果移除事件
+     */
+    @SubscribeEvent
+    public static void onEffectRemoved(MobEffectEvent.Remove event) {
+        MobEffectInstance instance = event.getEffectInstance();
+        if (instance != null && instance.is(KSFEffects.HARVEST)) {
+            HARVEST_CHARGES_LEFT.remove(event.getEntity().getUUID());
         }
     }
 
-    private static boolean chargeHarvestOnce(Player player) {
-        int now = player.tickCount;
-        Integer last = HARVEST_CHARGED_TICK.get(player.getUUID());
-        if (last != null && last == now) {
-            return false;
+    /**
+     * 效果到期时触发，清理丰收效果的充能记录。
+     *
+     * @param event 效果到期事件
+     */
+    @SubscribeEvent
+    public static void onEffectExpired(MobEffectEvent.Expired event) {
+        MobEffectInstance instance = event.getEffectInstance();
+        if (instance != null && instance.is(KSFEffects.HARVEST)) {
+            HARVEST_CHARGES_LEFT.remove(event.getEntity().getUUID());
         }
-        HARVEST_CHARGED_TICK.put(player.getUUID(), now);
-        return true;
     }
 
+    /**
+     * 计算丰收效果当前的充能次数。
+     *
+     * @param entity 持有者
+     * @return 按效果等级计算的剩余次数
+     */
+    private static int harvestCharges(LivingEntity entity) {
+        MobEffectInstance instance = entity.getEffect(KSFEffects.HARVEST);
+        int amplifier = instance == null ? 0 : instance.getAmplifier();
+        return HARVEST_CHARGES_PER_LEVEL * (amplifier + 1);
+    }
+
+    /**
+     * 花径方块产生掉落时触发。
+     * <p>
+     * 取消花径方块的掉落并停止追踪，避免花开随行效果刷取野花。
+     *
+     * @param event 方块掉落事件
+     */
     @SubscribeEvent
     public static void onWalkFlowerDrops(BlockDropsEvent event) {
         BlockPos pos = event.getPos();
         boolean trail = FlowerPathEffect.isTrailBlock(event.getLevel(), pos);
         if (!trail) {
             if (!(event.getBreaker() instanceof Player breaker)
-                    || !breaker.hasEffect(ModEffects.FLOWER_PATH)
+                    || !breaker.hasEffect(KSFEffects.FLOWER_PATH)
                     || FlowerPathEffect.isSheetItem(breaker.getMainHandItem())) {
                 return;
             }
@@ -156,6 +234,13 @@ public final class HarvestEvents {
         event.setDroppedExperience(0);
     }
 
+    /**
+     * 维度卸载时触发。
+     * <p>
+     * 清理该维度的花径追踪数据。
+     *
+     * @param event 维度卸载事件
+     */
     @SubscribeEvent
     public static void onLevelUnload(LevelEvent.Unload event) {
         if (event.getLevel() instanceof ServerLevel server) {
@@ -163,12 +248,19 @@ public final class HarvestEvents {
         }
     }
 
+    /**
+     * 开始使用物品时触发。
+     * <p>
+     * 嗅探者之魂效果下瞄准可挖掘地面时进入刷子挖掘会话。
+     *
+     * @param event 物品使用开始事件
+     */
     @SubscribeEvent
     public static void onBrushUseStart(LivingEntityUseItemEvent.Start event) {
         if (!(event.getEntity() instanceof Player player)
                 || event.getHand() != InteractionHand.MAIN_HAND
                 || !event.getItem().is(Items.BRUSH)
-                || !player.hasEffect(ModEffects.SNIFFER_SOUL)) {
+                || !player.hasEffect(KSFEffects.SNIFFER_SOUL)) {
             return;
         }
         HitResult hit = brushAim(player);
@@ -189,6 +281,13 @@ public final class HarvestEvents {
         event.setDuration(BRUSH_DIG_TICKS);
     }
 
+    /**
+     * 使用物品每 tick 触发。
+     * <p>
+     * 校验挖掘条件，失效时中断刷子挖掘会话。
+     *
+     * @param event 物品使用 tick 事件
+     */
     @SubscribeEvent
     public static void onBrushUseTick(LivingEntityUseItemEvent.Tick event) {
         ServerPlayer player = digSessionPlayer(event);
@@ -197,7 +296,7 @@ public final class HarvestEvents {
         }
         UUID uuid = player.getUUID();
         HitResult hit = brushAim(player);
-        if (!player.hasEffect(ModEffects.SNIFFER_SOUL)
+        if (!player.hasEffect(KSFEffects.SNIFFER_SOUL)
                 || !player.getMainHandItem().is(Items.BRUSH)
                 || hit.getType() != HitResult.Type.BLOCK
                 || !(hit instanceof BlockHitResult blockHit)
@@ -209,6 +308,13 @@ public final class HarvestEvents {
         BRUSH_TARGET.put(uuid, blockHit.getBlockPos());
     }
 
+    /**
+     * 完成使用物品时触发。
+     * <p>
+     * 消耗刷子耐久、播放特效并发放一次考古战利品。
+     *
+     * @param event 物品使用完成事件
+     */
     @SubscribeEvent
     public static void onBrushUseFinish(LivingEntityUseItemEvent.Finish event) {
         ServerPlayer player = digSessionPlayer(event);
@@ -233,9 +339,16 @@ public final class HarvestEvents {
             itemEntity.setDefaultPickUpDelay();
             server.addFreshEntity(itemEntity);
         }
-        DrinkEvents.shortenEffect(player, ModEffects.SNIFFER_SOUL, loot.costTicks());
+        DrinkEvents.shortenEffect(player, KSFEffects.SNIFFER_SOUL, loot.costTicks());
     }
 
+    /**
+     * 中断使用物品时触发。
+     * <p>
+     * 清理未完成的刷子挖掘会话。
+     *
+     * @param event 物品使用中断事件
+     */
     @SubscribeEvent
     public static void onBrushUseStop(LivingEntityUseItemEvent.Stop event) {
         ServerPlayer player = digSessionPlayer(event);
@@ -244,11 +357,23 @@ public final class HarvestEvents {
         }
     }
 
+    /**
+     * 获取玩家视线前方的命中结果。
+     *
+     * @param player 玩家
+     * @return 命中结果
+     */
     public static HitResult brushAim(Player player) {
         return ProjectileUtil.getHitResultOnViewVector(
                 player, e -> !e.isSpectator() && e.isPickable(), player.blockInteractionRange());
     }
 
+    /**
+     * 若事件属于有效的刷子挖掘会话，则返回对应的服务端玩家。
+     *
+     * @param event 物品使用事件
+     * @return 会话玩家，否则返回 null
+     */
     public static ServerPlayer digSessionPlayer(LivingEntityUseItemEvent event) {
         if (event.getEntity().level().isClientSide()
                 || !(event.getEntity() instanceof ServerPlayer player)
@@ -259,6 +384,12 @@ public final class HarvestEvents {
         return player;
     }
 
+    /**
+     * 结束刷子挖掘会话，并向周围玩家停止嗅探音效。
+     *
+     * @param player 服务端玩家
+     * @param completed 是否为正常完成
+     */
     public static void clearBrushSession(ServerPlayer player, boolean completed) {
         UUID uuid = player.getUUID();
         BlockPos pos = BRUSH_TARGET.remove(uuid);
@@ -277,6 +408,12 @@ public final class HarvestEvents {
         }
     }
 
+    /**
+     * 判断方块是否可作为嗅探挖掘地面。
+     *
+     * @param state 方块状态
+     * @return 是否为可挖掘地面
+     */
     public static boolean isSnifferGround(BlockState state) {
         if (state.is(Blocks.SUSPICIOUS_SAND) || state.is(Blocks.SUSPICIOUS_GRAVEL)) {
             return false;
@@ -296,113 +433,96 @@ public final class HarvestEvents {
         return state.is(paleMossBlock);
     }
 
-    public static SherdPool sherdPoolAt(ServerLevel level, BlockPos pos) {
-        if (level.dimension() != Level.OVERWORLD) {
-            return SherdPool.TEMPERATE;
-        }
-        Holder<Biome> biome = level.getBiome(pos);
-        boolean cold = biome.value().getBaseTemperature() < 0.2F;
-        if (biome.is(BiomeTags.IS_BADLANDS)
-                || !biome.value().hasPrecipitation()) {
-            return SherdPool.DESERT;
-        }
-        if (biome.is(BiomeTags.IS_OCEAN) || biome.is(BiomeTags.IS_BEACH)) {
-            return cold ? SherdPool.COLD : SherdPool.WARM_OCEAN;
-        }
-        return cold ? SherdPool.COLD : SherdPool.TEMPERATE;
-    }
-
+    /**
+     * 生成嗅探兽挖掘战利品。
+     * <p>
+     * 先按稀有概率决定是否走稀有池：稀有池从稀有战利品标签中抽取，
+     * 并额外包含稀有纹饰标签池；普通池从普通战利品标签中抽取，
+     * 并额外包含普通陶片与染料标签池。返回抽取结果与对应的消耗刻数。
+     *
+     * @param level  服务端世界
+     * @param pos    方块位置
+     * @param random 随机源
+     * @return 挖掘结果
+     */
     public static SnifferDig rollSnifferLoot(ServerLevel level, BlockPos pos, RandomSource random) {
-        int roll = random.nextInt(120);
-        if (roll < 30) {
-            return new SnifferDig(new ItemStack(Items.TORCHFLOWER_SEEDS), 20 * 20);
+        boolean rare = random.nextFloat() < SNIFFER_RARE_CHANCE;
+        ItemStack stack;
+        if (rare) {
+            stack = rollFromPools(KSFItemTags.SNIFFER_RARE_LOOT,
+                    List.of(KSFItemTags.SNIFFER_RARE_TRIMS), random);
+        } else {
+            stack = rollFromPools(KSFItemTags.SNIFFER_COMMON_LOOT,
+                    List.of(KSFItemTags.SNIFFER_COMMON_SHERDS, KSFItemTags.SNIFFER_COMMON_DYES), random);
         }
-        if (roll < 42) {
-            return new SnifferDig(new ItemStack(Items.PITCHER_POD), 20 * 20);
-        }
-        if (roll < 58) {
-            return new SnifferDig(new ItemStack(Items.COAL), 8 * 20);
-        }
-        if (roll < 72) {
-            return new SnifferDig(new ItemStack(Items.IRON_NUGGET, 2), 8 * 20);
-        }
-        if (roll < 80) {
-            return new SnifferDig(new ItemStack(Items.GOLD_NUGGET, 2), 15 * 20);
-        }
-        if (roll < 88) {
-            return new SnifferDig(new ItemStack(Items.BONE), 10 * 20);
-        }
-        if (roll < 100) {
-            return new SnifferDig(new ItemStack(Items.BONE_MEAL, 2), 5 * 20);
-        }
-        if (roll < 110) {
-            Item[] sherds = sherdPoolAt(level, pos).sherds;
-            return new SnifferDig(new ItemStack(sherds[random.nextInt(sherds.length)]), 15 * 20);
-        }
-        if (roll < 118) {
-            ItemStack seeds = rollAncientSeed(random);
-            return seeds.isEmpty()
-                    ? new SnifferDig(new ItemStack(Items.COAL), 8 * 20)
-                    : new SnifferDig(seeds, 25 * 20);
-        }
-        return new SnifferDig(new ItemStack(Items.SNIFFER_EGG), 60 * 20);
+        return new SnifferDig(stack, rare ? SNIFFER_RARE_COST_TICKS : SNIFFER_COMMON_COST_TICKS);
     }
 
-    public static ItemStack rollAncientSeed(RandomSource random) {
-        Item item = BuiltInRegistries.ITEM.get(ANCIENT_SEED_IDS[random.nextInt(ANCIENT_SEED_IDS.length)]);
-        return item == Items.AIR ? ItemStack.EMPTY : new ItemStack(item);
+    /**
+     * 从物品标签与若干个随机池标签中抽取一个战利品。
+     * <p>
+     * 物品标签里的每个物品各占一份权重；每个随机池整体只占一份权重，
+     * 命中后再从该池里随机取一个物品。
+     *
+     * @param itemTag 物品标签
+     * @param poolTags 随机池标签
+     * @param random 随机源
+     * @return 抽中的物品堆，标签全为空时返回空堆
+     */
+    private static ItemStack rollFromPools(TagKey<Item> itemTag, List<TagKey<Item>> poolTags, RandomSource random) {
+        List<Item> items = tagItems(itemTag);
+        List<List<Item>> pools = new ArrayList<>();
+        for (TagKey<Item> tag : poolTags) {
+            List<Item> pool = tagItems(tag);
+            if (!pool.isEmpty()) {
+                pools.add(pool);
+            }
+        }
+        int total = items.size() + pools.size();
+        if (total == 0) {
+            return ItemStack.EMPTY;
+        }
+        int pick = random.nextInt(total);
+        if (pick < items.size()) {
+            return new ItemStack(items.get(pick));
+        }
+        List<Item> pool = pools.get(pick - items.size());
+        return new ItemStack(pool.get(random.nextInt(pool.size())));
     }
 
-    public static final Map<UUID, BlockPos> BRUSH_TARGET = new HashMap<>();
+    /**
+     * 读取物品标签的全部内容。
+     *
+     * @param tag 物品标签
+     * @return 标签内的物品列表，标签不存在时返回空列表
+     */
+    private static List<Item> tagItems(TagKey<Item> tag) {
+        return BuiltInRegistries.ITEM.getTag(tag)
+                .map(named -> named.stream().map(holder -> holder.value()).toList())
+                .orElse(List.of());
+    }
 
-    public static final int BRUSH_DIG_TICKS = 48;
-
-    public static final Map<UUID, Integer> HARVEST_CHARGES_LEFT = new HashMap<>();
-    public static final Map<UUID, Integer> HARVEST_CHARGED_TICK = new HashMap<>();
-
-    public static final int HARVEST_CHARGES = 20;
-
-    public static final int HARVEST_MIN_MULTIPLIER = 2;
-
-    public static final int HARVEST_MAX_MULTIPLIER = 3;
-
-    public static final ResourceLocation[] ANCIENT_SEED_IDS = {
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "alfalfa_seeds"),
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "gelpitaya_seeds"),
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "himekaido_seed"),
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "kwat_wheat_seeds"),
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "sextlotus_seeds"),
-            ResourceLocation.fromNamespaceAndPath("immortalers_delight", "warped_laurel_seeds")};
-
+    /**
+     * 玩家退出时触发。
+     * <p>
+     * 清理该玩家的丰收与刷子挖掘状态。
+     *
+     * @param event 退出事件
+     */
     @SubscribeEvent
     public static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
         UUID uuid = event.getEntity().getUUID();
         HARVEST_CHARGES_LEFT.remove(uuid);
-        HARVEST_CHARGED_TICK.remove(uuid);
         clearBrushSession((ServerPlayer) event.getEntity(), false);
     }
 
+    /**
+     * 嗅探挖掘结果。
+     * <p>
+     * 记录一次刷子挖掘的掉落物与需要消耗的效果时长。
+     */
     record SnifferDig(ItemStack stack, int costTicks) {
     }
-
-    enum SherdPool {
-        DESERT(Items.ARCHER_POTTERY_SHERD, Items.MINER_POTTERY_SHERD, Items.PRIZE_POTTERY_SHERD,
-                Items.SKULL_POTTERY_SHERD, Items.ARMS_UP_POTTERY_SHERD, Items.BREWER_POTTERY_SHERD),
-        WARM_OCEAN(Items.ANGLER_POTTERY_SHERD, Items.SHELTER_POTTERY_SHERD, Items.SNORT_POTTERY_SHERD),
-        COLD(Items.BLADE_POTTERY_SHERD, Items.EXPLORER_POTTERY_SHERD, Items.MOURNER_POTTERY_SHERD,
-                Items.PLENTY_POTTERY_SHERD),
-        TEMPERATE(Items.BURN_POTTERY_SHERD, Items.DANGER_POTTERY_SHERD, Items.FRIEND_POTTERY_SHERD,
-                Items.HEART_POTTERY_SHERD, Items.HEARTBREAK_POTTERY_SHERD, Items.HOWL_POTTERY_SHERD,
-                Items.SHEAF_POTTERY_SHERD);
-
-        final Item[] sherds;
-
-        SherdPool(Item... sherds) {
-            this.sherds = sherds;
-        }
-    }
-
-    static Block paleMossBlock;
 
     private HarvestEvents() {
     }

@@ -1,5 +1,4 @@
 modLoader = "javafml"
-
 loaderVersion = "[4,)"
 license = "MIT"
 
@@ -9,14 +8,18 @@ modId = "kaleidoscope_flora"
 version = "${file.jarVersion}"
 displayName = "Kaleidoscope Flora"
 authors = "Rlosking, jiasudu"
-
 credits = "Programming: Rlosking, jiasudu. Art: Rlosking."
-
 logoFile = "logo.png"
 description = '''
 Brew vanilla flowers into signature teas, each with its own dedicated
 effects. An addon for Kaleidoscope Cookery.
 '''
+
+[[mixins]]
+config = "kaleidoscope_flora.mixins.json"
+
+[modproperties.kaleidoscope_flora]
+"yumi:entrypoints" = { "lambdynlights:initializer" = "com.rlosking.flora.client.compat.dynamic_lights.FloraDynamicLightsInitializer" }
 
 [[dependencies.kaleidoscope_flora]]
     modId = "neoforge"
@@ -35,7 +38,7 @@ effects. An addon for Kaleidoscope Cookery.
 [[dependencies.kaleidoscope_flora]]
     modId = "kaleidoscope_cookery"
     type = "required"
-    versionRange = "[1.5.0,1.7)"
+    versionRange = "[1.7.0,)"
     ordering = "AFTER"
     side = "BOTH"
 
@@ -46,15 +49,9 @@ effects. An addon for Kaleidoscope Cookery.
     ordering = "NONE"
     side = "BOTH"
 
-[[mixins]]
-config = "kaleidoscope_flora.mixins.json"
-
-[modproperties.kaleidoscope_flora]
-"yumi:entrypoints" = { "lambdynlights:initializer" = "com.rlosking.flora.client.FloraDynamicLightsInitializer" }
-
 [[dependencies.kaleidoscope_flora]]
-modId = "vanillabackport"
-type = "optional"
-versionRange = "[1.1.7,)"
-ordering = "NONE"
-side = "BOTH"
+    modId = "vanillabackport"
+    type = "optional"
+    versionRange = "[1.1.7,)"
+    ordering = "NONE"
+    side = "BOTH"

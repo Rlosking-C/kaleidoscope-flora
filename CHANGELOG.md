@@ -11,6 +11,12 @@ All notable changes to this project are documented in this file.
 > detail. Earlier versions are still thin and should be filled in from the
 > release notes as they are found.
 
+## 1.0.0
+
+### 变更
+
+- 重构模组
+
 ## 0.3.4
 
 ### Changed

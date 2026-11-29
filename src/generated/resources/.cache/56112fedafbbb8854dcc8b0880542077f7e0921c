@@ -1,0 +1,9 @@
+// 1.21.1	2026-11-29T15:26:48.9116444	Tags for minecraft:item mod id kaleidoscope_flora
+a53b9a7b1a54884b235e1670855ef76dd2546da8 data/kaleidoscope_flora/tags/item/cake_flowers.json
+d1fcdf09f64e1cc5ae450eee2e99a1c9a604b65f data/kaleidoscope_flora/tags/item/cake_flowers_single.json
+e483af83bbad38a72287866a3161b87443e71b81 data/kaleidoscope_flora/tags/item/cake_flowers_tall.json
+4ce44c6fc029a87b377f0223f8309a779826ad87 data/kaleidoscope_flora/tags/item/sniffer_common_dyes.json
+79b92dc1dd152c301aeddca27f0e376aac74c8fd data/kaleidoscope_flora/tags/item/sniffer_common_loot.json
+10f2167f7a9472e5df6870bad71b95869fc64b9a data/kaleidoscope_flora/tags/item/sniffer_common_sherds.json
+730657d21d52f07db7e3d3e7618baadb0555369a data/kaleidoscope_flora/tags/item/sniffer_rare_loot.json
+e24164ccc63f3b1a5dba50e371117cdaffcb760e data/kaleidoscope_flora/tags/item/sniffer_rare_trims.json

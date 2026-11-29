@@ -14,7 +14,7 @@
     {
       "type": "patchouli:text",
       "title": "效果",
-      "text": "期间进食恢复 +20%，饱腹时获得急迫。$(br2)$(br2)味觉绽放 5:00"
+      "text": "饮用后获得饱和效果。$(br2)$(br2)饱和 5:00"
     },
     {
       "type": "patchouli:crafting",

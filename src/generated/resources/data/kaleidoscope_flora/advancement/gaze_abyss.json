@@ -1,0 +1,30 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "pinned": {
+      "conditions": {
+        "event": "gaze_abyss"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.gaze_abyss.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.gaze_abyss"
+    }
+  },
+  "requirements": [
+    [
+      "pinned"
+    ]
+  ]
+}

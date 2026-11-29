@@ -1,0 +1,30 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "falling_sip": {
+      "conditions": {
+        "event": "wind_play"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.wind_play.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.wind_play"
+    }
+  },
+  "requirements": [
+    [
+      "falling_sip"
+    ]
+  ]
+}

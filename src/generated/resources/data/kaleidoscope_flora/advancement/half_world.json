@@ -1,0 +1,28 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "nine_cups": {
+      "conditions": {
+        "count": 9
+      },
+      "trigger": "kaleidoscope_flora:drinks_tasted"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.half_world.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "kaleidoscope_flora:may_kiss"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.half_world"
+    }
+  },
+  "requirements": [
+    [
+      "nine_cups"
+    ]
+  ]
+}

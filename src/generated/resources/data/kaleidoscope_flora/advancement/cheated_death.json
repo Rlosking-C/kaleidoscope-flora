@@ -1,0 +1,30 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "survived": {
+      "conditions": {
+        "event": "cheated_death"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.cheated_death.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.cheated_death"
+    }
+  },
+  "requirements": [
+    [
+      "survived"
+    ]
+  ]
+}

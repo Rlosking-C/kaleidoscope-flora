@@ -1,11 +1,8 @@
 package com.rlosking.flora.event;
 
-import com.rlosking.flora.FloraConfig;
-import com.rlosking.flora.init.FloraAdvancements;
-import com.rlosking.flora.init.ModEffects;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.KaleidoscopeFlora;
+import com.rlosking.flora.init.KSFAdvancements;
+import com.rlosking.flora.init.KSFEffects;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -20,23 +17,50 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
-
-import com.rlosking.flora.KaleidoscopeFlora;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
-import com.rlosking.flora.event.DrinkEvents;
 
-@EventBusSubscriber(modid = KaleidoscopeFlora.MOD_ID)
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
+
+/**
+ * 战斗事件。
+ * <p>
+ * 处理受击时的回响免死、温暖免伤、落英格挡与香吻毒雾，
+ * 以及攻击结算中的吸血、辛焰与荆棘反伤。
+ */
+@EventBusSubscriber(modid = KaleidoscopeFlora.MODID)
 public final class CombatEvents {
 
+    /** 香吻毒雾的冷却时长（刻）。 */
+    public static final int KISS_COOLDOWN_TICKS = 100;
+    /** 落英格挡一次所消耗的效果时长（刻）。 */
+    public static final int PETAL_VEIL_BLOCK_COST_TICKS = 200;
+    /** 落英格挡的冷却时长（刻）。 */
+    public static final int PETAL_VEIL_COOLDOWN_TICKS = 10;
+    /** 回响救援后增益的持续时长（刻）。 */
+    public static final int ECHO_BUFF_TICKS = 240;
+
+    /** 玩家香吻效果毒雾的冷却记录。 */
+    public static final Map<UUID, Long> KISS_COOLDOWN = new HashMap<>();
+    /** 玩家落英格挡的冷却截止时刻。 */
+    public static final Map<UUID, Long> PETAL_VEIL_COOLDOWN_UNTIL = new HashMap<>();
+
+    /**
+     * 生物即将受到伤害时触发。
+     * <p>
+     * 依次处理回响免死、温暖免疫冰冻与火焰、落英格挡弹射物以及香吻的毒雾反击。
+     *
+     * @param event 受击事件
+     */
     @SubscribeEvent
     public static void onIncomingDamage(LivingIncomingDamageEvent event) {
         LivingEntity target = event.getEntity();
 
-        if (target.hasEffect(ModEffects.ECHO)
+        if (target.hasEffect(KSFEffects.ECHO)
                 && event.getAmount() >= target.getHealth() + target.getAbsorptionAmount()
                 && target.level() instanceof ServerLevel server) {
             event.setCanceled(true);
@@ -54,22 +78,20 @@ public final class CombatEvents {
             return;
         }
 
-        if (target.hasEffect(ModEffects.PETAL_VEIL)
+        if (target.hasEffect(KSFEffects.PETAL_VEIL)
                 && event.getSource().getDirectEntity() instanceof Projectile projectile) {
             long now = target.level().getGameTime();
             Long nextAllowed = PETAL_VEIL_COOLDOWN_UNTIL.get(target.getUUID());
             if (nextAllowed != null && now < nextAllowed) {
-                event.setCanceled(true);
-                projectile.discard();
                 return;
             }
             PETAL_VEIL_COOLDOWN_UNTIL.put(target.getUUID(), now + PETAL_VEIL_COOLDOWN_TICKS);
             event.setCanceled(true);
             projectile.discard();
             if (target instanceof ServerPlayer veiled) {
-                FloraAdvancements.petalVeilBlock(veiled);
+                KSFAdvancements.petalVeilBlock(veiled);
             }
-            DrinkEvents.shortenEffect(target, ModEffects.PETAL_VEIL, PETAL_VEIL_BLOCK_COST_TICKS);
+            DrinkEvents.shortenEffect(target, KSFEffects.PETAL_VEIL, PETAL_VEIL_BLOCK_COST_TICKS);
             if (target.level() instanceof ServerLevel server) {
                 server.sendParticles(ParticleTypes.CHERRY_LEAVES,
                         target.getX(), target.getY() + 1.0, target.getZ(), 25, 0.5, 0.8, 0.5, 0.1);
@@ -79,7 +101,8 @@ public final class CombatEvents {
             return;
         }
 
-        if (target.hasEffect(ModEffects.KISS)) {
+        if (target.hasEffect(KSFEffects.KISS)
+                && event.getSource().getEntity() instanceof LivingEntity) {
             long now = target.level().getGameTime();
             Long last = KISS_COOLDOWN.get(target.getUUID());
             if (last == null || now - last >= KISS_COOLDOWN_TICKS) {
@@ -98,6 +121,13 @@ public final class CombatEvents {
         }
     }
 
+    /**
+     * 伤害结算前触发。
+     * <p>
+     * 处理攻击者的辛焰与受击者的荆棘反伤。
+     *
+     * @param event 伤害事件
+     */
     @SubscribeEvent
     public static void onLivingDamagePre(LivingDamageEvent.Pre event) {
         LivingEntity victim = event.getEntity();
@@ -107,40 +137,32 @@ public final class CombatEvents {
         }
         LivingEntity attacker = event.getSource().getEntity() instanceof LivingEntity a ? a : null;
 
-        if (attacker != null && attacker.hasEffect(ModEffects.VAMPIRIC)) {
-            attacker.heal(damage * (float) (FloraConfig.vampiricHealPercent() / 100.0));
-        }
-
-        if (attacker != null && attacker.hasEffect(ModEffects.FIREBRAND)) {
+        if (attacker != null && attacker.hasEffect(KSFEffects.FIREBRAND)
+                && event.getSource().getDirectEntity() instanceof LivingEntity) {
             victim.igniteForSeconds(6);
         }
 
-        if (victim.hasEffect(ModEffects.THORNS) && attacker != null && attacker != victim) {
+        if (victim.hasEffect(KSFEffects.THORNS) && attacker != null && attacker != victim) {
             float roll = victim.getRandom().nextFloat();
             float share = roll < 0.05f ? 2.0f : roll < 0.30f ? 1.0f : 0.5f;
             attacker.hurt(victim.damageSources().thorns(victim), damage * share);
             attacker.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0));
         }
-
-        Long graceUntil = ECHO_GRACE_UNTIL.get(victim.getUUID());
-        if (graceUntil != null) {
-            if (victim.level().getGameTime() > graceUntil) {
-                ECHO_GRACE_UNTIL.remove(victim.getUUID());
-            } else {
-                float floor = Math.min(2.0f, victim.getMaxHealth());
-                if (event.getNewDamage() > victim.getHealth() - floor) {
-                    event.setNewDamage(Math.max(0.0f, victim.getHealth() - floor));
-                }
-            }
-        }
     }
 
+    /**
+     * 执行回响免死。
+     * <p>
+     * 移除回响效果，将目标传送至安全位置，恢复少量生命并给予保护增益。
+     *
+     * @param server 服务端世界
+     * @param target 被救下的生物
+     */
     public static void performEchoRescue(ServerLevel server, LivingEntity target) {
-        target.removeEffect(ModEffects.ECHO);
-        ECHO_GRACE_UNTIL.put(target.getUUID(), server.getGameTime() + ECHO_GRACE_TICKS);
+        target.removeEffect(KSFEffects.ECHO);
 
         if (target instanceof ServerPlayer rescued) {
-            FloraAdvancements.award(rescued, FloraAdvancements.EVENT_CHEATED_DEATH);
+            KSFAdvancements.award(rescued, KSFAdvancements.EVENT_CHEATED_DEATH);
         }
 
         double fromX = target.getX();
@@ -164,12 +186,20 @@ public final class CombatEvents {
         }
 
         target.setHealth(Math.min(2.0f, target.getMaxHealth()));
-        target.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, ECHO_GRACE_TICKS, 0));
-        target.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, ECHO_GRACE_TICKS, 4));
-        target.addEffect(new MobEffectInstance(MobEffects.JUMP, ECHO_GRACE_TICKS, 4));
-        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ECHO_GRACE_TICKS, 4));
+        target.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, ECHO_BUFF_TICKS, 0));
+        target.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, ECHO_BUFF_TICKS, 4));
+        target.addEffect(new MobEffectInstance(MobEffects.JUMP, ECHO_BUFF_TICKS, 4));
+        target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ECHO_BUFF_TICKS, 4));
     }
 
+    /**
+     * 在生物附近随机寻找可站立的安全位置。
+     *
+     * @param level 服务端世界
+     * @param entity 目标实体
+     * @param random 随机源
+     * @return 安全位置，找不到时返回 null
+     */
     public static BlockPos findStandableSpot(ServerLevel level, LivingEntity entity, RandomSource random) {
         for (int attempt = 0; attempt < 32; attempt++) {
             BlockPos pos = entity.blockPosition()
@@ -190,25 +220,17 @@ public final class CombatEvents {
         return null;
     }
 
-    public static final Map<UUID, Long> KISS_COOLDOWN = new HashMap<>();
-
-    public static final int KISS_COOLDOWN_TICKS = 100;
-
-    public static final int PETAL_VEIL_BLOCK_COST_TICKS = 200;
-
-    public static final Map<UUID, Long> PETAL_VEIL_COOLDOWN_UNTIL = new HashMap<>();
-
-    public static final int PETAL_VEIL_COOLDOWN_TICKS = 10;
-
-    public static final Map<UUID, Long> ECHO_GRACE_UNTIL = new HashMap<>();
-
-    public static final int ECHO_GRACE_TICKS = 240;
-
+    /**
+     * 玩家退出时触发。
+     * <p>
+     * 清理该玩家的香吻与落英冷却缓存。
+     *
+     * @param event 退出事件
+     */
     @SubscribeEvent
     public static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
         UUID uuid = event.getEntity().getUUID();
         KISS_COOLDOWN.remove(uuid);
-        ECHO_GRACE_UNTIL.remove(uuid);
         PETAL_VEIL_COOLDOWN_UNTIL.remove(uuid);
     }
 

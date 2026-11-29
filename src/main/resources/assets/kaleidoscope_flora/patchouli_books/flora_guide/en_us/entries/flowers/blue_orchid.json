@@ -14,7 +14,7 @@
     {
       "type": "patchouli:text",
       "title": "Effect",
-      "text": "Food restores +20% while it lasts, and a full belly grants Haste.$(br2)$(br2)Taste in Bloom 5:00"
+      "text": "Grants Saturation when drunk.$(br2)$(br2)Saturation 5:00"
     },
     {
       "type": "patchouli:crafting",

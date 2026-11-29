@@ -1,0 +1,15 @@
+{
+  "name": "鲜花饼",
+  "category": "kaleidoscope_flora:food",
+  "icon": "kaleidoscope_flora:flower_cake",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_flora:flower_cake",
+      "link_recipe": false,
+      "text": "生鲜花饼可在熔炉、炒锅或蒸笼里做熟。$(br2)食用后恢复饱食度，并延长身上的花香四溢效果。$(br2)潜行使用可投掷出去，命中生物同样会延长其身上的花香四溢效果。$(br2)配方见 JEI。"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 package com.rlosking.flora.event;
 
-import com.rlosking.flora.init.BlossomMooncakes;
-import com.rlosking.flora.init.FloraAdvancements;
-import com.rlosking.flora.init.ModEffects;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.KaleidoscopeFlora;
+import com.rlosking.flora.effect.FlowerPathEffect;
+import com.rlosking.flora.effect.GazeEffect;
+import com.rlosking.flora.effect.PetalWalkEffect;
+import com.rlosking.flora.init.KSFAdvancements;
+import com.rlosking.flora.init.KSFEffects;
+import com.rlosking.flora.init.KSFItems;
 import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -16,65 +17,91 @@ import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent;
 import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerWakeUpEvent;
 
-import com.rlosking.flora.KaleidoscopeFlora;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import com.rlosking.flora.effect.FlowerPathEffect;
-import com.rlosking.flora.effect.GazeEffect;
-import com.rlosking.flora.effect.PetalWalkEffect;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
 
-@EventBusSubscriber(modid = KaleidoscopeFlora.MOD_ID)
+/**
+ * 花饮事件。
+ * <p>
+ * 处理花饮的饮用开始与完成、安眠曲夜间赠礼、赦免的负面效果抵消，
+ * 以及起床成就与玩家状态清理。
+ */
+@EventBusSubscriber(modid = KaleidoscopeFlora.MODID)
 public final class DrinkEvents {
 
+    /** 一个游戏日的刻数。 */
+    private static final long DAY_TICKS = 24000L;
+    /** 夜晚开始的时刻。 */
+    private static final long NIGHT_START = 12000L;
+    /** 赦免的初始充能次数。 */
+    private static final int ABSOLVE_CHARGES = 3;
+
+    /** 玩家剩余的赦免充能次数。 */
+    private static final Map<UUID, Integer> ABSOLVE_CHARGES_LEFT = new HashMap<>();
+
+    /** 缓存的「温暖」效果引用，首次查询后复用。 */
+    static Holder<MobEffect> warmthEffect;
+
+    /**
+     * 玩家完成物品使用时触发。
+     * <p>
+     * 处理花饮进度完成与安眠曲夜间赠礼花月饼。
+     *
+     * @param event 物品使用完成事件
+     */
     @SubscribeEvent
     public static void onItemUseFinish(LivingEntityUseItemEvent.Finish event) {
         LivingEntity entity = event.getEntity();
 
-        if (entity instanceof ServerPlayer player && FloraAdvancements.isFloraDrink(event.getItem())) {
-            FloraAdvancements.drinkFinished(player, event.getItem());
+        if (entity instanceof ServerPlayer player && KSFAdvancements.isFloraDrink(event.getItem())) {
+            KSFAdvancements.drinkFinished(player, event.getItem());
         }
 
         if (entity instanceof ServerPlayer player
                 && player.level().getDayTime() % DAY_TICKS >= NIGHT_START
                 && isLullaby(event.getItem())) {
-            ItemStack cake = new ItemStack(BlossomMooncakes.ITEM.get());
+            ItemStack cake = new ItemStack(KSFItems.FLOWER_CAKE.get());
             if (!player.getInventory().add(cake)) {
                 player.drop(cake, false);
             }
         }
-
-        if (!entity.hasEffect(ModEffects.TASTEBLOOM) || !(entity instanceof Player eater)) {
-            return;
-        }
-        FoodProperties food = event.getItem().get(net.minecraft.core.component.DataComponents.FOOD);
-        if (food != null) {
-            eater.getFoodData().eat(Math.round(food.nutrition() * 0.2f), food.saturation() * 0.2f);
-        }
     }
 
+    /**
+     * 玩家开始使用物品时触发。
+     * <p>
+     * 记录花饮的开始饮用进度。
+     *
+     * @param event 物品使用开始事件
+     */
     @SubscribeEvent
     public static void onItemUseStart(LivingEntityUseItemEvent.Start event) {
         if (event.getEntity() instanceof ServerPlayer player
-                && FloraAdvancements.isFloraDrink(event.getItem())) {
-            FloraAdvancements.sipStarted(player);
+                && KSFAdvancements.isFloraDrink(event.getItem())) {
+            KSFAdvancements.sipStarted(player);
         }
     }
 
+    /**
+     * 效果即将施加于实体时触发。
+     * <p>
+     * 赦免生效时抵消一次负面效果并扣除充能。
+     *
+     * @param event 效果适用事件
+     */
     @SubscribeEvent
     public static void onMobEffectApplicable(MobEffectEvent.Applicable event) {
         MobEffectInstance applying = event.getEffectInstance();
-        if (applying == null
-                || !event.getEntity().hasEffect(ModEffects.ABSOLVE)
-                || applying.getEffect().value().getCategory() != MobEffectCategory.HARMFUL) {
+        if (!event.getEntity().hasEffect(KSFEffects.ABSOLVE) || applying.getEffect().value().getCategory() != MobEffectCategory.HARMFUL) {
             return;
         }
         event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
@@ -83,7 +110,7 @@ public final class DrinkEvents {
         int left = ABSOLVE_CHARGES_LEFT.getOrDefault(uuid, ABSOLVE_CHARGES) - 1;
         if (left <= 0) {
             ABSOLVE_CHARGES_LEFT.remove(uuid);
-            warded.removeEffect(ModEffects.ABSOLVE);
+            warded.removeEffect(KSFEffects.ABSOLVE);
             if (warded.level() instanceof ServerLevel server) {
                 server.sendParticles(ParticleTypes.END_ROD,
                         warded.getX(), warded.getY() + 1.0, warded.getZ(), 20, 0.4, 0.5, 0.4, 0.05);
@@ -93,21 +120,41 @@ public final class DrinkEvents {
         }
     }
 
+    /**
+     * 玩家起床时触发。
+     * <p>
+     * 困倦状态下于黎明醒来时授予成就。
+     *
+     * @param event 起床事件
+     */
     @SubscribeEvent
     public static void onPlayerWakeUp(PlayerWakeUpEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || player.level().isClientSide()) {
             return;
         }
-        if (player.hasEffect(ModEffects.DROWSY) && player.level().getDayTime() % 24000L < 2400L) {
-            FloraAdvancements.award(player, FloraAdvancements.EVENT_LULLABY_DAWN);
+        if (player.hasEffect(KSFEffects.DROWSY) && player.level().getDayTime() % 24000L < 2400L) {
+            KSFAdvancements.award(player, KSFAdvancements.EVENT_LULLABY_DAWN);
         }
     }
 
+    /**
+     * 判断物品是否为安眠曲花饮。
+     *
+     * @param stack 物品堆
+     * @return 是否为安眠曲
+     */
     private static boolean isLullaby(ItemStack stack) {
-        return FloraAdvancements.isFloraDrink(stack)
+        return KSFAdvancements.isFloraDrink(stack)
                 && BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath().equals("lullaby");
     }
 
+    /**
+     * 缩短实体身上指定效果的剩余时长，时长耗尽后直接移除。
+     *
+     * @param target 目标实体
+     * @param effect 效果
+     * @param costTicks 需要扣除的时长（刻）
+     */
     static void shortenEffect(LivingEntity target, Holder<MobEffect> effect, int costTicks) {
         MobEffectInstance instance = target.getEffect(effect);
         if (instance == null) {
@@ -121,6 +168,12 @@ public final class DrinkEvents {
         }
     }
 
+    /**
+     * 判断实体是否拥有「温暖」效果，首次查询时解析并缓存该外部效果。
+     *
+     * @param entity 实体
+     * @return 是否拥有温暖效果
+     */
     static boolean hasWarmth(LivingEntity entity) {
         if (warmthEffect == null) {
             warmthEffect = BuiltInRegistries.MOB_EFFECT.getHolder(
@@ -129,14 +182,13 @@ public final class DrinkEvents {
         return warmthEffect != null && entity.hasEffect(warmthEffect);
     }
 
-    private static final long DAY_TICKS = 24000L;
-
-    private static final long NIGHT_START = 12000L;
-
-    private static final Map<UUID, Integer> ABSOLVE_CHARGES_LEFT = new HashMap<>();
-
-    private static final int ABSOLVE_CHARGES = 3;
-
+    /**
+     * 玩家退出时触发。
+     * <p>
+     * 清理该玩家的赦免充能，并重置花开随行、凝视与凌波的状态追踪。
+     *
+     * @param event 退出事件
+     */
     @SubscribeEvent
     public static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
         UUID uuid = event.getEntity().getUUID();
@@ -145,8 +197,6 @@ public final class DrinkEvents {
         GazeEffect.clearPlayer(uuid);
         PetalWalkEffect.clearPlayer(uuid);
     }
-
-    static Holder<MobEffect> warmthEffect;
 
     private DrinkEvents() {
     }

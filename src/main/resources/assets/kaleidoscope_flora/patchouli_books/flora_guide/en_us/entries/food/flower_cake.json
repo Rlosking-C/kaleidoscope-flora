@@ -1,0 +1,15 @@
+{
+  "name": "Flower Cake",
+  "category": "kaleidoscope_flora:food",
+  "icon": "kaleidoscope_flora:flower_cake",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_flora:flower_cake",
+      "link_recipe": false,
+      "text": "A raw flower cake can be cooked in a furnace, a pot or a steamer.$(br2)Eaten: restores hunger and extends your Kaleidoscope Flora effects.$(br2)Sneak-use to throw it; a hit also extends the target's Kaleidoscope Flora effects.$(br2)See JEI for the recipes."
+    }
+  ]
+}

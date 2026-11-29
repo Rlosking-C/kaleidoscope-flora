@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "first_sip": {
+      "conditions": {
+        "count": 1
+      },
+      "trigger": "kaleidoscope_flora:drinks_tasted"
+    }
+  },
+  "display": {
+    "background": "kaleidoscope_flora:textures/advancement/background.png",
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.root.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "kaleidoscope_flora:when_the_wind_rises"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.root"
+    }
+  },
+  "requirements": [
+    [
+      "first_sip"
+    ]
+  ]
+}

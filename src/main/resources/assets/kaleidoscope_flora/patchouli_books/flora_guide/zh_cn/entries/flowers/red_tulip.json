@@ -14,7 +14,7 @@
     {
       "type": "patchouli:text",
       "title": "效果",
-      "text": "近战伤害的 20% 转化为生命。$(br2)$(br2)吸血 3:00"
+      "text": "饮用后获得生命恢复。$(br2)$(br2)生命恢复 3:00"
     },
     {
       "type": "patchouli:crafting",

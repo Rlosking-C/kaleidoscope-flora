@@ -1,0 +1,30 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "fifty_crops": {
+      "conditions": {
+        "event": "believe_spring"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.believe_spring.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "kaleidoscope_flora:vernal_awakening"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.believe_spring"
+    }
+  },
+  "requirements": [
+    [
+      "fifty_crops"
+    ]
+  ]
+}

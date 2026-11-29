@@ -1,6 +1,13 @@
 pluginManagement {
     repositories {
-        maven { url = 'https://maven.neoforged.net/releases' }
+        maven {
+            name = 'HuaweiCloud'
+            url = 'https://repo.huaweicloud.com/repository/maven/'
+        }
+        maven {
+            name = 'HuaweiCloudMinecraft'
+            url = 'https://repo.huaweicloud.com/repository/minecraft/'
+        }
         gradlePluginPortal()
     }
 }

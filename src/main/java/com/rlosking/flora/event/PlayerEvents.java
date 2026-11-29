@@ -1,12 +1,9 @@
 package com.rlosking.flora.event;
 
-import com.rlosking.flora.compat.PatchouliGuide;
-import com.rlosking.flora.init.FloraAdvancements;
-import com.rlosking.flora.init.ModEffects;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import com.rlosking.flora.KaleidoscopeFlora;
+import com.rlosking.flora.compat.patchouli.PatchouliGuide;
+import com.rlosking.flora.init.KSFAdvancements;
+import com.rlosking.flora.init.KSFEffects;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
@@ -16,26 +13,42 @@ import net.minecraft.tags.FluidTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.material.FluidState;
-import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import org.joml.Vector3f;
 
-import com.rlosking.flora.KaleidoscopeFlora;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import com.rlosking.flora.event.CakeEvents;
-import com.rlosking.flora.event.DrinkEvents;
-import com.rlosking.flora.event.VisualEvents;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
 
-@EventBusSubscriber(modid = KaleidoscopeFlora.MOD_ID)
+/**
+ * 玩家事件。
+ * <p>
+ * 处理玩家与生物的每 tick 逻辑，包括移动追踪、温暖驱寒、
+ * 花瓣环绕、幸运与丰收效果表现，以及登录奖励与成就推进。
+ */
+@EventBusSubscriber(modid = KaleidoscopeFlora.MODID)
 public final class PlayerEvents {
 
+    /** 玩家上一 tick 的坐标缓存。 */
+    public static final Map<UUID, double[]> LAST_XZ = new HashMap<>();
+    /** 玩家上一 tick 的水平位移缓存。 */
+    public static final Map<UUID, double[]> MOVE_DELTA = new HashMap<>();
+    /** 玩家幸运效果的开始时刻缓存。 */
+    public static final Map<UUID, Long> LUCK_START = new HashMap<>();
+
+    /**
+     * 玩家每 tick 后触发。
+     * <p>
+     * 记录水平位移，供花饮与进度判定使用。
+     *
+     * @param event 玩家 tick 事件
+     */
     @SubscribeEvent
     public static void onPlayerTick(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
@@ -49,10 +62,15 @@ public final class PlayerEvents {
         double z = player.getZ();
         MOVE_DELTA.put(uuid, last == null ? new double[]{0.0, 0.0} : new double[]{x - last[0], z - last[1]});
         LAST_XZ.put(uuid, new double[]{x, z});
-
-        CakeEvents.tickDewLanding(player, uuid);
     }
 
+    /**
+     * 生物每 tick 后触发。
+     * <p>
+     * 处理温暖驱寒、花瓣环绕粒子，以及幸运与丰收效果表现。
+     *
+     * @param event 实体 tick 事件
+     */
     @SubscribeEvent
     public static void onEntityTick(EntityTickEvent.Post event) {
         if (!(event.getEntity() instanceof LivingEntity entity)
@@ -69,7 +87,7 @@ public final class PlayerEvents {
             }
         }
         if (server.getGameTime() % 4 == 0) {
-            if (entity.hasEffect(ModEffects.PETAL_VEIL)) {
+            if (entity.hasEffect(KSFEffects.PETAL_VEIL)) {
                 VisualEvents.orbitParticles(server, entity, ParticleTypes.CHERRY_LEAVES);
             }
         }
@@ -78,15 +96,19 @@ public final class PlayerEvents {
         } else {
             LUCK_START.remove(entity.getUUID());
         }
-        if (entity.hasEffect(ModEffects.HARVEST)) {
-            attractDrops(server, entity);
-        }
     }
 
+    /**
+     * 玩家每 tick 后触发。
+     * <p>
+     * 站在水面花瓣膜上时产生行走起伏。
+     *
+     * @param event 玩家 tick 事件
+     */
     @SubscribeEvent
     public static void onPlayerTickPetalBob(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
-        if (!player.hasEffect(ModEffects.PETALWALK)
+        if (!player.hasEffect(KSFEffects.PETALWALK)
                 || player.isSwimming()
                 || player.isDeadOrDying()) {
             return;
@@ -98,20 +120,40 @@ public final class PlayerEvents {
         player.bob = player.oBob + (stride - player.oBob) * 0.4F;
     }
 
+    /**
+     * 玩家每 tick 后触发。
+     * <p>
+     * 推进成就并解锁手册中的花朵图鉴。
+     *
+     * @param event 玩家 tick 事件
+     */
     @SubscribeEvent
     public static void onPlayerTickAdvancements(PlayerTickEvent.Post event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || player.level().isClientSide()) {
             return;
         }
-        FloraAdvancements.tick(player);
-        com.rlosking.flora.compat.PatchouliGuide.tickFlowerUnlock(player);
+        KSFAdvancements.tick(player);
+        PatchouliGuide.tickFlowerUnlock(player);
     }
 
+    /**
+     * 玩家登录时触发。
+     * <p>
+     * 首次登录时发放帕秋莉手册。
+     *
+     * @param event 登录事件
+     */
     @SubscribeEvent
     public static void onPlayerLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
-        com.rlosking.flora.compat.PatchouliGuide.giveOnce(event.getEntity());
+        PatchouliGuide.giveOnce(event.getEntity());
     }
 
+    /**
+     * 判断玩家是否站在水面花瓣膜上，即脚下为水面顶层且脚部贴近水面。
+     *
+     * @param player 玩家
+     * @return 是否站在花瓣膜上
+     */
     public static boolean isOnPetalFilm(Player player) {
         BlockPos support = BlockPos.containing(player.getX(), player.getY() - 0.2, player.getZ());
         FluidState fluid = player.level().getFluidState(support);
@@ -126,11 +168,23 @@ public final class PlayerEvents {
         return feet >= surface - 0.05 && feet <= surface + 0.15;
     }
 
+    /**
+     * 返回玩家上一 tick 的水平位移。
+     *
+     * @param player 玩家
+     * @return 水平位移（x、z）
+     */
     public static double[] lastMove(Player player) {
         double[] delta = MOVE_DELTA.get(player.getUUID());
         return delta == null ? new double[]{0.0, 0.0} : delta;
     }
 
+    /**
+     * 生成幸运效果的金色环绕粒子。
+     *
+     * @param server 服务端世界
+     * @param entity 目标生物
+     */
     public static void coronationMotes(ServerLevel server, LivingEntity entity) {
         long time = server.getGameTime();
         long started = LUCK_START.computeIfAbsent(entity.getUUID(), k -> time);
@@ -151,37 +205,20 @@ public final class PlayerEvents {
         }
     }
 
-    public static void attractDrops(ServerLevel server, LivingEntity entity) {
-        List<ItemEntity> items = server.getEntitiesOfClass(ItemEntity.class,
-                entity.getBoundingBox().inflate(5.0));
-        if (items.isEmpty()) {
-            return;
-        }
-        Vec3 center = new Vec3(entity.getX(), entity.getY() + 0.6, entity.getZ());
-        for (ItemEntity item : items) {
-            Vec3 pull = center.subtract(item.position());
-            double distance = pull.length();
-            if (distance < 0.3 || distance > 5.0) {
-                continue;
-            }
-            double speed = 0.08 + 0.12 * (1.0 - distance / 5.0);
-            item.setDeltaMovement(item.getDeltaMovement().scale(0.4).add(pull.normalize().scale(speed)));
-        }
-    }
-
-    public static final Map<UUID, double[]> LAST_XZ = new HashMap<>();
-
-    public static final Map<UUID, double[]> MOVE_DELTA = new HashMap<>();
-
-    public static final Map<UUID, Long> LUCK_START = new HashMap<>();
-
+    /**
+     * 玩家退出时触发。
+     * <p>
+     * 清理该玩家的移动与幸运缓存，并重置成就状态。
+     *
+     * @param event 退出事件
+     */
     @SubscribeEvent
     public static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
         UUID uuid = event.getEntity().getUUID();
         LAST_XZ.remove(uuid);
         MOVE_DELTA.remove(uuid);
         LUCK_START.remove(uuid);
-        FloraAdvancements.clearPlayer(uuid);
+        KSFAdvancements.clearPlayer(uuid);
     }
 
     private PlayerEvents() {

@@ -2,9 +2,9 @@
 	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"render_type": "cutout",
-	"texture_size": [32, 32],
+	"texture_size": [64, 64],
 	"textures": {
-		"3": "kaleidoscope_flora:block/teacup/may_kiss",
+		"2": "kaleidoscope_flora:block/teacup/may_kiss",
 		"particle": "kaleidoscope_flora:block/teacup/may_kiss"
 	},
 	"elements": [
@@ -14,84 +14,97 @@
 			"to": [15, 1, 15],
 			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 2]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 7.5, 1], "texture": "#3"},
-				"east": {"uv": [0.5, 0.5, 7.5, 1], "texture": "#3"},
-				"south": {"uv": [0.5, 0.5, 7.5, 1], "texture": "#3"},
-				"west": {"uv": [0.5, 0.5, 7.5, 1], "texture": "#3"},
-				"up": {"uv": [0.5, 0.5, 7.5, 7.5], "texture": "#3"},
-				"down": {"uv": [0.5, 0.5, 7.5, 7.5], "texture": "#3"}
-			}
-		},
-		{
-			"name": "液面",
-			"from": [5.59303, 5.5, 6.82898],
-			"to": [8.59303, 8.5, 9.82898],
-			"rotation": {"angle": 45, "axis": "y", "origin": [7.07661, 6.125, 6.86458]},
-			"faces": {
-				"up": {"uv": [8, 3, 9.5, 4.5], "rotation": 90, "texture": "#3"}
+				"north": {"uv": [0, 0, 3.5, 0.25], "texture": "#2"},
+				"east": {"uv": [0, 0, 3.5, 0.25], "texture": "#2"},
+				"south": {"uv": [0, 0, 3.5, 0.25], "texture": "#2"},
+				"west": {"uv": [0, 0, 3.5, 0.25], "texture": "#2"},
+				"up": {"uv": [0, 0, 3.5, 3.5], "texture": "#2"},
+				"down": {"uv": [0, 0, 3.5, 3.5], "texture": "#2"}
 			}
 		},
 		{
 			"name": "杯内壁",
-			"from": [5.59303, 5.5, 9.82898],
-			"to": [8.59303, 9, 6.82898],
-			"rotation": {"angle": 45, "axis": "y", "origin": [7.07661, 6.125, 6.86458]},
+			"from": [6.95551, 4.4, 9.35156],
+			"to": [9.95551, 7.9, 6.35156],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.45388, 3.275, 7.84948]},
 			"faces": {
-				"north": {"uv": [11.5, 10, 13, 11.5], "texture": "#3"},
-				"east": {"uv": [11.5, 10, 13, 11.5], "texture": "#3"},
-				"south": {"uv": [11.5, 10, 13, 11.5], "texture": "#3"},
-				"west": {"uv": [11.5, 10, 13, 11.5], "texture": "#3"},
-				"up": {"uv": [13, 10, 14.5, 11.5], "rotation": 90, "texture": "#3"},
-				"down": {"uv": [11, 10.5, 12.5, 12], "rotation": 270, "texture": "#3"}
+				"north": {"uv": [8, 1, 8.75, 2], "texture": "#2"},
+				"east": {"uv": [8, 1, 8.75, 2], "texture": "#2"},
+				"south": {"uv": [8, 1, 8.75, 2], "texture": "#2"},
+				"west": {"uv": [8, 1, 8.75, 2], "texture": "#2"},
+				"up": {"uv": [7, 0, 7.75, 0.75], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [8, 0, 8.75, 0.75], "rotation": 90, "texture": "#2"}
 			}
 		},
 		{
 			"name": "杯外壁",
-			"from": [4.59303, 5, 5.82898],
-			"to": [9.59303, 9, 10.82898],
-			"rotation": {"angle": 45, "axis": "y", "origin": [7.07661, 6.125, 6.86458]},
+			"from": [6.20551, 4, 5.60156],
+			"to": [10.70551, 7.75, 10.10156],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.45388, 3.375, 7.84948]},
 			"faces": {
-				"north": {"uv": [8, 6, 10.5, 8], "texture": "#3"},
-				"east": {"uv": [8, 6, 10.5, 8], "texture": "#3"},
-				"south": {"uv": [8, 6, 10.5, 8], "texture": "#3"},
-				"west": {"uv": [8, 6, 10.5, 8], "texture": "#3"},
-				"up": {"uv": [13.5, 0, 16, 2.5], "rotation": 90, "texture": "#3"},
-				"down": {"uv": [13.5, 3, 16, 5.5], "rotation": 270, "texture": "#3"}
+				"north": {"uv": [4, 1.5, 5.25, 2.5], "texture": "#2"},
+				"east": {"uv": [4, 1.5, 5.25, 2.5], "texture": "#2"},
+				"south": {"uv": [4, 1.5, 5.25, 2.5], "texture": "#2"},
+				"west": {"uv": [4, 1.5, 5.25, 2.5], "texture": "#2"},
+				"up": {"uv": [4, 0, 5.25, 1.25], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [5.5, 0, 6.75, 1.25], "rotation": 90, "texture": "#2"}
 			}
 		},
 		{
-			"name": "底座1",
-			"from": [5.09303, 1, 6.32898],
-			"to": [9.09303, 2, 10.32898],
-			"rotation": {"angle": 45, "axis": "y", "origin": [7.07661, 3.125, 6.86458]},
+			"name": "杯外壁",
+			"from": [5.95551, 3.9, 5.35156],
+			"to": [10.95551, 7.9, 10.35156],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.45388, 3.375, 7.84948]},
 			"faces": {
-				"north": {"uv": [8.5, 8, 10.5, 8.5], "texture": "#3"},
-				"east": {"uv": [8.5, 8, 10.5, 8.5], "texture": "#3"},
-				"south": {"uv": [8.5, 8, 10.5, 8.5], "texture": "#3"},
-				"west": {"uv": [8.5, 8, 10.5, 8.5], "texture": "#3"},
-				"up": {"uv": [14, 6, 15.5, 7.5], "rotation": 90, "texture": "#3"},
-				"down": {"uv": [14, 6, 15.5, 7.5], "rotation": 270, "texture": "#3"}
+				"north": {"uv": [5.75, 4.75, 7, 5.75], "texture": "#2"},
+				"east": {"uv": [5.75, 4.75, 7, 5.75], "texture": "#2"},
+				"south": {"uv": [5.75, 4.75, 7, 5.75], "texture": "#2"},
+				"west": {"uv": [5.75, 4.75, 7, 5.75], "texture": "#2"},
+				"up": {"uv": [7.5, 4.25, 6.25, 3], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [8.75, 3, 7.5, 4.25], "rotation": 90, "texture": "#2"}
 			}
 		},
 		{
-			"name": "底座2",
-			"from": [9.3, 2, 3.875],
-			"to": [10.625, 5, 5.2],
-			"rotation": {"angle": -45, "axis": "y", "origin": [5, 0, 4]},
+			"name": "底座",
+			"from": [6.45551, 1, 5.85156],
+			"to": [10.45551, 2, 9.85156],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.45388, 4.375, 7.84948]},
 			"faces": {
-				"north": {"uv": [15.5, 11, 16, 12.5], "texture": "#3"},
-				"east": {"uv": [15.5, 11, 16, 12.5], "texture": "#3"},
-				"south": {"uv": [15, 11, 15.5, 12.5], "texture": "#3"},
-				"west": {"uv": [15, 11, 15.5, 12.5], "texture": "#3"},
-				"up": {"uv": [15, 10.5, 15.5, 11], "texture": "#3"},
-				"down": {"uv": [15, 11, 15.5, 11.5], "texture": "#3"}
+				"north": {"uv": [6.75, 1.5, 7.75, 1.75], "texture": "#2"},
+				"east": {"uv": [6.75, 1.5, 7.75, 1.75], "texture": "#2"},
+				"south": {"uv": [6.75, 1.5, 7.75, 1.75], "texture": "#2"},
+				"west": {"uv": [6.75, 1.5, 7.75, 1.75], "texture": "#2"},
+				"up": {"uv": [5.5, 1.5, 6.5, 2.5], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [5.5, 1.5, 6.5, 2.5], "rotation": 90, "texture": "#2"}
+			}
+		},
+		{
+			"from": [7.48975, 2, 6.20991],
+			"to": [9.48975, 4, 8.20991],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.15388, 4.375, 7.54948]},
+			"faces": {
+				"north": {"uv": [4, 4.75, 4.5, 5.25], "texture": "#2"},
+				"east": {"uv": [4, 4.75, 4.5, 5.25], "texture": "#2"},
+				"south": {"uv": [4, 4.75, 4.5, 5.25], "texture": "#2"},
+				"west": {"uv": [4, 4.75, 4.5, 5.25], "texture": "#2"},
+				"up": {"uv": [4, 4, 4.5, 4.5], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [4, 4, 4.5, 4.5], "rotation": 90, "texture": "#2"}
+			}
+		},
+		{
+			"name": "液面",
+			"from": [6.95551, 4.75, 6.35156],
+			"to": [9.95551, 7.75, 9.35156],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8.45388, 3.625, 7.84948]},
+			"faces": {
+				"up": {"uv": [4, 2.75, 4.75, 3.5], "rotation": 270, "texture": "#2"}
 			}
 		}
 	],
 	"display": {
 		"thirdperson_righthand": {
 			"rotation": [75, 45, 0],
-			"translation": [0, 2.5, 0],
+			"translation": [0, 19.5, 0],
 			"scale": [0.375, 0.375, 0.375]
 		},
 		"thirdperson_lefthand": {
@@ -123,13 +136,11 @@
 	"groups": [
 		0,
 		{
-			"name": "本体",
-			"origin": [9.55, 3.125, 6.25],
+			"name": "1",
+			"origin": [5.37755, 3.125, 3.21071],
 			"scope": 0,
 			"color": 0,
-			"children": [1, 2, 3]
-		},
-		4,
-		5
+			"children": [1, 2, 3, 4, 5, 6]
+		}
 	]
 }

@@ -1,0 +1,29 @@
+{
+  "parent": "kaleidoscope_flora:half_world",
+  "criteria": {
+    "every_cup": {
+      "conditions": {
+        "count": 26
+      },
+      "trigger": "kaleidoscope_flora:drinks_tasted"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.full_garden.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "kaleidoscope_flora:coronation"
+    },
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.full_garden"
+    }
+  },
+  "requirements": [
+    [
+      "every_cup"
+    ]
+  ]
+}
