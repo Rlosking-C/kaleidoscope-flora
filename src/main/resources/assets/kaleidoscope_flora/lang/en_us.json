@@ -34,6 +34,9 @@
   "item.kaleidoscope_flora.eyeblossom_tea_bag": "Eyeblossom Tea Bag",
   "item.kaleidoscope_flora.golden_dandelion_tea_bag": "Golden Dandelion Tea Bag",
   "item.kaleidoscope_flora.flower_cake": "Flower Cake",
+  "item.kaleidoscope_flora.raw_flower_cake": "Raw Flower Cake",
+
+  "block.kaleidoscope_flora.plate_flower_cake": "Plate of Flower Cakes",
 
   "effect.kaleidoscope_flora.purge": "Purge",
   "effect.kaleidoscope_flora.purge.description": "Instantly removes several harmful effects.",
@@ -156,12 +159,9 @@
   "block.kaleidoscope_flora.fleeting_bloom": "Fleeting Bloom",
   "tooltip.kaleidoscope_flora.fleeting_bloom.maxim": "Do we truly live on earth? Not forever on earth, only a little while here.",
   "tooltip.kaleidoscope_flora.fleeting_bloom.source": "— Nezahualcoyotl",
-  "block.kaleidoscope_flora.raw_flower_cake": "Raw Flower Cake",
-  "tooltip.kaleidoscope_flora.raw_flower_cake.desc": "Sneak-use to set one down, stacking up to 4 cakes in place.",
+  "tooltip.kaleidoscope_flora.raw_flower_cake.desc": "Made from dough and flowers; cook it in a furnace, pot, or steamer to make a Flower Cake.",
   "tooltip.kaleidoscope_flora.flower_cake.desc": "Eaten: restores hunger and extends your Kaleidoscope Flora effects. Sneak-use to throw.",
-  "block.kaleidoscope_flora.plate_flower_cake": "Plate of Flower Cakes",
-  "tooltip.kaleidoscope_flora.plate_flower_cake.desc": "Placed with four flower cakes; empty-hand use takes one out, breaking drops the plate with its remaining contents.",
-
+  "tooltip.kaleidoscope_flora.plate_flower_cake.desc": "Placed with four flower cakes; empty-hand use takes one out. Breaking a full plate returns the plate, otherwise you get the bowl and the remaining cakes.",
   "tooltip.kaleidoscope_flora.when_the_wind_rises.desc": "Instantly clears up to 3 negative effects and grants Slow Falling.",
   "tooltip.kaleidoscope_flora.lullaby.desc": "Hostiles within 7 blocks become drowsy; phantoms stop hunting.",
   "tooltip.kaleidoscope_flora.first_bloom.desc": "Grants Saturation when drunk.",

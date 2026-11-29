@@ -34,6 +34,9 @@
   "item.kaleidoscope_flora.eyeblossom_tea_bag": "眼眸花花茶包",
   "item.kaleidoscope_flora.golden_dandelion_tea_bag": "金蒲公英花茶包",
   "item.kaleidoscope_flora.flower_cake": "鲜花饼",
+  "item.kaleidoscope_flora.raw_flower_cake": "生鲜花饼",
+
+  "block.kaleidoscope_flora.plate_flower_cake": "一盘鲜花饼",
 
   "effect.kaleidoscope_flora.purge": "净化",
   "effect.kaleidoscope_flora.purge.description": "立即清除若干个负面效果。",
@@ -156,12 +159,10 @@
   "block.kaleidoscope_flora.fleeting_bloom": "刹那芳华",
   "tooltip.kaleidoscope_flora.fleeting_bloom.maxim": "人当真活在大地上吗？不会永远在大地上，只是短暂停留。",
   "tooltip.kaleidoscope_flora.fleeting_bloom.source": "——内萨瓦尔科约特尔",
-  "block.kaleidoscope_flora.raw_flower_cake": "生鲜花饼",
-  "tooltip.kaleidoscope_flora.raw_flower_cake.desc": "潜行右键可放置，同类鲜花饼可原地叠放至多 4 层。",
+  "tooltip.kaleidoscope_flora.raw_flower_cake.desc": "由面团与鲜花制成，可放进熔炉、炒锅或蒸笼做成鲜花饼。",
   "tooltip.kaleidoscope_flora.flower_cake.desc": "食用后恢复饱食度，并延长身上的花香四溢效果；潜行使用可投掷。",
-  "block.kaleidoscope_flora.plate_flower_cake": "一盘鲜花饼",
-  "tooltip.kaleidoscope_flora.plate_flower_cake.desc": "放置时盘中装有 4 个鲜花饼，空手右击逐个取回；破坏时按剩余数量掉落。",
 
+  "tooltip.kaleidoscope_flora.plate_flower_cake.desc": "放置时盘中装有 4 个鲜花饼，空手右击逐个取回；未取过时破坏掉落整盘，取过后掉落碗和剩余的饼。",
   "tooltip.kaleidoscope_flora.when_the_wind_rises.desc": "饮用瞬间清除最多 3 个负面效果，并获得缓降。",
   "tooltip.kaleidoscope_flora.lullaby.desc": "7格内的敌对生物陷入困倦，幻翼不再索敌。",
   "tooltip.kaleidoscope_flora.first_bloom.desc": "饮用后获得饱和效果。",

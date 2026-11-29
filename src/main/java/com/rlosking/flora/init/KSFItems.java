@@ -2,7 +2,6 @@ package com.rlosking.flora.init;
 
 import com.rlosking.flora.KaleidoscopeFlora;
 import com.rlosking.flora.item.FlowerCakeItem;
-import com.rlosking.flora.item.RawFlowerCakeItem;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -75,11 +74,9 @@ public interface KSFItems {
 
     // ==================== 鲜花饼 ====================
     /** 生鲜花饼 */
-    DeferredItem<RawFlowerCakeItem> RAW = ITEMS.register("raw_flower_cake",
-            () -> new RawFlowerCakeItem(KSFBlocks.RAW_FLOWER_CAKE.get(), new Item.Properties().stacksTo(16)));
+    DeferredItem<Item> RAW = ITEMS.register("raw_flower_cake", () -> new Item(new Item.Properties().stacksTo(16)));
     /** 鲜花饼 */
-    DeferredItem<FlowerCakeItem> FLOWER_CAKE = ITEMS.register("flower_cake",
-            () -> new FlowerCakeItem(new Item.Properties().food(cakeFood())));
+    DeferredItem<FlowerCakeItem> FLOWER_CAKE = ITEMS.register("flower_cake", () -> new FlowerCakeItem(new Item.Properties().food(cakeFood())));
     /** 一盘鲜花饼 */
     DeferredItem<BlockItem> PLATE = ITEMS.register("plate_flower_cake",
             () -> new BlockItem(KSFBlocks.PLATE_FLOWER_CAKE.get(), new Item.Properties().stacksTo(16)));

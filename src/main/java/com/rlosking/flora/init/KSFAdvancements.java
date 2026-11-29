@@ -4,7 +4,6 @@ import com.github.ysbbbbbb.kaleidoscopecookery.item.TeacupItem;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.rlosking.flora.KaleidoscopeFlora;
-import com.rlosking.flora.block.FlowerCakeBlock;
 import com.rlosking.flora.event.PlayerEvents;
 import com.rlosking.flora.item.FlowerCakeItem;
 import net.minecraft.advancements.CriterionTrigger;
@@ -15,7 +14,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Inventory;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
@@ -269,9 +267,7 @@ public final class KSFAdvancements {
     }
 
     public static boolean isFloraCake(ItemStack stack) {
-        return !stack.isEmpty()
-                && (stack.getItem() instanceof FlowerCakeItem
-                || stack.getItem() instanceof BlockItem blockItem && blockItem.getBlock() instanceof FlowerCakeBlock);
+        return !stack.isEmpty() && stack.getItem() instanceof FlowerCakeItem;
     }
 
     public static void clearPlayer(UUID uuid) {

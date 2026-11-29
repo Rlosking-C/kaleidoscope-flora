@@ -10,6 +10,7 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -151,7 +152,9 @@ public class PlateFlowerCakeBlock extends Block {
     }
 
     /**
-     * 方块被破坏后生成掉落物：盘子本身与盘中剩余的鲜花饼。
+     * 方块被破坏后生成掉落物。
+     * <p>
+     * 满盘时直接掉落「一盘鲜花饼」本身；已经取过饼时掉落碗与剩余的鲜花饼。
      *
      * @param state 方块状态
      * @param level 服务端世界
@@ -163,8 +166,12 @@ public class PlateFlowerCakeBlock extends Block {
     public void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos,
                                 ItemStack tool, boolean dropExperience) {
         super.spawnAfterBreak(state, level, pos, tool, dropExperience);
-        popResource(level, pos, new ItemStack(asItem()));
         int count = state.getValue(COUNT);
+        if (count >= MAX_COUNT) {
+            popResource(level, pos, new ItemStack(asItem()));
+            return;
+        }
+        popResource(level, pos, new ItemStack(Items.BOWL));
         if (count > 0) {
             popResource(level, pos, new ItemStack(KSFItems.FLOWER_CAKE.get(), count));
         }
