@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
   "type": "kaleidoscope_cookery:teapot",
   "ingredient": {
     "item": "kaleidoscope_flora:wildflowers_tea_bag"
@@ -9,11 +15,5 @@
     "id": "kaleidoscope_flora:springtime_stroll"
   },
   "tea_fluid": "minecraft:water",
-  "time": 240,
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "vanillabackport"
-    }
-  ]
+  "time": 240
 }

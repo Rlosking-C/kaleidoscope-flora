@@ -1,10 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "T": {
-      "item": "kaleidoscope_cookery:dried_tea_leaves"
-    },
     "A": {
       "item": "minecraft:wildflowers"
     },
@@ -13,6 +16,9 @@
     },
     "C": {
       "item": "minecraft:honey_bottle"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
     }
   },
   "pattern": [
@@ -23,11 +29,5 @@
   "result": {
     "count": 1,
     "id": "kaleidoscope_flora:wildflowers_tea_bag"
-  },
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "vanillabackport"
-    }
-  ]
+  }
 }

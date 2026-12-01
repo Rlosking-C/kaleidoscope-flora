@@ -87,6 +87,9 @@ dependencies {
 
     compileOnly "mezz.jei:jei-1.21.1-neoforge-api:${jei_version}"
     runtimeOnly "mezz.jei:jei-1.21.1-neoforge:${jei_version}"
+
+    implementation "curse.maven:vanillabackport-417430:9318571"
+    implementation "curse.maven:platform-997634:9318519"
 }
 
 tasks.withType(JavaCompile).configureEach {

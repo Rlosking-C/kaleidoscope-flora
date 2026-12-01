@@ -23,19 +23,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.material.Fluids;
-import net.neoforged.fml.ModList;
+import net.neoforged.neoforge.common.conditions.IConditionBuilder;
 import vazkii.patchouli.common.item.PatchouliDataComponents;
 
 import java.util.concurrent.CompletableFuture;
 
-public class KSFRecipeProvider extends RecipeProvider {
-
-    /**
-     * 构造配方生成器。
-     *
-     * @param output     输出目录
-     * @param registries 注册表查询
-     */
+public class KSFRecipeProvider extends RecipeProvider implements IConditionBuilder {
     public KSFRecipeProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         super(output, registries);
     }
@@ -431,9 +424,8 @@ public class KSFRecipeProvider extends RecipeProvider {
 
 
     private void vanillaBackportRecipes(RecipeOutput output) {
-        if (!ModList.get().isLoaded("vanillabackport")) {
-            return;
-        }
+        // 这些配方全部依赖 VanillaBackport 的物品，未安装时整批跳过。
+        RecipeOutput vbOutput = output.withConditions(modLoaded("vanillabackport"));
 
         TeapotBuilder.builder()
                 .setTeaFluid(Fluids.WATER)
@@ -441,7 +433,7 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .setIngredientCount(1)
                 .setTime(240)
                 .setResult(TeacupRegistry.getItem(KSFDrinks.AS_YOU_WISH))
-                .save(output, KaleidoscopeFlora.id("as_you_wish"));
+                .save(vbOutput, KaleidoscopeFlora.id("as_you_wish"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, KSFItems.WILDFLOWERS_TEA_BAG.get())
                 .pattern("AAA")
                 .pattern("BTC")
@@ -451,7 +443,7 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .define('B', Items.BONE_MEAL)
                 .define('C', Items.HONEY_BOTTLE)
                 .unlockedBy("has_dried_tea_leaves", has(ModItems.DRIED_TEA_LEAVES.get()))
-                .save(output, KaleidoscopeFlora.id("tea_bag/wildflowers_tea_bag"));
+                .save(vbOutput, KaleidoscopeFlora.id("tea_bag/wildflowers_tea_bag"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, KSFItems.CACTUS_FLOWER_TEA_BAG.get())
                 .pattern("AAA")
                 .pattern("BTC")
@@ -461,7 +453,7 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .define('B', Items.SUGAR)
                 .define('C', Items.GLOW_BERRIES)
                 .unlockedBy("has_dried_tea_leaves", has(ModItems.DRIED_TEA_LEAVES.get()))
-                .save(output, KaleidoscopeFlora.id("tea_bag/cactus_flower_tea_bag"));
+                .save(vbOutput, KaleidoscopeFlora.id("tea_bag/cactus_flower_tea_bag"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, KSFItems.EYEBLOSSOM_TEA_BAG.get())
                 .pattern("AAA")
                 .pattern("BTC")
@@ -471,7 +463,7 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .define('B', Items.GHAST_TEAR)
                 .define('C', Items.SUGAR)
                 .unlockedBy("has_dried_tea_leaves", has(ModItems.DRIED_TEA_LEAVES.get()))
-                .save(output, KaleidoscopeFlora.id("tea_bag/closed_eyeblossom"));
+                .save(vbOutput, KaleidoscopeFlora.id("tea_bag/closed_eyeblossom"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, KSFItems.EYEBLOSSOM_TEA_BAG.get())
                 .pattern("AAA")
                 .pattern("BTC")
@@ -481,7 +473,7 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .define('B', Items.GHAST_TEAR)
                 .define('C', Items.SUGAR)
                 .unlockedBy("has_dried_tea_leaves", has(ModItems.DRIED_TEA_LEAVES.get()))
-                .save(output, KaleidoscopeFlora.id("tea_bag/open_eyeblossom"));
+                .save(vbOutput, KaleidoscopeFlora.id("tea_bag/open_eyeblossom"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, KSFItems.GOLDEN_DANDELION_TEA_BAG.get())
                 .pattern("AAA")
                 .pattern("BTB")
@@ -490,31 +482,30 @@ public class KSFRecipeProvider extends RecipeProvider {
                 .define('T', ModItems.DRIED_TEA_LEAVES.get())
                 .define('B', Items.HONEY_BOTTLE)
                 .unlockedBy("has_dried_tea_leaves", has(ModItems.DRIED_TEA_LEAVES.get()))
-                .save(output, KaleidoscopeFlora.id("tea_bag/golden_dandelion_tea_bag"));
+                .save(vbOutput, KaleidoscopeFlora.id("tea_bag/golden_dandelion_tea_bag"));
         TeapotBuilder.builder()
                 .setTeaFluid(Fluids.WATER)
                 .setIngredient(KSFItems.EYEBLOSSOM_TEA_BAG.get())
                 .setIngredientCount(1)
                 .setTime(240)
                 .setResult(TeacupRegistry.getItem(KSFDrinks.THE_GAZE))
-                .save(output, KaleidoscopeFlora.id("the_gaze"));
+                .save(vbOutput, KaleidoscopeFlora.id("the_gaze"));
         TeapotBuilder.builder()
                 .setTeaFluid(Fluids.WATER)
                 .setIngredient(KSFItems.WILDFLOWERS_TEA_BAG.get())
                 .setIngredientCount(1)
                 .setTime(240)
                 .setResult(TeacupRegistry.getItem(KSFDrinks.SPRINGTIME_STROLL))
-                .save(output, KaleidoscopeFlora.id("springtime_stroll"));
+                .save(vbOutput, KaleidoscopeFlora.id("springtime_stroll"));
         TeapotBuilder.builder()
                 .setTeaFluid(Fluids.WATER)
                 .setIngredient(KSFItems.CACTUS_FLOWER_TEA_BAG.get())
                 .setIngredientCount(1)
                 .setTime(240)
                 .setResult(TeacupRegistry.getItem(KSFDrinks.FLEETING_BLOOM))
-                .save(output, KaleidoscopeFlora.id("fleeting_bloom"));
+                .save(vbOutput, KaleidoscopeFlora.id("fleeting_bloom"));
 
     }
-
 
     /** 鲜花饼配方。 */
     private void flowerCakeRecipes(RecipeOutput output) {
