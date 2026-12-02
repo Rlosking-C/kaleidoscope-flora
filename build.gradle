@@ -15,7 +15,7 @@ base {
 }
 
 mixin {
-    add sourceSets.main, 'kaleidoscope_dim_wine.refmap.json'
+    add sourceSets.main, 'kaleidoscope_flora.refmap.json'
     config 'kaleidoscope_flora.mixins.json'
 }
 
@@ -65,6 +65,10 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 repositories {
     mavenLocal()
     maven {
+        name = 'SpongePowered'
+        url = 'https://repo.spongepowered.org/repository/maven-public/'
+    }
+    maven {
         url "https://cursemaven.com"
         content {
             includeGroup "curse.maven"
@@ -87,6 +91,8 @@ dependencies {
     implementation fg.deobf("curse.maven:vanillabackport-417430:9318528")
     implementation fg.deobf("curse.maven:platform-997634:9318515")
     implementation fg.deobf("curse.maven:jei-238222:7391695")
+
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 
 }
 

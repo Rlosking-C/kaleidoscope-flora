@@ -67,7 +67,7 @@ public abstract class CreativeSectionButtonsMixin extends AbstractContainerScree
      *
      * @param ci 回调
      */
-    @Inject(method = "init", at = @At("TAIL"))
+    @Inject(method = "init()V", at = @At("TAIL"))
     private void KSF$rebuildSectionButtonsOnInit(CallbackInfo ci) {
         if (selectedTab != null) {
             this.KSF$rebuildSectionButtons(selectedTab);
