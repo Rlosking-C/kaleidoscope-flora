@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "nine_cups": {
+      "conditions": {
+        "count": 9
+      },
+      "trigger": "kaleidoscope_flora:drinks_tasted"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.half_world.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "kaleidoscope_flora:may_kiss"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.half_world"
+    }
+  },
+  "requirements": [
+    [
+      "nine_cups"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

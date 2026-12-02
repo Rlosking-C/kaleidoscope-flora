@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:wildflowers"
+    },
+    "B": {
+      "item": "minecraft:bone_meal"
+    },
+    "C": {
+      "item": "minecraft:honey_bottle"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BTC",
+    "AAA"
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:wildflowers_tea_bag"
+  },
+  "show_notification": true
+}

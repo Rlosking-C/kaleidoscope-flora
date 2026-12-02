@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:red_tulip"
+    },
+    "B": {
+      "item": "minecraft:sweet_berries"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BTB",
+    "AAA"
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:red_tulip_tea_bag"
+  },
+  "show_notification": true
+}

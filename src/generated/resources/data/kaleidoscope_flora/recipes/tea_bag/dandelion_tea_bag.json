@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:dandelion"
+    },
+    "B": {
+      "item": "minecraft:honey_bottle"
+    },
+    "C": {
+      "item": "minecraft:sugar"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BTC",
+    "AAA"
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:dandelion_tea_bag"
+  },
+  "show_notification": true
+}

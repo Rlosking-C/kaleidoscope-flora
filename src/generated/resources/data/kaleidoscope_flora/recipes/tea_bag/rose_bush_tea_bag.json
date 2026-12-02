@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:rose_bush"
+    },
+    "B": {
+      "item": "minecraft:sweet_berries"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BTB",
+    "AAA"
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:rose_bush_tea_bag"
+  },
+  "show_notification": true
+}

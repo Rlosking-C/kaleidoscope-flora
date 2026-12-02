@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "dawn_to_dusk": {
+      "conditions": {
+        "event": "chasing_sun"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.chasing_sun.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.chasing_sun"
+    }
+  },
+  "requirements": [
+    [
+      "dawn_to_dusk"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

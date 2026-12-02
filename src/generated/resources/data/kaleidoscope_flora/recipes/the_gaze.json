@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:teapot",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "vanillabackport"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_flora:eyeblossom_tea_bag"
+  },
+  "ingredient_count": 1,
+  "result": {
+    "item": "kaleidoscope_flora:the_gaze"
+  },
+  "tea_fluid": "minecraft:water",
+  "time": 240
+}

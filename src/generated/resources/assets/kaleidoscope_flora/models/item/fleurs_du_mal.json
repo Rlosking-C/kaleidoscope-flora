@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kaleidoscope_flora:item/flower_tea/fleurs_du_mal"
+  }
+}

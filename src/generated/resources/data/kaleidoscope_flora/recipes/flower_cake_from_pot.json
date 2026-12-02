@@ -1,0 +1,13 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_flora:raw_flower_cake"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:flower_cake"
+  },
+  "stir_fry_count": 3,
+  "time": 200
+}

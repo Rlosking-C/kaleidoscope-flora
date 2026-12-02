@@ -1,0 +1,19 @@
+{
+  "name": "Raw Flower Cake",
+  "category": "kaleidoscope_flora:food",
+  "icon": "kaleidoscope_flora:raw_flower_cake",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_flora:raw_flower_cake",
+      "link_recipe": false,
+      "text": "The uncooked cake, not edible on its own.$(br2)Cook it in a furnace, pot, or steamer to make a Flower Cake."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kaleidoscope_flora:raw_flower_cake"
+    }
+  ]
+}

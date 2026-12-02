@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "count=0": {
+      "model": "kaleidoscope_flora:block/food/plate_flower_cake/4"
+    },
+    "count=1": {
+      "model": "kaleidoscope_flora:block/food/plate_flower_cake/3"
+    },
+    "count=2": {
+      "model": "kaleidoscope_flora:block/food/plate_flower_cake/2"
+    },
+    "count=3": {
+      "model": "kaleidoscope_flora:block/food/plate_flower_cake/1"
+    },
+    "count=4": {
+      "model": "kaleidoscope_flora:block/food/plate_flower_cake/0"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "生鲜花饼",
+  "category": "kaleidoscope_flora:food",
+  "icon": "kaleidoscope_flora:raw_flower_cake",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_flora:raw_flower_cake",
+      "link_recipe": false,
+      "text": "还没熟的饼，不能直接吃。$(br2)把它放进熔炉、炒锅或蒸笼，就能做成鲜花饼。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kaleidoscope_flora:raw_flower_cake"
+    }
+  ]
+}

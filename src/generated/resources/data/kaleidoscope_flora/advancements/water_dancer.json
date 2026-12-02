@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "crossing": {
+      "conditions": {
+        "event": "water_dancer"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.water_dancer.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:lily_pad"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.water_dancer"
+    }
+  },
+  "requirements": [
+    [
+      "crossing"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

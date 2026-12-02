@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "falling_sip": {
+      "conditions": {
+        "event": "wind_play"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.wind_play.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:feather"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.wind_play"
+    }
+  },
+  "requirements": [
+    [
+      "falling_sip"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

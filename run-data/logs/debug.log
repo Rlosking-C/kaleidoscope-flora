@@ -1,0 +1,1013 @@
+[0212月2026 13:19:08.735] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, kaleidoscope_flora, --all, --output, D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\src\generated\resources, --existing, D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\src\main\resources, --mixin.config, kaleidoscope_flora.mixins.json]
+[0212月2026 13:19:08.741] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.2 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
+[0212月2026 13:19:09.031] [main/DEBUG] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Found launch services [fmlclientdev,forgeclient,minecraft,forgegametestserverdev,fmlserveruserdev,fmlclient,fmldatauserdev,forgeserverdev,forgeserveruserdev,forgeclientdev,forgeclientuserdev,forgeserver,forgedatadev,fmlserver,fmlclientuserdev,fmlserverdev,forgedatauserdev,testharness,forgegametestserveruserdev]
+[0212月2026 13:19:09.056] [main/DEBUG] [cpw.mods.modlauncher.NameMappingServiceHandler/MODLAUNCHER]: Found naming services : [srgtomcp]
+[0212月2026 13:19:09.073] [main/DEBUG] [cpw.mods.modlauncher.LaunchPluginHandler/MODLAUNCHER]: Found launch plugins: [mixin,eventbus,slf4jfixer,object_holder_definalize,runtime_enum_extender,capability_token_subclass,accesstransformer,runtimedistcleaner]
+[0212月2026 13:19:09.086] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Discovering transformation services
+[0212月2026 13:19:09.095] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path GAMEDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data
+[0212月2026 13:19:09.096] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path MODSDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\mods
+[0212月2026 13:19:09.096] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path CONFIGDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config
+[0212月2026 13:19:09.096] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path FMLCONFIG is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\fml.toml
+[0212月2026 13:19:09.279] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Found additional transformation services from discovery services: 
+[0212月2026 13:19:09.286] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[0212月2026 13:19:09.295] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Found transformer services : [mixin,fml]
+[0212月2026 13:19:09.295] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading
+[0212月2026 13:19:09.296] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Loading service mixin
+[0212月2026 13:19:09.296] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Loaded service mixin
+[0212月2026 13:19:09.297] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Loading service fml
+[0212月2026 13:19:09.298] [main/DEBUG] [net.minecraftforge.fml.loading.LauncherVersion/CORE]: Found FMLLauncher version 1.0
+[0212月2026 13:19:09.298] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: FML 1.0 loading
+[0212月2026 13:19:09.298] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: FML found ModLauncher version : 10.0.9+10.0.9+main.dcd20f30
+[0212月2026 13:19:09.298] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Requesting CoreMods to not apply the fix for ASMAPI.findFirstInstructionBefore by default
+[0212月2026 13:19:09.299] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: FML found AccessTransformer version : 8.0.4+66+master.c09db6d7
+[0212月2026 13:19:09.299] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: FML found EventBus version : 6.2.33
+[0212月2026 13:19:09.300] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Found Runtime Dist Cleaner
+[0212月2026 13:19:09.302] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/]: CoreMods will preserve legacy behavior of ASMAPI.findFirstInstructionBefore for backwards-compatibility
+[0212月2026 13:19:09.303] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: FML found CoreMod version : 5.2.4
+[0212月2026 13:19:09.303] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Found ForgeSPI package implementation version 7.0.1+7.0.1+master.d2b38bf6
+[0212月2026 13:19:09.303] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Found ForgeSPI package specification 5
+[0212月2026 13:19:09.304] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Loaded service fml
+[0212月2026 13:19:09.304] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Configuring option handling for services
+[0212月2026 13:19:09.315] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Transformation services initializing
+[0212月2026 13:19:09.316] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service mixin
+[0212月2026 13:19:09.335] [main/DEBUG] [mixin/]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@19bb07ed
+[0212月2026 13:19:09.351] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/Minecraft%20MOD/IDEA/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[0212月2026 13:19:09.355] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[0212月2026 13:19:09.356] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[0212月2026 13:19:09.357] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[0212月2026 13:19:09.357] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[0212月2026 13:19:09.358] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[0212月2026 13:19:09.358] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[0212月2026 13:19:09.361] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service mixin
+[0212月2026 13:19:09.361] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformation service fml
+[0212月2026 13:19:09.361] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Setting up basic FML game directories
+[0212月2026 13:19:09.362] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path GAMEDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data
+[0212月2026 13:19:09.362] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path MODSDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\mods
+[0212月2026 13:19:09.362] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path CONFIGDIR is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config
+[0212月2026 13:19:09.362] [main/DEBUG] [net.minecraftforge.fml.loading.FMLPaths/CORE]: Path FMLCONFIG is D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\fml.toml
+[0212月2026 13:19:09.362] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Loading configuration
+[0212月2026 13:19:09.365] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Preparing ModFile
+[0212月2026 13:19:09.369] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Preparing launch handler
+[0212月2026 13:19:09.369] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Using forgedatauserdev as launch service
+[0212月2026 13:19:09.383] [main/DEBUG] [net.minecraftforge.fml.loading.FMLLoader/CORE]: Received command line version data  : VersionInfo[forgeVersion=47.4.28, mcVersion=1.20.1, mcpVersion=20230612.114412, forgeGroup=net.minecraftforge]
+[0212月2026 13:19:09.386] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformation service fml
+[0212月2026 13:19:09.386] [main/DEBUG] [cpw.mods.modlauncher.NameMappingServiceHandler/MODLAUNCHER]: Current naming domain is 'mcp'
+[0212月2026 13:19:09.388] [main/DEBUG] [cpw.mods.modlauncher.NameMappingServiceHandler/MODLAUNCHER]: Identified name mapping providers {srg=srgtomcp:1234}
+[0212月2026 13:19:09.388] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Transformation services begin scanning
+[0212月2026 13:19:09.389] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service mixin
+[0212月2026 13:19:09.390] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service mixin
+[0212月2026 13:19:09.390] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Beginning scan trigger - transformation service fml
+[0212月2026 13:19:09.390] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Initiating mod scan
+[0212月2026 13:19:09.408] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModListHandler/CORE]: Found mod coordinates from lists: []
+[0212月2026 13:19:09.412] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/CORE]: Found Mod Locators : (mods folder:null),(maven libs:null),(exploded directory:null),(minecraft:null),(userdev classpath:null)
+[0212月2026 13:19:09.412] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/CORE]: Found Dependency Locators : (JarInJar:null)
+[0212月2026 13:19:09.422] [main/DEBUG] [net.minecraftforge.fml.loading.targets.CommonLaunchHandler/CORE]: Got mod coordinates kaleidoscope_flora%%D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\resources\main;kaleidoscope_flora%%D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\classes\java\main from env
+[0212月2026 13:19:09.424] [main/DEBUG] [net.minecraftforge.fml.loading.targets.CommonLaunchHandler/CORE]: Found supplied mod coordinates [{kaleidoscope_flora=[D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\resources\main, D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\classes\java\main]}]
+[0212月2026 13:19:09.723] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[0212月2026 13:19:09.730] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.28\2f0765ea31561e9dfaf8eb8b54ac0548cd857559\javafmllanguage-1.20.1-47.4.28.jar
+[0212月2026 13:19:09.730] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.28\2f0765ea31561e9dfaf8eb8b54ac0548cd857559\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[0212月2026 13:19:09.737] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.28\4e54a5f415a61888bd9c5d61b140ae5f86bf665f\lowcodelanguage-1.20.1-47.4.28.jar
+[0212月2026 13:19:09.738] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.28\4e54a5f415a61888bd9c5d61b140ae5f86bf665f\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[0212月2026 13:19:09.745] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.28\4d3efb7da0466927cc5b1e4487c3d3c33ba842d0\mclanguage-1.20.1-47.4.28.jar
+[0212月2026 13:19:09.745] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.28\4d3efb7da0466927cc5b1e4487c3d3c33ba842d0\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[0212月2026 13:19:09.752] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.28\99808794b6f9f27ca527ad9db1203409fb8552f8\fmlcore-1.20.1-47.4.28.jar
+[0212月2026 13:19:09.752] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file E:\Minecraft MOD\IDEA\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.28\99808794b6f9f27ca527ad9db1203409fb8552f8\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[0212月2026 13:19:09.757] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\resources\main
+[0212月2026 13:19:09.764] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file main with {kaleidoscope_flora} mods - versions {1.0.0}
+[0212月2026 13:19:09.764] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate /
+[0212月2026 13:19:09.767] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.4.28}
+[0212月2026 13:19:09.791] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\kaleidoscope-cookery\1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1\kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.794] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar with {kaleidoscope_cookery} mods - versions {1.7.0-forge+mc1.20.1}
+[0212月2026 13:19:09.801] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\patchouli-306770\7731017_mapped_parchment_2023.09.03-1.20.1\patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.804] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar with {patchouli} mods - versions {1.20.1-85-FORGE}
+[0212月2026 13:19:09.815] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\vanillabackport-417430\9318528_mapped_parchment_2023.09.03-1.20.1\vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.816] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar with {vanillabackport} mods - versions {1.2.2}
+[0212月2026 13:19:09.823] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\platform-997634\9318515_mapped_parchment_2023.09.03-1.20.1\platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.823] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar with {platform} mods - versions {1.4.2}
+[0212月2026 13:19:09.830] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\jei-238222\7391695_mapped_parchment_2023.09.03-1.20.1\jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.832] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar with {jei} mods - versions {15.20.0.129}
+[0212月2026 13:19:09.840] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\kaleidoscope-cookery\1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1\kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.841] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar with {kaleidoscope_cookery} mods - versions {1.7.0-forge+mc1.20.1}
+[0212月2026 13:19:09.848] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\patchouli-306770\7731017_mapped_parchment_2023.09.03-1.20.1\patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.849] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar with {patchouli} mods - versions {1.20.1-85-FORGE}
+[0212月2026 13:19:09.859] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\vanillabackport-417430\9318528_mapped_parchment_2023.09.03-1.20.1\vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.860] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar with {vanillabackport} mods - versions {1.2.2}
+[0212月2026 13:19:09.867] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\platform-997634\9318515_mapped_parchment_2023.09.03-1.20.1\platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.867] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar with {platform} mods - versions {1.4.2}
+[0212月2026 13:19:09.875] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\jei-238222\7391695_mapped_parchment_2023.09.03-1.20.1\jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:09.876] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar with {jei} mods - versions {15.20.0.129}
+[0212月2026 13:19:09.885] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid vanillabackport, selecting most recent based on version data
+[0212月2026 13:19:09.886] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar for modid vanillabackport with version 1.2.2
+[0212月2026 13:19:09.886] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid kaleidoscope_cookery, selecting most recent based on version data
+[0212月2026 13:19:09.886] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar for modid kaleidoscope_cookery with version 1.7.0-forge+mc1.20.1
+[0212月2026 13:19:09.886] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid patchouli, selecting most recent based on version data
+[0212月2026 13:19:09.886] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar for modid patchouli with version 1.20.1-85-FORGE
+[0212月2026 13:19:09.887] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid platform, selecting most recent based on version data
+[0212月2026 13:19:09.887] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar for modid platform with version 1.4.2
+[0212月2026 13:19:09.887] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid jei, selecting most recent based on version data
+[0212月2026 13:19:09.887] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar for modid jei with version 15.20.0.129
+[0212月2026 13:19:09.896] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar, it does not contain dependency information.
+[0212月2026 13:19:09.896] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar, it does not contain dependency information.
+[0212月2026 13:19:09.896] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar, it does not contain dependency information.
+[0212月2026 13:19:09.896] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from , it does not contain dependency information.
+[0212月2026 13:19:09.897] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar, it does not contain dependency information.
+[0212月2026 13:19:09.897] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from main, it does not contain dependency information.
+[0212月2026 13:19:09.897] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar, it does not contain dependency information.
+[0212月2026 13:19:09.897] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from mclanguage-1.20.1-47.4.28.jar, it does not contain dependency information.
+[0212月2026 13:19:09.898] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from javafmllanguage-1.20.1-47.4.28.jar, it does not contain dependency information.
+[0212月2026 13:19:09.898] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from fmlcore-1.20.1-47.4.28.jar, it does not contain dependency information.
+[0212月2026 13:19:09.898] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from lowcodelanguage-1.20.1-47.4.28.jar, it does not contain dependency information.
+[0212月2026 13:19:09.979] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.AbstractJarFileDependencyLocator/]: Failed to load resource META-INF\jarjar\metadata.json from MixinExtras-0.5.0.jar, it does not contain dependency information.
+[0212月2026 13:19:10.023] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[0212月2026 13:19:10.025] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar with {minecraft} mods - versions {1.20.1}
+[0212月2026 13:19:10.027] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1\forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[0212月2026 13:19:10.028] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\vanillabackport-417430\9318528_mapped_parchment_2023.09.03-1.20.1\vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:26.851] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar with {vanillabackport} mods - versions {1.2.2}
+[0212月2026 13:19:26.851] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\vanillabackport-417430\9318528_mapped_parchment_2023.09.03-1.20.1\vanillabackport-417430-9318528_mapped_parchment_2023.09.03-1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[0212月2026 13:19:26.851] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate /
+[0212月2026 13:19:26.852] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file  with {forge} mods - versions {47.4.28}
+[0212月2026 13:19:26.852] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file / with languages [LanguageSpec[languageName=javafml, acceptedVersions=[24,]]]
+[0212月2026 13:19:26.854] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Found coremod field_to_method with Javascript path coremods/field_to_method.js
+[0212月2026 13:19:26.854] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Found coremod field_to_instanceof with Javascript path coremods/field_to_instanceof.js
+[0212月2026 13:19:26.854] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Found coremod add_bouncer_method with Javascript path coremods/add_bouncer_method.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Found coremod method_redirector with Javascript path coremods/method_redirector.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Found coremod coremods/field_to_method.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Found coremod coremods/field_to_instanceof.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Found coremod coremods/add_bouncer_method.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Found coremod coremods/method_redirector.js
+[0212月2026 13:19:26.855] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\kaleidoscope-cookery\1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1\kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:26.856] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar with {kaleidoscope_cookery} mods - versions {1.7.0-forge+mc1.20.1}
+[0212月2026 13:19:26.856] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\kaleidoscope-cookery\1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1\kaleidoscope-cookery-1.7.0-forge+mc1.20.1_mapped_parchment_2023.09.03-1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[0212月2026 13:19:26.856] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\patchouli-306770\7731017_mapped_parchment_2023.09.03-1.20.1\patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:26.857] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar with {patchouli} mods - versions {1.20.1-85-FORGE}
+[0212月2026 13:19:26.857] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\patchouli-306770\7731017_mapped_parchment_2023.09.03-1.20.1\patchouli-306770-7731017_mapped_parchment_2023.09.03-1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[0212月2026 13:19:26.857] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\resources\main
+[0212月2026 13:19:26.858] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file main with {kaleidoscope_flora} mods - versions {1.0.0}
+[0212月2026 13:19:26.859] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\resources\main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[0212月2026 13:19:26.859] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\platform-997634\9318515_mapped_parchment_2023.09.03-1.20.1\platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:26.860] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar with {platform} mods - versions {1.4.2}
+[0212月2026 13:19:26.860] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\platform-997634\9318515_mapped_parchment_2023.09.03-1.20.1\platform-997634-9318515_mapped_parchment_2023.09.03-1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[39,)]]
+[0212月2026 13:19:26.860] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Considering mod file candidate E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\jei-238222\7391695_mapped_parchment_2023.09.03-1.20.1\jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar
+[0212月2026 13:19:26.860] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar with {jei} mods - versions {15.20.0.129}
+[0212月2026 13:19:26.861] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\jei-238222\7391695_mapped_parchment_2023.09.03-1.20.1\jei-238222-7391695_mapped_parchment_2023.09.03-1.20.1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[47,)]]
+[0212月2026 13:19:26.861] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file  with languages []
+[0212月2026 13:19:26.861] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file  with languages []
+[0212月2026 13:19:26.861] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file  with languages []
+[0212月2026 13:19:26.861] [main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFile/LOADING]: Loading mod file  with languages []
+[0212月2026 13:19:26.862] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: End scan trigger - transformation service fml
+[0212月2026 13:19:26.874] [main/DEBUG] [net.minecraftforge.fml.loading.LanguageLoadingProvider/CORE]: Found 3 language providers
+[0212月2026 13:19:26.875] [main/DEBUG] [net.minecraftforge.fml.loading.LanguageLoadingProvider/CORE]: Found language provider minecraft, version 1.0
+[0212月2026 13:19:26.875] [main/DEBUG] [net.minecraftforge.fml.loading.LanguageLoadingProvider/CORE]: Found language provider lowcodefml, version 47
+[0212月2026 13:19:26.876] [main/DEBUG] [net.minecraftforge.fml.loading.LanguageLoadingProvider/CORE]: Found language provider javafml, version 47
+[0212月2026 13:19:26.881] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid MixinExtras, selecting most recent based on version data
+[0212月2026 13:19:26.881] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file MixinExtras-0.5.0.jar for modid MixinExtras with version 0.5.0
+[0212月2026 13:19:26.882] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Found 2 mods for first modid mixinextras, selecting most recent based on version data
+[0212月2026 13:19:26.882] [main/DEBUG] [net.minecraftforge.fml.loading.UniqueModListBuilder/]: Selected file mixinextras-forge-0.5.0.jar for modid mixinextras with version 0.5.0
+[0212月2026 13:19:26.883] [main/DEBUG] [net.minecraftforge.fml.loading.ModSorter/]: Configured system mods: [minecraft, forge]
+[0212月2026 13:19:26.883] [main/DEBUG] [net.minecraftforge.fml.loading.ModSorter/]: Found system mod: minecraft
+[0212月2026 13:19:26.884] [main/DEBUG] [net.minecraftforge.fml.loading.ModSorter/]: Found system mod: forge
+[0212月2026 13:19:26.888] [main/DEBUG] [net.minecraftforge.fml.loading.ModSorter/LOADING]: Found 13 mod requirements (13 mandatory, 0 optional)
+[0212月2026 13:19:26.889] [main/DEBUG] [net.minecraftforge.fml.loading.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[0212月2026 13:19:27.314] [main/DEBUG] [net.minecraftforge.fml.loading.MCPNamingService/CORE]: Loaded 31014 field mappings from fields.csv
+[0212月2026 13:19:27.360] [main/DEBUG] [net.minecraftforge.fml.loading.MCPNamingService/CORE]: Loaded 34318 method mappings from methods.csv
+[0212月2026 13:19:27.427] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler/MODLAUNCHER]: Transformation services loading transformers
+[0212月2026 13:19:27.427] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service mixin
+[0212月2026 13:19:27.428] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service mixin
+[0212月2026 13:19:27.428] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initializing transformers for transformation service fml
+[0212月2026 13:19:27.428] [main/DEBUG] [net.minecraftforge.fml.loading.FMLServiceProvider/CORE]: Loading coremod transformers
+[0212月2026 13:19:27.429] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_method.js
+[0212月2026 13:19:27.572] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[0212月2026 13:19:27.572] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: Loading CoreMod from coremods/field_to_instanceof.js
+[0212月2026 13:19:27.640] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[0212月2026 13:19:27.641] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: Loading CoreMod from coremods/add_bouncer_method.js
+[0212月2026 13:19:27.678] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[0212月2026 13:19:27.679] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: Loading CoreMod from coremods/method_redirector.js
+[0212月2026 13:19:27.724] [main/DEBUG] [net.minecraftforge.coremod.CoreModEngine/COREMOD]: CoreMod loaded successfully
+[0212月2026 13:19:27.738] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@1d50a7ca to Target : CLASS {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[0212月2026 13:19:27.740] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@27329d2a to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[0212月2026 13:19:27.740] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@7978e022 to Target : CLASS {Lnet/minecraft/world/effect/MobEffectInstance;} {} {V}
+[0212月2026 13:19:27.740] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@2f894ad9 to Target : CLASS {Lnet/minecraft/world/level/block/LiquidBlock;} {} {V}
+[0212月2026 13:19:27.740] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@5afbd567 to Target : CLASS {Lnet/minecraft/world/item/BucketItem;} {} {V}
+[0212月2026 13:19:27.740] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@6993c8df to Target : CLASS {Lnet/minecraft/world/level/block/StairBlock;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@57545c3f to Target : CLASS {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@326e0b8e to Target : CLASS {Lnet/minecraft/world/item/ItemStack;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@36baa049 to Target : CLASS {Lnet/minecraft/network/play/client/CClientSettingsPacket;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[0212月2026 13:19:27.741] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[0212月2026 13:19:27.742] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[0212月2026 13:19:27.743] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[0212月2026 13:19:27.744] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[0212月2026 13:19:27.744] [main/DEBUG] [cpw.mods.modlauncher.TransformStore/MODLAUNCHER]: Adding transformer net.minecraftforge.coremod.transformer.CoreModClassTransformer@41184371 to Target : CLASS {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[0212月2026 13:19:27.744] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator/MODLAUNCHER]: Initialized transformers for transformation service fml
+[0212月2026 13:19:28.713] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[0212月2026 13:19:28.713] [main/DEBUG] [mixin/]: Registering mixin config: kaleidoscope_flora.mixins.json
+[0212月2026 13:19:28.734] [main/DEBUG] [mixin/]: Compatibility level JAVA_17 specified by kaleidoscope_flora.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[0212月2026 13:19:28.738] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[0212月2026 13:19:28.739] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[0212月2026 13:19:28.739] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(vanillabackport)
+[0212月2026 13:19:28.739] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(vanillabackport)
+[0212月2026 13:19:28.740] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(vanillabackport)
+[0212月2026 13:19:28.740] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(vanillabackport)
+[0212月2026 13:19:28.740] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(vanillabackport)
+[0212月2026 13:19:28.740] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(vanillabackport)]
+[0212月2026 13:19:28.740] [main/DEBUG] [mixin/]: Registering mixin config: vanillabackport.mixins.json
+[0212月2026 13:19:28.743] [main/DEBUG] [mixin/]: Registering mixin config: vanillabackport.forge.mixins.json
+[0212月2026 13:19:28.745] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[0212月2026 13:19:28.745] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[0212月2026 13:19:28.745] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(kaleidoscope_cookery)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(kaleidoscope_cookery)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(kaleidoscope_cookery)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(kaleidoscope_cookery)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(kaleidoscope_cookery)
+[0212月2026 13:19:28.746] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(kaleidoscope_cookery)]
+[0212月2026 13:19:28.747] [main/DEBUG] [mixin/]: Registering mixin config: kaleidoscope_cookery.mixins.json
+[0212月2026 13:19:28.749] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(forge)
+[0212月2026 13:19:28.749] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(forge)
+[0212月2026 13:19:28.749] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(forge)
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(forge)
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(forge)
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(patchouli)
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(patchouli)
+[0212月2026 13:19:28.750] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(patchouli)
+[0212月2026 13:19:28.751] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(patchouli)
+[0212月2026 13:19:28.751] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(patchouli)
+[0212月2026 13:19:28.751] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(patchouli)]
+[0212月2026 13:19:28.751] [main/DEBUG] [mixin/]: Registering mixin config: patchouli_xplat.mixins.json
+[0212月2026 13:19:28.753] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(kaleidoscope_flora)
+[0212月2026 13:19:28.754] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(kaleidoscope_flora)
+[0212月2026 13:19:28.754] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(kaleidoscope_flora)
+[0212月2026 13:19:28.754] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(kaleidoscope_flora)
+[0212月2026 13:19:28.754] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(kaleidoscope_flora)
+[0212月2026 13:19:28.754] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(kaleidoscope_flora)]
+[0212月2026 13:19:28.755] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(platform)
+[0212月2026 13:19:28.755] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(platform)
+[0212月2026 13:19:28.755] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(platform)
+[0212月2026 13:19:28.755] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(platform)
+[0212月2026 13:19:28.756] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(platform)
+[0212月2026 13:19:28.756] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(platform)]
+[0212月2026 13:19:28.756] [main/DEBUG] [mixin/]: Registering mixin config: platform.mixins.json
+[0212月2026 13:19:28.759] [main/DEBUG] [mixin/]: Registering mixin config: platform-common.mixins.json
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(jei)
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(jei)
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(jei)
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(jei)
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(jei)
+[0212月2026 13:19:28.761] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(jei)]
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(MixinExtras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(MixinExtras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(MixinExtras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(MixinExtras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(MixinExtras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(MixinExtras)]
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Adding mixin platform agents for container SecureJarResource(mixinextras)
+[0212月2026 13:19:28.762] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(mixinextras)
+[0212月2026 13:19:28.763] [main/DEBUG] [mixin/]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(mixinextras)
+[0212月2026 13:19:28.763] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for SecureJarResource(mixinextras)
+[0212月2026 13:19:28.763] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container SecureJarResource(mixinextras)
+[0212月2026 13:19:28.763] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixinextras)]
+[0212月2026 13:19:28.763] [main/DEBUG] [mixin/]: Registering mixin config: mixinextras.init.mixins.json
+[0212月2026 13:19:28.765] [main/DEBUG] [mixin/]: inject() running with 11 agents
+[0212月2026 13:19:28.765] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(vanillabackport)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(kaleidoscope_cookery)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(forge)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(patchouli)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(kaleidoscope_flora)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(platform)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(jei)]
+[0212月2026 13:19:28.766] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(MixinExtras)]
+[0212月2026 13:19:28.767] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixinextras)]
+[0212月2026 13:19:28.767] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, E:\Minecraft MOD\IDEA\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, kaleidoscope_flora, --all, --output, D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\src\generated\resources, --existing, D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\src\main\resources]
+[0212月2026 13:19:28.829] [main/DEBUG] [mixin/]: Error cleaning class output directory: .mixin.out
+[0212月2026 13:19:28.831] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[0212月2026 13:19:28.832] [main/DEBUG] [mixin/]: Selecting config kaleidoscope_flora.mixins.json
+[0212月2026 13:19:28.838] [main/DEBUG] [mixin/]: Selecting config vanillabackport.mixins.json
+[0212月2026 13:19:29.104] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-common-1.20.1-common-refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.105] [main/DEBUG] [mixin/]: Selecting config vanillabackport.forge.mixins.json
+[0212月2026 13:19:29.106] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-forge-1.20.1-forge-refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.106] [main/DEBUG] [mixin/]: Selecting config kaleidoscope_cookery.mixins.json
+[0212月2026 13:19:29.107] [main/INFO] [mixin/]: Remapping refMap kaleidoscope_cookery.refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.107] [main/DEBUG] [mixin/]: Selecting config patchouli_xplat.mixins.json
+[0212月2026 13:19:29.108] [main/INFO] [mixin/]: Remapping refMap patchouli.refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.108] [main/DEBUG] [mixin/]: Selecting config platform.mixins.json
+[0212月2026 13:19:29.109] [main/INFO] [mixin/]: Remapping refMap Platform-forge-1.20.1-forge-refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.109] [main/DEBUG] [mixin/]: Selecting config platform-common.mixins.json
+[0212月2026 13:19:29.110] [main/INFO] [mixin/]: Remapping refMap Platform-common-1.20.1-common-refmap.json using D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\build\createSrgToMcp\output.srg
+[0212月2026 13:19:29.110] [main/DEBUG] [mixin/]: Selecting config mixinextras.init.mixins.json
+[0212月2026 13:19:29.177] [main/DEBUG] [MixinExtras|Service/]: com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0) is taking over from null
+[0212月2026 13:19:29.212] [main/DEBUG] [mixin/]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[0212月2026 13:19:29.213] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[0212月2026 13:19:29.214] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[0212月2026 13:19:29.216] [main/DEBUG] [mixin/]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[0212月2026 13:19:29.218] [main/DEBUG] [mixin/]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[0212月2026 13:19:29.220] [main/DEBUG] [mixin/]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[0212月2026 13:19:29.233] [main/DEBUG] [mixin/]: Preparing kaleidoscope_flora.mixins.json (3)
+[0212月2026 13:19:29.262] [main/DEBUG] [mixin/]: Preparing vanillabackport.mixins.json (180)
+[0212月2026 13:19:29.360] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/biome/Biome
+[0212月2026 13:19:29.514] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/NaturalSpawner
+[0212月2026 13:19:29.659] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Zombie
+[0212月2026 13:19:29.716] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[0212月2026 13:19:29.748] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/leaves/LeavesType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.leaves.LeavesType)
+[0212月2026 13:19:29.749] [main/DEBUG] [mixin/]: Skipping virtual target net.mehvahdjukaar.moonlight.api.set.leaves.LeavesType for vanillabackport.mixins.json:compat.everycomp.LeavesTypeMixin
+[0212月2026 13:19:29.750] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/stone_zone/api/set/stone/StoneType (java.lang.ClassNotFoundException: net.mehvahdjukaar.stone_zone.api.set.stone.StoneType)
+[0212月2026 13:19:29.750] [main/DEBUG] [mixin/]: Skipping virtual target net.mehvahdjukaar.stone_zone.api.set.stone.StoneType for vanillabackport.mixins.json:compat.everycomp.StoneTypeMixin
+[0212月2026 13:19:29.753] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/wood/WoodType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.wood.WoodType)
+[0212月2026 13:19:29.753] [main/DEBUG] [mixin/]: Skipping virtual target net.mehvahdjukaar.moonlight.api.set.wood.WoodType for vanillabackport.mixins.json:compat.everycomp.WoodTypeMixin
+[0212月2026 13:19:29.755] [main/WARN] [mixin/]: Error loading class: jeresources/api/util/BiomeHelper (java.lang.ClassNotFoundException: jeresources.api.util.BiomeHelper)
+[0212月2026 13:19:29.755] [main/DEBUG] [mixin/]: Skipping virtual target jeresources.api.util.BiomeHelper for vanillabackport.mixins.json:compat.jer.BiomeHelperMixin
+[0212月2026 13:19:29.757] [main/WARN] [mixin/]: Error loading class: yalter/mousetweaks/Main (java.lang.ClassNotFoundException: yalter.mousetweaks.Main)
+[0212月2026 13:19:29.757] [main/DEBUG] [mixin/]: Skipping virtual target yalter.mousetweaks.Main for vanillabackport.mixins.json:compat.mousetweaks.MainMixin
+[0212月2026 13:19:29.854] [main/DEBUG] [mixin/]: Preparing vanillabackport.forge.mixins.json (2)
+[0212月2026 13:19:29.861] [main/DEBUG] [mixin/]: Preparing kaleidoscope_cookery.mixins.json (7)
+[0212月2026 13:19:29.867] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/Villager
+[0212月2026 13:19:29.914] [main/DEBUG] [mixin/]: Preparing patchouli_xplat.mixins.json (10)
+[0212月2026 13:19:29.922] [main/DEBUG] [mixin/]: Preparing platform.mixins.json (7)
+[0212月2026 13:19:29.927] [main/DEBUG] [mixin/]: Preparing platform-common.mixins.json (29)
+[0212月2026 13:19:29.951] [main/DEBUG] [mixin/]: Preparing mixinextras.init.mixins.json (0)
+[0212月2026 13:19:29.976] [main/DEBUG] [mixin/]: Inner class com/blackgear/vanillabackport/core/mixin/common/controllable_mounts/CamelMixin$1 in com/blackgear/vanillabackport/core/mixin/common/controllable_mounts/CamelMixin on net/minecraft/world/entity/animal/camel/Camel gets unique name net/minecraft/world/entity/animal/camel/Camel$Anonymous$2f86288e523744b095973355bd83bd7d
+[0212月2026 13:19:29.998] [main/DEBUG] [mixin/]: Inner class com/blackgear/vanillabackport/core/mixin/common/worldgen/sulfur_caves/SurfaceContextMixin$1 in com/blackgear/vanillabackport/core/mixin/common/worldgen/sulfur_caves/SurfaceContextMixin on net/minecraft/world/level/levelgen/SurfaceRules$Context gets unique name net/minecraft/world/level/levelgen/SurfaceRules$Context$Anonymous$030ca418f02c477e90051caca3852a21
+[0212月2026 13:19:30.040] [main/DEBUG] [mixin/]: Prepared 233 mixins in 1.207 sec (5.2ms avg) (0ms load, 0ms transform, 0ms plugin)
+[0212月2026 13:19:30.150] [main/DEBUG] [io.netty.util.internal.logging.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[0212月2026 13:19:30.153] [main/DEBUG] [io.netty.util.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[0212月2026 13:19:30.153] [main/DEBUG] [io.netty.util.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[0212月2026 13:19:30.253] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[0212月2026 13:19:30.255] [main/DEBUG] [mixin/]: Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[0212月2026 13:19:30.256] [main/DEBUG] [mixin/]: Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[0212月2026 13:19:30.257] [main/DEBUG] [mixin/]: Registering new injector for @ExpressionInjectorWrapper with com.llamalad7.mixinextras.expression.impl.wrapper.ExpressionInjectorWrapperInjectionInfo
+[0212月2026 13:19:30.271] [main/DEBUG] [mixin/]: Mixing common.ResourceLocationMixin from platform-common.mixins.json into net.minecraft.resources.ResourceLocation
+[0212月2026 13:19:30.339] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [kaleidoscope_flora]
+[0212月2026 13:19:30.348] [main/DEBUG] [mixin/]: Mixing common.registries.MappedRegistryMixin from vanillabackport.mixins.json into net.minecraft.core.MappedRegistry
+[0212月2026 13:19:30.349] [main/DEBUG] [mixin/]: Mixing access.MappedRegistryAccessor from platform-common.mixins.json into net.minecraft.core.MappedRegistry
+[0212月2026 13:19:30.445] [main/DEBUG] [mixin/]: Mixing common.access.ReferenceAccessor from vanillabackport.mixins.json into net.minecraft.core.Holder$Reference
+[0212月2026 13:19:30.464] [main/DEBUG] [mixin/]: Mixing common.registries.HolderReferenceMixin from vanillabackport.mixins.json into net.minecraft.core.Holder$Reference
+[0212月2026 13:19:30.495] [main/DEBUG] [mixin/]: Mixing common.registries.BlockCallbacksMixin from vanillabackport.forge.mixins.json into net.minecraftforge.registries.GameData$BlockCallbacks
+[0212月2026 13:19:30.513] [main/DEBUG] [mixin/]: Mixing common.extension.block.BlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.Block
+[0212月2026 13:19:30.517] [main/DEBUG] [mixin/]: Mixing BlockMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.level.block.Block
+[0212月2026 13:19:30.526] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+[0212月2026 13:19:30.563] [main/DEBUG] [mixin/]: Mixing common.extension.block.BlockBehaviourMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour
+[0212月2026 13:19:30.575] [main/DEBUG] [mixin/]: Mixing PetalFilmMixin from kaleidoscope_flora.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase
+[0212月2026 13:19:30.601] [main/DEBUG] [mixin/]: Mixing common.access.EntityAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.627] [main/DEBUG] [mixin/]: Mixing common.attributes.EntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.648] [main/DEBUG] [mixin/]: Mixing common.entity_movement.EntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.651] [main/DEBUG] [mixin/]: Mixing common.extension.entity.EntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.652] [main/DEBUG] [mixin/]: Mixing common.waypoints.EntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.657] [main/DEBUG] [mixin/]: Mixing common.synced_data.EntityMixin from platform-common.mixins.json into net.minecraft.world.entity.Entity
+[0212月2026 13:19:30.772] [main/DEBUG] [mixin/]: Mixing common.access.LivingEntityAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.780] [main/DEBUG] [mixin/]: Mixing common.attributes.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.789] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.792] [main/DEBUG] [mixin/]: Mixing common.grace_time_weapon.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.793] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$readAdditionalSaveData$0(Lnet/minecraft/world/phys/Vec3;)V to md843f72$lambda$vb$readAdditionalSaveData$0$0 in vanillabackport.mixins.json:common.grace_time_weapon.LivingEntityMixin
+[0212月2026 13:19:30.802] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.826] [main/DEBUG] [mixin/]: Mixing common.straw_bed.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.827] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$onStopSleeping$3(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;Lnet/minecraft/core/BlockPos;)V to md843f72$lambda$vb$onStopSleeping$3$1 in vanillabackport.mixins.json:common.straw_bed.LivingEntityMixin
+[0212月2026 13:19:30.827] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$onStopSleeping$2(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/Vec3; to md843f72$lambda$vb$onStopSleeping$2$2 in vanillabackport.mixins.json:common.straw_bed.LivingEntityMixin
+[0212月2026 13:19:30.827] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$onGetBedOrientation$1(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lnet/minecraft/core/BlockPos;)V to md843f72$lambda$vb$onGetBedOrientation$1$3 in vanillabackport.mixins.json:common.straw_bed.LivingEntityMixin
+[0212月2026 13:19:30.827] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$onCheckBedExists$0(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/core/BlockPos;)Ljava/lang/Boolean; to md843f72$lambda$vb$onCheckBedExists$0$4 in vanillabackport.mixins.json:common.straw_bed.LivingEntityMixin
+[0212月2026 13:19:30.836] [main/DEBUG] [mixin/]: Mixing common.waypoints.LivingEntityMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.838] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$addAdditionalSaveData$0(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/nbt/Tag;)V to md843f72$lambda$vb$addAdditionalSaveData$0$5 in vanillabackport.mixins.json:common.waypoints.LivingEntityMixin
+[0212月2026 13:19:30.843] [main/DEBUG] [mixin/]: Mixing LivingEntityMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.845] [main/DEBUG] [mixin/]: Mixing common.attributes.LivingEntityMixin from platform-common.mixins.json into net.minecraft.world.entity.LivingEntity
+[0212月2026 13:19:30.884] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/effect/MobEffectInstance
+[0212月2026 13:19:31.092] [main/DEBUG] [mixin/]: Mixing common.access.LevelAccessor from vanillabackport.mixins.json into net.minecraft.world.level.Level
+[0212月2026 13:19:31.096] [main/DEBUG] [mixin/]: Mixing common.extension.sound.LevelMixin from vanillabackport.mixins.json into net.minecraft.world.level.Level
+[0212月2026 13:19:31.112] [main/DEBUG] [mixin/]: Mixing common.extension.sound.ServerLevelMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerLevel
+[0212月2026 13:19:31.118] [main/DEBUG] [mixin/]: Mixing common.weathering_lightning_rods.ServerLevelMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerLevel
+[0212月2026 13:19:31.118] [main/DEBUG] [mixin/]: Discarding sythetic bridge method synthetic in getChunk because existing method in vanillabackport.mixins.json:common.weathering_lightning_rods.ServerLevelMixin is compatible
+[0212月2026 13:19:31.118] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$findLightningRods$2(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos; to md843f72$lambda$findLightningRods$2$0 in vanillabackport.mixins.json:common.weathering_lightning_rods.ServerLevelMixin
+[0212月2026 13:19:31.119] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$findLightningRods$1(Lnet/minecraft/core/BlockPos;)Z to md843f72$lambda$findLightningRods$1$1 in vanillabackport.mixins.json:common.weathering_lightning_rods.ServerLevelMixin
+[0212月2026 13:19:31.119] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$findLightningRods$0(Lnet/minecraft/core/Holder;)Z to md843f72$lambda$findLightningRods$0$2 in vanillabackport.mixins.json:common.weathering_lightning_rods.ServerLevelMixin
+[0212月2026 13:19:31.140] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.PlayerMixin from vanillabackport.mixins.json into net.minecraft.world.entity.player.Player
+[0212月2026 13:19:31.168] [main/DEBUG] [mixin/]: Mixing common.waypoints.PlayerMixin from vanillabackport.mixins.json into net.minecraft.world.entity.player.Player
+[0212月2026 13:19:31.250] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/EntityType
+[0212月2026 13:19:31.269] [main/DEBUG] [mixin/]: Mixing common.zombie_horses.EntityTypeMixin from vanillabackport.mixins.json into net.minecraft.world.entity.EntityType
+[0212月2026 13:19:31.282] [main/DEBUG] [mixin/]: Mixing common.access.MobEffectAccessor from vanillabackport.mixins.json into net.minecraft.world.effect.MobEffect
+[0212月2026 13:19:31.283] [main/DEBUG] [mixin/]: Renaming @Invoker method createMobEffect(Lnet/minecraft/world/effect/MobEffectCategory;I)Lnet/minecraft/world/effect/MobEffect; to createMobEffect_$md$843f72$0 in vanillabackport.mixins.json:common.access.MobEffectAccessor
+[0212月2026 13:19:31.290] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.EnchantmentMixin from vanillabackport.mixins.json into net.minecraft.world.item.enchantment.Enchantment
+[0212月2026 13:19:31.301] [main/DEBUG] [mixin/]: Mixing common.BlockEntityTypeMixin from platform-common.mixins.json into net.minecraft.world.level.block.entity.BlockEntityType
+[0212月2026 13:19:31.319] [main/DEBUG] [mixin/]: Mixing common.access.ArgumentTypeInfosAccessor from vanillabackport.mixins.json into net.minecraft.commands.synchronization.ArgumentTypeInfos
+[0212月2026 13:19:31.319] [main/DEBUG] [mixin/]: Renaming @Accessor method getBY_CLASS()Ljava/util/Map; to getBY_CLASS_$md$843f72$0 in vanillabackport.mixins.json:common.access.ArgumentTypeInfosAccessor
+[0212月2026 13:19:31.334] [main/DEBUG] [mixin/]: Mixing access.SensorTypeAccessor from platform-common.mixins.json into net.minecraft.world.entity.ai.sensing.SensorType
+[0212月2026 13:19:31.334] [main/DEBUG] [mixin/]: Renaming @Invoker method createSensorType(Ljava/util/function/Supplier;)Lnet/minecraft/world/entity/ai/sensing/SensorType; to createSensorType_$md$843f72$0 in platform-common.mixins.json:access.SensorTypeAccessor
+[0212月2026 13:19:31.341] [main/DEBUG] [mixin/]: Mixing access.ActivityAccessor from platform-common.mixins.json into net.minecraft.world.entity.schedule.Activity
+[0212月2026 13:19:31.342] [main/DEBUG] [mixin/]: Renaming @Invoker method createActivity(Ljava/lang/String;)Lnet/minecraft/world/entity/schedule/Activity; to createActivity_$md$843f72$0 in platform-common.mixins.json:access.ActivityAccessor
+[0212月2026 13:19:31.372] [main/DEBUG] [mixin/]: Mixing common.access.TreeDecoratorTypeAccessor from vanillabackport.mixins.json into net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+[0212月2026 13:19:31.372] [main/DEBUG] [mixin/]: Renaming @Invoker method createTreeDecorator(Lcom/mojang/serialization/Codec;)Lnet/minecraft/world/level/levelgen/feature/treedecorators/TreeDecoratorType; to createTreeDecorator_$md$843f72$0 in vanillabackport.mixins.json:common.access.TreeDecoratorTypeAccessor
+[0212月2026 13:19:31.571] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/LiquidBlock
+[0212月2026 13:19:31.576] [main/DEBUG] [mixin/]: Mixing common.desert_ambient_sounds.SandBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.SandBlock
+[0212月2026 13:19:31.587] [main/DEBUG] [mixin/]: Mixing client.falling_leaves.LeavesBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.LeavesBlock
+[0212月2026 13:19:31.614] [main/DEBUG] [mixin/]: Mixing common.desert_ambient_sounds.DeadBushBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.DeadBushBlock
+[0212月2026 13:19:31.628] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/StairBlock
+[0212月2026 13:19:31.657] [main/DEBUG] [mixin/]: Mixing common.cactus_flowers.CactusBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.CactusBlock
+[0212月2026 13:19:31.688] [main/DEBUG] [mixin/]: Mixing common.copper_golem.CarvedPumpkinBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.CarvedPumpkinBlock
+[0212月2026 13:19:31.688] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$getOrCreateCopperGolemFull$3(Lnet/minecraft/world/level/block/state/BlockState;)Z to md843f72$lambda$getOrCreateCopperGolemFull$3$0 in vanillabackport.mixins.json:common.copper_golem.CarvedPumpkinBlockMixin
+[0212月2026 13:19:31.688] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$getOrCreateCopperGolemBase$2(Lnet/minecraft/world/level/block/state/BlockState;)Z to md843f72$lambda$getOrCreateCopperGolemBase$2$1 in vanillabackport.mixins.json:common.copper_golem.CarvedPumpkinBlockMixin
+[0212月2026 13:19:31.689] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$getWeatherStateFromPattern$1(Lnet/minecraft/world/level/block/Block;)Lnet/minecraft/world/level/block/WeatheringCopper; to md843f72$lambda$getWeatherStateFromPattern$1$2 in vanillabackport.mixins.json:common.copper_golem.CarvedPumpkinBlockMixin
+[0212月2026 13:19:31.689] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$getWeatherStateFromPattern$0(Lnet/minecraft/world/level/block/Block;)Z to md843f72$lambda$getWeatherStateFromPattern$0$3 in vanillabackport.mixins.json:common.copper_golem.CarvedPumpkinBlockMixin
+[0212月2026 13:19:31.746] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/block/FlowerPotBlock
+[0212月2026 13:19:31.811] [main/DEBUG] [mixin/]: Mixing PowderSnowBlockMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.level.block.PowderSnowBlock
+[0212月2026 13:19:31.823] [main/DEBUG] [mixin/]: Mixing common.weathering_lightning_rods.LightningRodBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.LightningRodBlock
+[0212月2026 13:19:31.840] [main/DEBUG] [mixin/]: Mixing common.decorated_pots.DecoratedPotBlockMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.DecoratedPotBlock
+[0212月2026 13:19:31.982] [main/DEBUG] [mixin/]: Mixing FallingBlockEntityMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.entity.item.FallingBlockEntity
+[0212月2026 13:19:32.064] [main/DEBUG] [mixin/]: Mixing common.access.BaseContainerBlockEntityAccessor from vanillabackport.mixins.json into net.minecraft.world.level.block.entity.BaseContainerBlockEntity
+[0212月2026 13:19:32.235] [main/DEBUG] [mixin/]: Mixing common.access.RangedAttributeAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.ai.attributes.RangedAttribute
+[0212月2026 13:19:32.238] [main/DEBUG] [mixin/]: Mixing common.attributes.RangedAttributeMixin from vanillabackport.mixins.json into net.minecraft.world.entity.ai.attributes.RangedAttribute
+[0212月2026 13:19:32.282] [main/DEBUG] [mixin/]: Mixing access.SimpleParticleTypeAccessor from platform-common.mixins.json into net.minecraft.core.particles.SimpleParticleType
+[0212月2026 13:19:32.284] [main/DEBUG] [mixin/]: Renaming @Invoker method createSimpleParticleType(Z)Lnet/minecraft/core/particles/SimpleParticleType; to createSimpleParticleType_$md$843f72$0 in platform-common.mixins.json:access.SimpleParticleTypeAccessor
+[0212月2026 13:19:32.358] [main/DEBUG] [mixin/]: Mixing common.access.ChestBlockEntityAccessor from vanillabackport.mixins.json into net.minecraft.world.level.block.entity.ChestBlockEntity
+[0212月2026 13:19:32.465] [main/DEBUG] [mixin/]: Mixing common.access.ProjectileAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.projectile.Projectile
+[0212月2026 13:19:32.485] [main/DEBUG] [mixin/]: Mixing common.access.PathfinderMobAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.PathfinderMob
+[0212月2026 13:19:32.498] [main/DEBUG] [mixin/]: Mixing common.access.MobAccessor from vanillabackport.mixins.json into net.minecraft.world.entity.Mob
+[0212月2026 13:19:32.502] [main/DEBUG] [mixin/]: Mixing common.equipment.MobMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Mob
+[0212月2026 13:19:32.503] [main/DEBUG] [mixin/]: Mixing common.extension.entity.MobMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Mob
+[0212月2026 13:19:32.505] [main/DEBUG] [mixin/]: Mixing common.leash_behavior.LeashBehaviorMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Mob
+[0212月2026 13:19:32.506] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.MobMixin from vanillabackport.mixins.json into net.minecraft.world.entity.Mob
+[0212月2026 13:19:32.643] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/ItemStack
+[0212月2026 13:19:32.975] [main/DEBUG] [mixin/]: Mixing common.access.BarrelBlockEntityAccessor from vanillabackport.mixins.json into net.minecraft.world.level.block.entity.BarrelBlockEntity
+[0212月2026 13:19:33.101] [main/DEBUG] [mixin/]: Mixing common.weathering_lightning_rods.LightningBoltMixin from vanillabackport.mixins.json into net.minecraft.world.entity.LightningBolt
+[0212月2026 13:19:33.181] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/frog/Tadpole
+[0212月2026 13:19:33.191] [main/DEBUG] [mixin/]: Mixing common.decorated_pots.DecoratedPotBlockEntityMixin from vanillabackport.mixins.json into net.minecraft.world.level.block.entity.DecoratedPotBlockEntity
+[0212月2026 13:19:33.194] [main/DEBUG] [mixin/]: Mixing common.blocks.entities.DecoratedPotBlockEntityMixin from vanillabackport.forge.mixins.json into net.minecraft.world.level.block.entity.DecoratedPotBlockEntity
+[0212月2026 13:19:33.233] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/BucketItem
+[0212月2026 13:19:33.240] [main/DEBUG] [mixin/]: Mixing MobBucketItemAccessor from kaleidoscope_cookery.mixins.json into net.minecraft.world.item.MobBucketItem
+[0212月2026 13:19:33.240] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/item/BucketItem
+[0212月2026 13:19:33.245] [main/DEBUG] [mixin/]: Mixing MobBucketItemMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.item.MobBucketItem
+[0212月2026 13:19:33.260] [main/DEBUG] [mixin/]: Mixing common.bundle_ui.BundleItemMixin from vanillabackport.mixins.json into net.minecraft.world.item.BundleItem
+[0212月2026 13:19:33.311] [main/DEBUG] [mixin/]: Mixing common.tool_efficiency.ShearsItemMixin from vanillabackport.mixins.json into net.minecraft.world.item.ShearsItem
+[0212月2026 13:19:33.311] [main/DEBUG] [mixin/]: Mixing common.ShearsItemMixin from platform-common.mixins.json into net.minecraft.world.item.ShearsItem
+[0212月2026 13:19:33.330] [main/DEBUG] [mixin/]: Mixing common.leash_behavior.FireworkRocketItemMixin from vanillabackport.mixins.json into net.minecraft.world.item.FireworkRocketItem
+[0212月2026 13:19:33.376] [main/DEBUG] [mixin/]: Mixing common.entity_movement.AbstractMinecartMixin from vanillabackport.mixins.json into net.minecraft.world.entity.vehicle.AbstractMinecart
+[0212月2026 13:19:33.400] [main/DEBUG] [mixin/]: Mixing common.access.ServerPlayerAccessor from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.410] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.ServerPlayerMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.414] [main/DEBUG] [mixin/]: Mixing common.ender_pearl_persistance.ServerPlayerMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.415] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$savePlayerEnderPearls$0(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/nbt/Tag;)V to md843f72$lambda$vb$savePlayerEnderPearls$0$0 in vanillabackport.mixins.json:common.ender_pearl_persistance.ServerPlayerMixin
+[0212月2026 13:19:33.417] [main/DEBUG] [mixin/]: Mixing common.entity_movement.ServerPlayerMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.418] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.ServerPlayerMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.419] [main/DEBUG] [mixin/]: Mixing common.straw_bed.ServerPlayerMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:33.419] [main/DEBUG] [mixin/]: Mixing common.attributes.ServerPlayerMixin from platform-common.mixins.json into net.minecraft.server.level.ServerPlayer
+[0212月2026 13:19:34.074] [main/DEBUG] [mixin/]: Mixing common.bat_animations.BatMixin from vanillabackport.mixins.json into net.minecraft.world.entity.ambient.Bat
+[0212月2026 13:19:34.086] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.MeleeAttackGoalMixin from vanillabackport.mixins.json into net.minecraft.world.entity.ai.goal.MeleeAttackGoal
+[0212月2026 13:19:34.117] [main/DEBUG] [mixin/]: Mixing common.boat_blacklist.BoatMixin from vanillabackport.mixins.json into net.minecraft.world.entity.vehicle.Boat
+[0212月2026 13:19:34.117] [main/DEBUG] [mixin/]: Mixing common.leash_behavior.BoatMixin from vanillabackport.mixins.json into net.minecraft.world.entity.vehicle.Boat
+[0212月2026 13:19:34.165] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.CamelMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.camel.Camel
+[0212月2026 13:19:34.168] [main/DEBUG] [mixin/]: Mixing common.extension.sound.camel.CamelMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.camel.Camel
+[0212月2026 13:19:34.203] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.AbstractHorseMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.horse.AbstractHorse
+[0212月2026 13:19:34.203] [main/DEBUG] [mixin/]: Mixing common.zombie_horses.AbstractHorseMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.horse.AbstractHorse
+[0212月2026 13:19:34.219] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.PanicGoalMixin from vanillabackport.mixins.json into net.minecraft.world.entity.ai.goal.PanicGoal
+[0212月2026 13:19:34.224] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.RunAroundLikeCrazyGoalMixin from vanillabackport.mixins.json into net.minecraft.world.entity.ai.goal.RunAroundLikeCrazyGoal
+[0212月2026 13:19:34.235] [main/DEBUG] [mixin/]: Generating mapped inner class net/minecraft/world/entity/animal/camel/Camel$Anonymous$2f86288e523744b095973355bd83bd7d (originally com/blackgear/vanillabackport/core/mixin/common/controllable_mounts/CamelMixin$1)
+[0212月2026 13:19:34.240] [main/DEBUG] [mixin/]: Mixing common.mob_variants.CatMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Cat
+[0212月2026 13:19:34.272] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Spider
+[0212月2026 13:19:34.281] [main/DEBUG] [mixin/]: Mixing common.skeleton_attack_interval.AbstractSkeletonMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.AbstractSkeleton
+[0212月2026 13:19:34.282] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.AbstractSkeletonMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.AbstractSkeleton
+[0212月2026 13:19:34.302] [main/DEBUG] [mixin/]: Mixing common.mob_variants.ChickenMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Chicken
+[0212月2026 13:19:34.303] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$modifyEggDrop$0(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/item/ItemStack;)V to md843f72$lambda$vb$modifyEggDrop$0$0 in vanillabackport.mixins.json:common.mob_variants.ChickenMixin
+[0212月2026 13:19:34.334] [main/DEBUG] [mixin/]: Mixing common.mob_variants.CowMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Cow
+[0212月2026 13:19:34.364] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.DrownedMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.Drowned
+[0212月2026 13:19:34.369] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.DrownedMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.Drowned
+[0212月2026 13:19:34.373] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Zombie
+[0212月2026 13:19:34.399] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.ZombieMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.Zombie
+[0212月2026 13:19:34.427] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/ZombieVillager
+[0212月2026 13:19:34.453] [main/DEBUG] [mixin/]: Mixing common.mob_variants.ThrownEggMixin from vanillabackport.mixins.json into net.minecraft.world.entity.projectile.ThrownEgg
+[0212月2026 13:19:34.455] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$setChickenVariant$1(Lnet/minecraft/world/entity/animal/Chicken;Lcom/blackgear/vanillabackport/common/level/entities/mob/animal/chicken/ChickenVariant;)V to md843f72$lambda$setChickenVariant$1$0 in vanillabackport.mixins.json:common.mob_variants.ThrownEggMixin
+[0212月2026 13:19:34.455] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$setChickenVariant$0(Lcom/blackgear/vanillabackport/common/level/entities/mob/animal/chicken/ChickenVariant;Lcom/blackgear/vanillabackport/common/api/modules/mob_variant/VariantDataHolder;)V to md843f72$lambda$setChickenVariant$0$1 in vanillabackport.mixins.json:common.mob_variants.ThrownEggMixin
+[0212月2026 13:19:34.468] [main/DEBUG] [mixin/]: Mixing common.extension.entity.ThrowableItemProjectileMixin from vanillabackport.mixins.json into net.minecraft.world.entity.projectile.ThrowableItemProjectile
+[0212月2026 13:19:34.492] [main/DEBUG] [mixin/]: Mixing common.ender_pearl_persistance.ThrownEnderpearlMixin from vanillabackport.mixins.json into net.minecraft.world.entity.projectile.ThrownEnderpearl
+[0212月2026 13:19:34.536] [main/DEBUG] [mixin/]: Mixing common.end_flashes.EnderManMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.EnderMan
+[0212月2026 13:19:34.557] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal
+[0212月2026 13:19:34.586] [main/DEBUG] [mixin/]: Mixing common.mob_variants.FrogMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.frog.Frog
+[0212月2026 13:19:34.632] [main/DEBUG] [mixin/]: Mixing common.controllable_mounts.HuskMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.Husk
+[0212月2026 13:19:34.695] [main/DEBUG] [mixin/]: Mixing common.mob_variants.PigMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Pig
+[0212月2026 13:19:34.707] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.ZombifiedPiglinMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.ZombifiedPiglin
+[0212月2026 13:19:34.716] [main/DEBUG] [mixin/]: Mixing common.spear_handler_mob.PiglinMixin from vanillabackport.mixins.json into net.minecraft.world.entity.monster.piglin.Piglin
+[0212月2026 13:19:34.766] [main/DEBUG] [mixin/]: Mixing common.mob_variants.SheepMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Sheep
+[0212月2026 13:19:34.800] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/animal/horse/SkeletonTrapGoal
+[0212月2026 13:19:34.816] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/monster/Strider
+[0212月2026 13:19:34.987] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/entity/npc/Villager
+[0212月2026 13:19:35.075] [main/DEBUG] [mixin/]: Mixing VillagerMixin from kaleidoscope_cookery.mixins.json into net.minecraft.world.entity.npc.Villager
+[0212月2026 13:19:35.109] [main/DEBUG] [mixin/]: Mixing common.mob_variants.WolfMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Wolf
+[0212月2026 13:19:35.114] [main/DEBUG] [mixin/]: Mixing common.wolf_armor.WolfMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.Wolf
+[0212月2026 13:19:35.115] [main/DEBUG] [mixin/]: Discarding sythetic bridge method synthetic in level because existing method in vanillabackport.mixins.json:common.wolf_armor.WolfMixin is compatible
+[0212月2026 13:19:35.115] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$hurtArmor$1(Lnet/minecraft/world/entity/animal/Wolf;)V to md843f72$lambda$hurtArmor$1$0 in vanillabackport.mixins.json:common.wolf_armor.WolfMixin
+[0212月2026 13:19:35.116] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$actuallyHurt$0(Lnet/minecraft/world/entity/animal/Wolf;)V to md843f72$lambda$actuallyHurt$0$1 in vanillabackport.mixins.json:common.wolf_armor.WolfMixin
+[0212月2026 13:19:35.171] [main/DEBUG] [mixin/]: Mixing common.zombie_horses.ZombieHorseMixin from vanillabackport.mixins.json into net.minecraft.world.entity.animal.horse.ZombieHorse
+[0212月2026 13:19:35.212] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/effect/MobEffectInstance
+[0212月2026 13:19:35.243] [main/DEBUG] [mixin/]: Mixing common.entity_movement.ServerGamePacketListenerImplMixin from vanillabackport.mixins.json into net.minecraft.server.network.ServerGamePacketListenerImpl
+[0212月2026 13:19:35.245] [main/DEBUG] [mixin/]: Mixing common.happy_ghast.ServerGamePacketListenerImplMixin from vanillabackport.mixins.json into net.minecraft.server.network.ServerGamePacketListenerImpl
+[0212月2026 13:19:35.246] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.ServerGamePacketListenerImplMixin from vanillabackport.mixins.json into net.minecraft.server.network.ServerGamePacketListenerImpl
+[0212月2026 13:19:35.303] [main/DEBUG] [mixin/]: Mixing common.waypoints.ServerScoreboardMixin from vanillabackport.mixins.json into net.minecraft.server.ServerScoreboard
+[0212月2026 13:19:35.304] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$updateTeamWaypoints$2(Lnet/minecraft/world/scores/PlayerTeam;Lnet/minecraft/server/level/ServerLevel;)V to md843f72$lambda$vb$updateTeamWaypoints$2$0 in vanillabackport.mixins.json:common.waypoints.ServerScoreboardMixin
+[0212月2026 13:19:35.304] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$updateTeamWaypoints$1(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;)V to md843f72$lambda$vb$updateTeamWaypoints$1$1 in vanillabackport.mixins.json:common.waypoints.ServerScoreboardMixin
+[0212月2026 13:19:35.304] [main/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$updateTeamWaypoints$0(Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer; to md843f72$lambda$vb$updateTeamWaypoints$0$2 in vanillabackport.mixins.json:common.waypoints.ServerScoreboardMixin
+[0212月2026 13:19:35.375] [main/DEBUG] [mixin/]: Mixing common.spear_behavior.EnchantmentCategoryMixin from vanillabackport.mixins.json into net.minecraft.world.item.enchantment.EnchantmentCategory$6
+[0212月2026 13:19:35.388] [main/DEBUG] [mixin/]: Mixing common.access.ContainerOpenersCounterAccessor from vanillabackport.mixins.json into net.minecraft.world.level.block.entity.ContainerOpenersCounter
+[0212月2026 13:19:35.670] [main/DEBUG] [mixin/]: Mixing common.end_flashes.DimensionTypeMixin from vanillabackport.mixins.json into net.minecraft.world.level.dimension.DimensionType
+[0212月2026 13:19:35.757] [main/DEBUG] [mixin/]: Mixing common.worldgen.sulfur_caves.LakeFeatureMixin from vanillabackport.mixins.json into net.minecraft.world.level.levelgen.feature.LakeFeature
+[0212月2026 13:19:35.770] [main/DEBUG] [mixin/]: Mixing common.worldgen.pale_garden.SimpleBlockFeatureMixin from vanillabackport.mixins.json into net.minecraft.world.level.levelgen.feature.SimpleBlockFeature
+[0212月2026 13:19:35.897] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/Structure
+[0212月2026 13:19:35.953] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece
+[0212月2026 13:19:35.969] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/SwampHutPiece
+[0212月2026 13:19:35.985] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece
+[0212月2026 13:19:36.008] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece
+[0212月2026 13:19:36.022] [main/DEBUG] [mixin/]: Mixing common.happy_ghast.NetherFossilPieceMixin from vanillabackport.mixins.json into net.minecraft.world.level.levelgen.structure.structures.NetherFossilPieces$NetherFossilPiece
+[0212月2026 13:19:36.026] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate
+[0212月2026 13:19:36.149] [main/DEBUG] [net.minecraftforge.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming net/minecraft/world/level/biome/Biome
+[0212月2026 13:19:36.149] [main/DEBUG] [mixin/]: Mixing common.access.BiomeAccessor from vanillabackport.mixins.json into net.minecraft.world.level.biome.Biome
+[0212月2026 13:19:36.211] [main/DEBUG] [mixin/]: Mixing common.worldgen.sulfur_caves.NoiseBasedChunkGeneratorMixin from vanillabackport.mixins.json into net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator
+[0212月2026 13:19:36.357] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Creating vanilla freeze snapshot
+[0212月2026 13:19:36.361] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:block Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.372] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:fluid Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.372] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.382] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:mob_effect Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.382] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:sound_event Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.390] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:potion Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.390] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:enchantment Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.391] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:entity_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.392] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:block_entity_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.392] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:particle_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.392] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:menu Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.393] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:painting_variant Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.393] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.393] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:recipe_serializer Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.393] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:attribute Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.393] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:stat_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.394] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:command_argument_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.394] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:villager_profession Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.394] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:point_of_interest_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.396] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:memory_module_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.396] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:sensor_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.396] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:schedule Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.397] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:activity Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.397] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/carver Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.397] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/feature Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.398] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:chunk_status Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.398] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/block_state_provider_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.398] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/foliage_placer_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.398] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/tree_decorator_type Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.398] [main/DEBUG] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:worldgen/biome Sync: VANILLA -> ACTIVE
+[0212月2026 13:19:36.402] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Vanilla freeze snapshot created
+[0212月2026 13:19:36.422] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: -Dio.netty.noUnsafe: false
+[0212月2026 13:19:36.422] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: Java version: 17
+[0212月2026 13:19:36.423] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: sun.misc.Unsafe.theUnsafe: available
+[0212月2026 13:19:36.423] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: sun.misc.Unsafe.copyMemory: available
+[0212月2026 13:19:36.424] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: sun.misc.Unsafe.storeFence: available
+[0212月2026 13:19:36.424] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: java.nio.Buffer.address: available
+[0212月2026 13:19:36.424] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: direct buffer constructor: unavailable
+java.lang.UnsupportedOperationException: Reflective setAccessible(true) disabled
+	at io.netty.util.internal.ReflectionUtil.trySetAccessible(ReflectionUtil.java:31) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.internal.PlatformDependent0$5.run(PlatformDependent0.java:288) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:282) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraftforge.network.NetworkHooks.init(NetworkHooks.java:52) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:66) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraftforge.data.loading.DatagenModLoader.begin(DatagenModLoader.java:42) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.data.Main.main(Main.java:90) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.dataService(CommonLaunchHandler.java:107) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.ForgeDataUserdevLaunchHandler.devService(ForgeDataUserdevLaunchHandler.java:22) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[0212月2026 13:19:36.448] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: java.nio.Bits.unaligned: available, true
+[0212月2026 13:19:36.449] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$7 (in module io.netty.common) cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to module io.netty.common
+	at jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:392) ~[?:?]
+	at java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:674) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:560) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0$7.run(PlatformDependent0.java:410) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at java.security.AccessController.doPrivileged(AccessController.java:318) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:401) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:333) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:88) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) ~[netty-common-4.1.82.Final.jar:4.1.82.Final]
+	at net.minecraftforge.network.NetworkConstants.<clinit>(NetworkConstants.java:34) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraftforge.network.NetworkHooks.init(NetworkHooks.java:52) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:66) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraftforge.data.loading.DatagenModLoader.begin(DatagenModLoader.java:42) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.data.Main.main(Main.java:90) ~[forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.dataService(CommonLaunchHandler.java:107) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.ForgeDataUserdevLaunchHandler.devService(ForgeDataUserdevLaunchHandler.java:22) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[0212月2026 13:19:36.452] [main/DEBUG] [io.netty.util.internal.PlatformDependent0/]: java.nio.DirectByteBuffer.<init>(long, int): unavailable
+[0212月2026 13:19:36.452] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: sun.misc.Unsafe: available
+[0212月2026 13:19:36.453] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: maxDirectMemory: 4259315712 bytes (maybe)
+[0212月2026 13:19:36.453] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: -Dio.netty.tmpdir: C:\Users\1\AppData\Local\Temp (java.io.tmpdir)
+[0212月2026 13:19:36.453] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[0212月2026 13:19:36.453] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: Platform: Windows
+[0212月2026 13:19:36.454] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: -Dio.netty.maxDirectMemory: -1 bytes
+[0212月2026 13:19:36.454] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[0212月2026 13:19:36.455] [main/DEBUG] [io.netty.util.internal.CleanerJava9/]: java.nio.ByteBuffer.cleaner(): available
+[0212月2026 13:19:36.455] [main/DEBUG] [io.netty.util.internal.PlatformDependent/]: -Dio.netty.noPreferDirect: false
+[0212月2026 13:19:36.520] [main/DEBUG] [net.minecraftforge.network.NetworkHooks/]: Loading Network data for FML net version: FML3
+[0212月2026 13:19:36.537] [main/DEBUG] [net.minecraftforge.fml.ModWorkManager/LOADING]: Using 12 threads for parallel mod-loading
+[0212月2026 13:19:36.541] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.543] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for com.blackgear.vanillabackport.core.forge.VanillaBackportForge
+[0212月2026 13:19:36.545] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.545] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for com.github.ysbbbbbb.kaleidoscopecookery.KaleidoscopeCookery
+[0212月2026 13:19:36.546] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.546] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for net.minecraftforge.common.ForgeMod
+[0212月2026 13:19:36.548] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.548] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for vazkii.patchouli.forge.common.ForgeModInitializer
+[0212月2026 13:19:36.549] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.549] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for com.rlosking.flora.KaleidoscopeFlora
+[0212月2026 13:19:36.550] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.550] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for com.blackgear.platform.forge.PlatformForge
+[0212月2026 13:19:36.551] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLJavaModLanguageProvider/LOADING]: Loading FMLModContainer from classloader cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a - got cpw.mods.cl.ModuleClassLoader@41aaedaa
+[0212月2026 13:19:36.551] [main/DEBUG] [net.minecraftforge.fml.javafmlmod.FMLModContainer/LOADING]: Creating FMLModContainer instance for mezz.jei.forge.JustEnoughItems
+[0212月2026 13:19:36.573] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.controllable_mount_effects.LocalPlayerMixin from vanillabackport.mixins.json into net.minecraft.client.player.LocalPlayer
+[0212月2026 13:19:36.577] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.spear_behavior.LocalPlayerMixin from vanillabackport.mixins.json into net.minecraft.client.player.LocalPlayer
+[0212月2026 13:19:36.578] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.waypoints.LocalPlayerMixin from vanillabackport.mixins.json into net.minecraft.client.player.LocalPlayer
+[0212月2026 13:19:36.609] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.AbstractClientPlayerMixin from platform-common.mixins.json into net.minecraft.client.player.AbstractClientPlayer
+[0212月2026 13:19:36.630] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file kaleidoscope_flora-common.toml for kaleidoscope_flora tracking
+[0212月2026 13:19:36.630] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file jei-server.toml for jei tracking
+[0212月2026 13:19:36.630] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file vanillabackport-client.toml for vanillabackport tracking
+[0212月2026 13:19:36.630] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file kaleidoscope_cookery-common.toml for kaleidoscope_cookery tracking
+[0212月2026 13:19:36.630] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file patchouli-client.toml for patchouli tracking
+[0212月2026 13:19:36.631] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file kaleidoscope_cookery-client.toml for kaleidoscope_cookery tracking
+[0212月2026 13:19:36.634] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for patchouli
+[0212月2026 13:19:36.636] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.forge.ForgeVersion/CORE]: Forge Version package package net.minecraftforge.versions.forge, Forge, version 47.4 from cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a
+[0212月2026 13:19:36.637] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.forge.ForgeVersion/CORE]: Found Forge version 47.4.28
+[0212月2026 13:19:36.637] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.forge.ForgeVersion/CORE]: Found Forge spec 47.4
+[0212月2026 13:19:36.637] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.forge.ForgeVersion/CORE]: Found Forge group net.minecraftforge
+[0212月2026 13:19:36.638] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.mcp.MCPVersion/CORE]: MCP Version package package net.minecraftforge.versions.mcp, Minecraft, version 1.20.1 from cpw.mods.modlauncher.TransformingClassLoader@12ad1b2a
+[0212月2026 13:19:36.638] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.mcp.MCPVersion/CORE]: Found MC version information 1.20.1
+[0212月2026 13:19:36.638] [modloading-worker-0/DEBUG] [net.minecraftforge.versions.mcp.MCPVersion/CORE]: Found MCP version information 20230612.114412
+[0212月2026 13:19:36.638] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[0212月2026 13:19:36.639] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[0212月2026 13:19:36.640] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing vazkii.patchouli.forge.common.ForgeModInitializer to MOD
+[0212月2026 13:19:36.651] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing vazkii.patchouli.forge.client.ForgeClientInitializer to MOD
+[0212月2026 13:19:36.652] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file vanillabackport-common.toml for vanillabackport tracking
+[0212月2026 13:19:36.654] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.game_options.OptionsMixin from vanillabackport.mixins.json into net.minecraft.client.Options
+[0212月2026 13:19:36.655] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$musicToast$4(Lcom/blackgear/vanillabackport/client/api/modules/music_toast/MusicToastDisplayState;)V to md843f72$lambda$musicToast$4$0 in vanillabackport.mixins.json:client.game_options.OptionsMixin
+[0212月2026 13:19:36.656] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$musicToast$3(Lnet/minecraft/network/chat/Component;Lcom/blackgear/vanillabackport/client/api/modules/music_toast/MusicToastDisplayState;)Lnet/minecraft/network/chat/Component; to md843f72$lambda$musicToast$3$1 in vanillabackport.mixins.json:client.game_options.OptionsMixin
+[0212月2026 13:19:36.656] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$musicToast$2(Lcom/blackgear/vanillabackport/client/api/modules/music_toast/MusicToastDisplayState;)Lnet/minecraft/client/gui/components/Tooltip; to md843f72$lambda$musicToast$2$2 in vanillabackport.mixins.json:client.game_options.OptionsMixin
+[0212月2026 13:19:36.656] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$musicFrequency$1(Lcom/blackgear/vanillabackport/client/api/modules/music_frequency/MusicFrequency;)V to md843f72$lambda$musicFrequency$1$3 in vanillabackport.mixins.json:client.game_options.OptionsMixin
+[0212月2026 13:19:36.656] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$musicFrequency$0(Lnet/minecraft/network/chat/Component;Lcom/blackgear/vanillabackport/client/api/modules/music_frequency/MusicFrequency;)Lnet/minecraft/network/chat/Component; to md843f72$lambda$musicFrequency$0$4 in vanillabackport.mixins.json:client.game_options.OptionsMixin
+[0212月2026 13:19:36.683] [modloading-worker-0/DEBUG] [mixin/]: Mixing access.LevelResourceAccessor from platform-common.mixins.json into net.minecraft.world.level.storage.LevelResource
+[0212月2026 13:19:36.689] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.spear_behavior.MultiPlayerGameModeMixin from vanillabackport.mixins.json into net.minecraft.client.multiplayer.MultiPlayerGameMode
+[0212月2026 13:19:36.700] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.ModelBakeryMixin from platform-common.mixins.json into net.minecraft.client.resources.model.ModelBakery
+[0212月2026 13:19:36.701] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$addModel$1(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/resources/model/UnbakedModel; to md843f72$lambda$addModel$1$0 in platform-common.mixins.json:client.ModelBakeryMixin
+[0212月2026 13:19:36.701] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$addModel$0(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/resources/model/UnbakedModel; to md843f72$lambda$addModel$0$1 in platform-common.mixins.json:client.ModelBakeryMixin
+[0212月2026 13:19:36.737] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.AccessorKeyMapping from patchouli_xplat.mixins.json into net.minecraft.client.KeyMapping
+[0212月2026 13:19:36.737] [modloading-worker-0/DEBUG] [mixin/]: Renaming @Accessor method getAllKeyMappings()Ljava/util/Map; to getAllKeyMappings_$md$843f72$0 in patchouli_xplat.mixins.json:client.AccessorKeyMapping
+[0212月2026 13:19:36.773] [modloading-worker-0/DEBUG] [mezz.jei.common.platform.Services/]: Loaded mezz.jei.forge.platform.PlatformHelper@230f2f73 for service interface mezz.jei.common.platform.IPlatformHelper
+[0212月2026 13:19:36.775] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file forge-client.toml for forge tracking
+[0212月2026 13:19:36.775] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.config.ConfigTracker/CONFIG]: Config file forge-server.toml for forge tracking
+[0212月2026 13:19:36.776] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.ModLoadingContext/]: Attempted to register an empty config for type COMMON on mod forge
+[0212月2026 13:19:36.789] [modloading-worker-0/DEBUG] [mixin/]: Mixing common.access.GameRulesAccessor from vanillabackport.mixins.json into net.minecraft.world.level.GameRules
+[0212月2026 13:19:36.789] [modloading-worker-0/DEBUG] [mixin/]: Renaming @Invoker method callRegister(Ljava/lang/String;Lnet/minecraft/world/level/GameRules$Category;Lnet/minecraft/world/level/GameRules$Type;)Lnet/minecraft/world/level/GameRules$Key; to callRegister_$md$843f72$0 in vanillabackport.mixins.json:common.access.GameRulesAccessor
+[0212月2026 13:19:36.799] [modloading-worker-0/DEBUG] [mixin/]: Mixing common.access.BooleanValueAccessor from vanillabackport.mixins.json into net.minecraft.world.level.GameRules$BooleanValue
+[0212月2026 13:19:36.799] [modloading-worker-0/DEBUG] [mixin/]: Renaming @Invoker method callCreate(ZLjava/util/function/BiConsumer;)Lnet/minecraft/world/level/GameRules$Type; to callCreate_$md$843f72$0 in vanillabackport.mixins.json:common.access.BooleanValueAccessor
+[0212月2026 13:19:36.816] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.music_on_pause.MinecraftMixin from vanillabackport.mixins.json into net.minecraft.client.Minecraft
+[0212月2026 13:19:36.820] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for forge
+[0212月2026 13:19:36.821] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$CommonHandler to MOD
+[0212月2026 13:19:36.821] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.spear_behavior.MinecraftMixin from vanillabackport.mixins.json into net.minecraft.client.Minecraft
+[0212月2026 13:19:36.823] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.MinecraftMixin from platform-common.mixins.json into net.minecraft.client.Minecraft
+[0212月2026 13:19:36.823] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$platform$pickUpEntity$0([Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)V to md843f72$lambda$platform$pickUpEntity$0$0 in platform-common.mixins.json:client.MinecraftMixin
+[0212月2026 13:19:36.877] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.common.ForgeSpawnEggItem$ColorRegisterHandler to MOD
+[0212月2026 13:19:36.877] [modloading-worker-0/INFO] [com.rlosking.flora.KaleidoscopeFlora/]: Flower tea bags registered (VanillaBackport: true)
+[0212月2026 13:19:36.882] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for platform
+[0212月2026 13:19:36.883] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.forge.CommonModPipelines to MOD
+[0212月2026 13:19:36.884] [modloading-worker-0/DEBUG] [mixin/]: Mixing SpawnPlacementRegisterEventMixin from platform.mixins.json into net.minecraftforge.event.entity.SpawnPlacementRegisterEvent
+[0212月2026 13:19:36.885] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.model.data.ModelDataManager to FORGE
+[0212月2026 13:19:36.894] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.ForgeHooksClient$ClientEvents to MOD
+[0212月2026 13:19:36.895] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.forge.CommonLoaderPipelines to FORGE
+[0212月2026 13:19:36.901] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for kaleidoscope_flora
+[0212月2026 13:19:36.901] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.client.FloraClientSetup to MOD
+[0212月2026 13:19:36.905] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.data.KSFDataGenerator to MOD
+[0212月2026 13:19:36.907] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.CakeEvents to FORGE
+[0212月2026 13:19:36.911] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.CombatEvents to FORGE
+[0212月2026 13:19:36.916] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing net.minecraftforge.client.ClientForgeMod to MOD
+[0212月2026 13:19:36.919] [modloading-worker-0/DEBUG] [mixin/]: Mixing common.ender_pearl_persistance.PlayerListMixin from vanillabackport.mixins.json into net.minecraft.server.players.PlayerList
+[0212月2026 13:19:36.920] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.DrinkEvents to FORGE
+[0212月2026 13:19:36.920] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$loadAndSpawnEnderPearl$1(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/resources/ResourceKey;)V to md843f72$lambda$vb$loadAndSpawnEnderPearl$1$0 in vanillabackport.mixins.json:common.ender_pearl_persistance.PlayerListMixin
+[0212月2026 13:19:36.920] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$loadAndSpawnEnderPearl$0(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/Entity; to md843f72$lambda$vb$loadAndSpawnEnderPearl$0$1 in vanillabackport.mixins.json:common.ender_pearl_persistance.PlayerListMixin
+[0212月2026 13:19:36.950] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.forge.ClientModPipelines to MOD
+[0212月2026 13:19:36.951] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.waypoints.GuiMixin from vanillabackport.mixins.json into net.minecraft.client.gui.Gui
+[0212月2026 13:19:36.970] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.FloraCommonSetup to FORGE
+[0212月2026 13:19:36.971] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.HarvestEvents to FORGE
+[0212月2026 13:19:36.993] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.AccessorScreen from patchouli_xplat.mixins.json into net.minecraft.client.gui.screens.Screen
+[0212月2026 13:19:37.004] [modloading-worker-0/DEBUG] [mixin/]: Mixing access.ScreenAccessor from platform-common.mixins.json into net.minecraft.client.gui.screens.Screen
+[0212月2026 13:19:37.032] [modloading-worker-0/DEBUG] [mixin/]: Unexpected: Registered method getNarratables()Ljava/util/List; in net.minecraft.client.gui.screens.Screen was not merged
+[0212月2026 13:19:37.032] [modloading-worker-0/DEBUG] [mixin/]: Unexpected: Registered method getRenderables()Ljava/util/List; in net.minecraft.client.gui.screens.Screen was not merged
+[0212月2026 13:19:37.040] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.forge.ClientLoaderPipelines to FORGE
+[0212月2026 13:19:37.045] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.PlayerEvents to FORGE
+[0212月2026 13:19:37.047] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.end_flashes.ClientLevelMixin from vanillabackport.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[0212月2026 13:19:37.051] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.extension.sound.ClientLevelMixin from vanillabackport.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[0212月2026 13:19:37.051] [modloading-worker-0/DEBUG] [mixin/]: Discarding sythetic bridge method synthetic in getChunk because existing method in vanillabackport.mixins.json:client.extension.sound.ClientLevelMixin is compatible
+[0212月2026 13:19:37.075] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.rlosking.flora.event.VisualEvents to FORGE
+[0212月2026 13:19:37.079] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.music_toast.PauseScreenMixin from vanillabackport.mixins.json into net.minecraft.client.gui.screens.PauseScreen
+[0212月2026 13:19:37.097] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.MixinInventoryScreen from patchouli_xplat.mixins.json into net.minecraft.client.gui.screens.inventory.InventoryScreen
+[0212月2026 13:19:37.120] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.bundle_ui.AbstractContainerScreenMixin from vanillabackport.mixins.json into net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+[0212月2026 13:19:37.121] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.AbstractContainerScreenMixin from platform-common.mixins.json into net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+[0212月2026 13:19:37.187] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.waypoints.GameRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.GameRenderer
+[0212月2026 13:19:37.228] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.controllable_mount_effects.CameraMixin from vanillabackport.mixins.json into net.minecraft.client.Camera
+[0212月2026 13:19:37.229] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.waypoints.CameraMixin from vanillabackport.mixins.json into net.minecraft.client.Camera
+[0212月2026 13:19:37.230] [modloading-worker-0/DEBUG] [mixin/]: Mixing access.CameraAccessor from platform-common.mixins.json into net.minecraft.client.Camera
+[0212月2026 13:19:37.270] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.core.events.forge.ServerLifecycle to FORGE
+[0212月2026 13:19:37.274] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.common.v2.creative_tabs.CreativeTabIntegrationsImpl to MOD
+[0212月2026 13:19:37.276] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.common.forge.CreativeTabsImpl to MOD
+[0212月2026 13:19:37.276] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.access.EntityRendererAccessor from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.EntityRenderer
+[0212月2026 13:19:37.281] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.leash_behavior.EntityRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.EntityRenderer
+[0212月2026 13:19:37.301] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.leash_behavior.BoatRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.BoatRenderer
+[0212月2026 13:19:37.301] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.platform.common.data.forge.LootModifierImpl to FORGE
+[0212月2026 13:19:37.301] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.renderer.BoatRendererMixin from platform.mixins.json into net.minecraft.client.renderer.entity.BoatRenderer
+[0212月2026 13:19:37.309] [modloading-worker-0/DEBUG] [mixin/]: Mixing LootTableMixin from platform.mixins.json into net.minecraft.world.level.storage.loot.LootTable
+[0212月2026 13:19:37.331] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Loading config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-debug.ini
+[0212月2026 13:19:37.333] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Saving config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-debug.ini
+[0212月2026 13:19:37.340] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Loading config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-mod-id-format.ini
+[0212月2026 13:19:37.341] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Saving config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-mod-id-format.ini
+[0212月2026 13:19:37.348] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Loading config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-colors.ini
+[0212月2026 13:19:37.350] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Saving config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-colors.ini
+[0212月2026 13:19:37.364] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Loading config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-client.ini
+[0212月2026 13:19:37.365] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for kaleidoscope_cookery
+[0212月2026 13:19:37.365] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.registry.DatapackReloadListenerEvent to FORGE
+[0212月2026 13:19:37.366] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.registry.CompatRegistry to MOD
+[0212月2026 13:19:37.366] [modloading-worker-0/DEBUG] [mezz.jei.common.config.file.ConfigSerializer/]: Saving config file: D:\Games\Minecraft\My Mods\Kaleidoscope：Flora\kaleidoscope_flora-mc1.20.1-forge\run-data\config\jei\jei-client.ini
+[0212月2026 13:19:37.367] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.registry.CommonRegistry to MOD
+[0212月2026 13:19:37.373] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.ModRecipes to MOD
+[0212月2026 13:19:37.373] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[0212月2026 13:19:37.374] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.ModLootModifier to MOD
+[0212月2026 13:19:37.374] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.init.ModEntities to MOD
+[0212月2026 13:19:37.375] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.VitalityEvent to FORGE
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.SatiatedShieldEvent to FORGE
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:minecraft...
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: vanillabackport:jei_plugin...
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: kaleidoscope_cookery:jei...
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: patchouli:patchouli...
+[0212月2026 13:19:37.376] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: kaleidoscope_flora:jei_plugin...
+[0212月2026 13:19:37.377] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:debug...
+[0212月2026 13:19:37.377] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:gui...
+[0212月2026 13:19:37.377] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:forge_gui...
+[0212月2026 13:19:37.377] [modloading-worker-0/DEBUG] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:internal...
+[0212月2026 13:19:37.378] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.ProjectileDodgeEvent to FORGE
+[0212月2026 13:19:37.378] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 3.331 ms
+[0212月2026 13:19:37.380] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.PreservationEvent to FORGE
+[0212月2026 13:19:37.381] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.HinderEvent to FORGE
+[0212月2026 13:19:37.382] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.effect.FlatulenceEvent to FORGE
+[0212月2026 13:19:37.382] [modloading-worker-0/DEBUG] [mixin/]: Mixing common.dynamic_recipes.RecipeManagerMixin from platform-common.mixins.json into net.minecraft.world.item.crafting.RecipeManager
+[0212月2026 13:19:37.383] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$handleDynamicRecipesAtTail$2(Lcom/google/common/collect/ImmutableMap$Builder;Lnet/minecraft/world/item/crafting/RecipeType;Ljava/util/Map;)V to md843f72$lambda$vb$handleDynamicRecipesAtTail$2$0 in platform-common.mixins.json:common.dynamic_recipes.RecipeManagerMixin
+[0212月2026 13:19:37.384] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$handleDynamicRecipesAtTail$1(Lnet/minecraft/world/item/crafting/RecipeType;)Ljava/util/Map; to md843f72$lambda$vb$handleDynamicRecipesAtTail$1$1 in platform-common.mixins.json:common.dynamic_recipes.RecipeManagerMixin
+[0212月2026 13:19:37.384] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$handleDynamicRecipesAtTail$0(Ljava/util/Map;Lnet/minecraft/world/item/crafting/RecipeType;Ljava/util/Map;)V to md843f72$lambda$vb$handleDynamicRecipesAtTail$0$2 in platform-common.mixins.json:common.dynamic_recipes.RecipeManagerMixin
+[0212月2026 13:19:37.400] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.SpecialRecipeItemEvent to FORGE
+[0212月2026 13:19:37.401] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.SickleHarvestNetherWartEvent to FORGE
+[0212月2026 13:19:37.403] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.ScarecrowFarmlandTrampleEvent to FORGE
+[0212月2026 13:19:37.404] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.RightClickEvent to FORGE
+[0212月2026 13:19:37.405] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for jei
+[0212月2026 13:19:37.406] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.ModTradesEvent to FORGE
+[0212月2026 13:19:37.407] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.MillstoneEntityEvent to FORGE
+[0212月2026 13:19:37.408] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.LeftClickEvent to FORGE
+[0212月2026 13:19:37.411] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.HoeUseEvent to FORGE
+[0212月2026 13:19:37.412] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.EntityJoinWorldEvent to FORGE
+[0212月2026 13:19:37.414] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.ChangeTargetEvent to FORGE
+[0212月2026 13:19:37.415] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.ArmorEffectEvent to FORGE
+[0212月2026 13:19:37.416] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.event.AddVillageStructuresEvent to FORGE
+[0212月2026 13:19:37.417] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.datagen.DataGenerators to MOD
+[0212月2026 13:19:37.418] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.init.ParticleFactoryRegistry to MOD
+[0212月2026 13:19:37.419] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.init.ModEntitiesRender to MOD
+[0212月2026 13:19:37.420] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.init.InitClientTooltip to MOD
+[0212月2026 13:19:37.421] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.init.ClientSetupEvent to MOD
+[0212月2026 13:19:37.423] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.event.PlayerRenderEvent to FORGE
+[0212月2026 13:19:37.427] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.spear_rendering.PlayerRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.player.PlayerRenderer
+[0212月2026 13:19:37.438] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.entity_rendering.LivingEntityRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.LivingEntityRenderer
+[0212月2026 13:19:37.439] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$changeModel$1(Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V to md843f72$lambda$vb$changeModel$1$0 in vanillabackport.mixins.json:client.entity_rendering.LivingEntityRendererMixin
+[0212月2026 13:19:37.439] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$vb$changeModel$0(Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILnet/minecraft/client/model/EntityModel;)V to md843f72$lambda$vb$changeModel$0$1 in vanillabackport.mixins.json:client.entity_rendering.LivingEntityRendererMixin
+[0212月2026 13:19:37.442] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.extension.entity.LivingEntityRendererMixin from vanillabackport.mixins.json into net.minecraft.client.renderer.entity.LivingEntityRenderer
+[0212月2026 13:19:37.486] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.event.ModModelEvent to MOD
+[0212月2026 13:19:37.488] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.github.ysbbbbbb.kaleidoscopecookery.client.event.CameraEvent to FORGE
+[0212月2026 13:19:37.645] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.spear_rendering.HumanoidModelMixin from vanillabackport.mixins.json into net.minecraft.client.model.HumanoidModel
+[0212月2026 13:19:37.671] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for vanillabackport
+[0212月2026 13:19:37.671] [modloading-worker-0/DEBUG] [net.minecraftforge.fml.javafmlmod.AutomaticEventSubscriber/LOADING]: Auto-subscribing com.blackgear.vanillabackport.core.forge.emissive.EmissiveModelHandler to MOD
+[0212月2026 13:19:37.700] [main/DEBUG] [net.minecraftforge.registries.ObjectHolderRegistry/REGISTRIES]: Processing ObjectHolder annotations
+[0212月2026 13:19:37.723] [main/DEBUG] [net.minecraftforge.registries.ObjectHolderRegistry/REGISTRIES]: Found 5258 ObjectHolder annotations
+[0212月2026 13:19:37.728] [main/DEBUG] [net.minecraftforge.common.capabilities.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/energy/IEnergyStorage;
+[0212月2026 13:19:37.730] [main/DEBUG] [net.minecraftforge.common.capabilities.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandler;
+[0212月2026 13:19:37.730] [main/DEBUG] [net.minecraftforge.common.capabilities.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/fluids/capability/IFluidHandlerItem;
+[0212月2026 13:19:37.730] [main/DEBUG] [net.minecraftforge.common.capabilities.CapabilityManager/CAPABILITIES]: Attempting to automatically register: Lnet/minecraftforge/items/IItemHandler;
+[0212月2026 13:19:37.731] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Unfreezing vanilla registries
+[0212月2026 13:19:37.740] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:sound_event
+[0212月2026 13:19:37.742] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:sound_event
+[0212月2026 13:19:37.745] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:fluid
+[0212月2026 13:19:37.745] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:fluid
+[0212月2026 13:19:38.247] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:block
+[0212月2026 13:19:38.249] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:block
+[0212月2026 13:19:38.251] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:attribute
+[0212月2026 13:19:38.251] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:attribute
+[0212月2026 13:19:38.253] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:mob_effect
+[0212月2026 13:19:38.254] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:mob_effect
+[0212月2026 13:19:38.256] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:particle_type
+[0212月2026 13:19:38.256] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:particle_type
+[0212月2026 13:19:38.310] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:item
+[0212月2026 13:19:38.312] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:item
+[0212月2026 13:19:38.319] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:entity_type
+[0212月2026 13:19:38.319] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:entity_type
+[0212月2026 13:19:38.319] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:sensor_type
+[0212月2026 13:19:38.319] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:sensor_type
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:memory_module_type
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:memory_module_type
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:potion
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:potion
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:game_event
+[0212月2026 13:19:38.320] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:game_event
+[0212月2026 13:19:38.321] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:enchantment
+[0212月2026 13:19:38.321] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:enchantment
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_entity_type
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_entity_type
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:painting_variant
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:painting_variant
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:stat_type
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:stat_type
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:custom_stat
+[0212月2026 13:19:38.336] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:custom_stat
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:chunk_status
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:chunk_status
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_test
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_test
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:rule_block_entity_modifier
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:rule_block_entity_modifier
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:pos_rule_test
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:pos_rule_test
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:menu
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:menu
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_type
+[0212月2026 13:19:38.337] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_type
+[0212月2026 13:19:38.356] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:recipe_serializer
+[0212月2026 13:19:38.356] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:recipe_serializer
+[0212月2026 13:19:38.356] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:position_source_type
+[0212月2026 13:19:38.356] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:position_source_type
+[0212月2026 13:19:38.357] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:command_argument_type
+[0212月2026 13:19:38.358] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:command_argument_type
+[0212月2026 13:19:38.358] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_type
+[0212月2026 13:19:38.358] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_type
+[0212月2026 13:19:38.358] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:villager_profession
+[0212月2026 13:19:38.358] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:villager_profession
+[0212月2026 13:19:38.360] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:point_of_interest_type
+[0212月2026 13:19:38.360] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:point_of_interest_type
+[0212月2026 13:19:38.360] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:schedule
+[0212月2026 13:19:38.360] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:schedule
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:activity
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:activity
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_pool_entry_type
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_pool_entry_type
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_function_type
+[0212月2026 13:19:38.361] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_function_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_condition_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_condition_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_number_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_number_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_nbt_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_nbt_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:loot_score_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:loot_score_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:float_provider_type
+[0212月2026 13:19:38.364] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:float_provider_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:int_provider_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:int_provider_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:height_provider_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:height_provider_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:block_predicate_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:block_predicate_type
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/carver
+[0212月2026 13:19:38.365] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/carver
+[0212月2026 13:19:38.382] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature
+[0212月2026 13:19:38.382] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature
+[0212月2026 13:19:38.382] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_processor
+[0212月2026 13:19:38.382] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_processor
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_placement
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_placement
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_piece
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_piece
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_type
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_type
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/placement_modifier_type
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/placement_modifier_type
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/block_state_provider_type
+[0212月2026 13:19:38.383] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/block_state_provider_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/foliage_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/foliage_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/trunk_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/trunk_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/root_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/root_placer_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/tree_decorator_type
+[0212月2026 13:19:38.384] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/tree_decorator_type
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/feature_size_type
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/feature_size_type
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome_source
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome_source
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/chunk_generator
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/chunk_generator
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_condition
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_condition
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/material_rule
+[0212月2026 13:19:38.385] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/material_rule
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/density_function_type
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/density_function_type
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/structure_pool_element
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/structure_pool_element
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:cat_variant
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:cat_variant
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:frog_variant
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:frog_variant
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:banner_pattern
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:banner_pattern
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:instrument
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:instrument
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:decorated_pot_patterns
+[0212月2026 13:19:38.386] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:decorated_pot_patterns
+[0212月2026 13:19:38.388] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:creative_mode_tab
+[0212月2026 13:19:38.388] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:creative_mode_tab
+[0212月2026 13:19:38.395] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:biome_modifier_serializers
+[0212月2026 13:19:38.395] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:biome_modifier_serializers
+[0212月2026 13:19:38.396] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:display_contexts
+[0212月2026 13:19:38.396] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:display_contexts
+[0212月2026 13:19:38.396] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:entity_data_serializers
+[0212月2026 13:19:38.396] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:entity_data_serializers
+[0212月2026 13:19:38.401] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:fluid_type
+[0212月2026 13:19:38.401] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:fluid_type
+[0212月2026 13:19:38.403] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:global_loot_modifier_serializers
+[0212月2026 13:19:38.403] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:global_loot_modifier_serializers
+[0212月2026 13:19:38.407] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:holder_set_type
+[0212月2026 13:19:38.407] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:holder_set_type
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: forge:structure_modifier_serializers
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: forge:structure_modifier_serializers
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: minecraft:worldgen/biome
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: minecraft:worldgen/biome
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Applying holder lookups: vanillabackport:spawn_condition_type
+[0212月2026 13:19:38.408] [main/DEBUG] [net.minecraftforge.registries.GameData/REGISTRIES]: Holder lookups applied: vanillabackport:spawn_condition_type
+[0212月2026 13:19:38.465] [main/DEBUG] [mixin/]: Mixing access.SpawnPlacementsAccessor from platform-common.mixins.json into net.minecraft.world.entity.SpawnPlacements
+[0212月2026 13:19:38.465] [main/DEBUG] [mixin/]: Renaming @Accessor method getDATA_BY_TYPE()Ljava/util/Map; to getDATA_BY_TYPE_$md$843f72$0 in platform-common.mixins.json:access.SpawnPlacementsAccessor
+[0212月2026 13:19:38.471] [main/DEBUG] [mixin/]: Mixing access.DataAccessor from platform-common.mixins.json into net.minecraft.world.entity.SpawnPlacements$Data
+[0212月2026 13:19:38.489] [main/DEBUG] [mixin/]: Mixing access.MergedSpawnPredicateAccessor from platform.mixins.json into net.minecraftforge.event.entity.SpawnPlacementRegisterEvent$MergedSpawnPredicate
+[0212月2026 13:19:38.524] [Worker-Main-1/DEBUG] [mixin/]: Mixing common.registries.RegistrySetBuilderMixin from vanillabackport.mixins.json into net.minecraft.core.RegistrySetBuilder$BuildState
+[0212月2026 13:19:38.557] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/Minecraft%20MOD/IDEA/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[0212月2026 13:19:38.557] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/E:/Minecraft%20MOD/IDEA/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[0212月2026 13:19:38.559] [Worker-Main-1/DEBUG] [mixin/]: Mixing common.waypoints.ServerChunkCacheMixin from vanillabackport.mixins.json into net.minecraft.server.level.ServerChunkCache
+[0212月2026 13:19:38.620] [Worker-Main-1/DEBUG] [mixin/]: Mixing common.access.OverworldBiomesAccessor from vanillabackport.mixins.json into net.minecraft.data.worldgen.biome.OverworldBiomes
+[0212月2026 13:19:38.620] [Worker-Main-1/DEBUG] [mixin/]: Renaming @Invoker method callGlobalOverworldGeneration(Lnet/minecraft/world/level/biome/BiomeGenerationSettings$Builder;)V to callGlobalOverworldGeneration_$md$843f72$0 in vanillabackport.mixins.json:common.access.OverworldBiomesAccessor
+[0212月2026 13:19:38.648] [Worker-Main-1/DEBUG] [mixin/]: Mixing common.OverworldBiomeBuilderMixin from platform-common.mixins.json into net.minecraft.world.level.biome.OverworldBiomeBuilder
+[0212月2026 13:19:38.760] [main/DEBUG] [mixin/]: Mixing client.armor_trims.SpriteResourceLoaderMixin$PalettedPermutationsAccessor from vanillabackport.mixins.json into net.minecraft.client.renderer.texture.atlas.sources.PalettedPermutations
+[0212月2026 13:19:39.430] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id kaleidoscope_flora
+[0212月2026 13:19:39.939] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id kaleidoscope_flora finished after 507 ms
+[0212月2026 13:19:39.939] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id kaleidoscope_flora
+[0212月2026 13:19:40.040] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id kaleidoscope_flora finished after 101 ms
+[0212月2026 13:19:40.040] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[0212月2026 13:19:44.011] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 3969 ms
+[0212月2026 13:19:44.011] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Advancements
+[0212月2026 13:19:44.847] [main/INFO] [net.minecraft.data.DataGenerator/]: Advancements finished after 835 ms
+[0212月2026 13:19:44.847] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: kaleidoscope_flora
+[0212月2026 13:19:47.904] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: kaleidoscope_flora finished after 3057 ms
+[0212月2026 13:19:47.904] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 8473 ms
+[0212月2026 13:19:48.245] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 142, old count: 0, new count: 143, removed stale: 0, written: 142

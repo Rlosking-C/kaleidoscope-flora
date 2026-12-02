@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kaleidoscope_flora:item/tea_bag/sunflower_tea_bag"
+  }
+}

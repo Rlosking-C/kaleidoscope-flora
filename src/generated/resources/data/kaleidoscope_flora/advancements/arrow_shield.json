@@ -1,0 +1,33 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "five_blocked": {
+      "conditions": {
+        "event": "arrow_shield"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.arrow_shield.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:shield",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.arrow_shield"
+    }
+  },
+  "requirements": [
+    [
+      "five_blocked"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

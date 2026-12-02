@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "hungry_sip": {
+      "conditions": {
+        "event": "bread_of_life"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.bread_of_life.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:bread"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.bread_of_life"
+    }
+  },
+  "requirements": [
+    [
+      "hungry_sip"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

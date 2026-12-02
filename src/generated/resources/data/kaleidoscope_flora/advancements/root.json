@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "first_sip": {
+      "conditions": {
+        "count": 1
+      },
+      "trigger": "kaleidoscope_flora:drinks_tasted"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "kaleidoscope_flora:textures/advancement/background.png",
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "kaleidoscope_flora:when_the_wind_rises"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.root"
+    }
+  },
+  "requirements": [
+    [
+      "first_sip"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

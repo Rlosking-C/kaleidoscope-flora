@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "triple_double": {
+      "conditions": {
+        "event": "greedy_urn"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.greedy_urn.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "kaleidoscope_flora:voracious_urn"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.greedy_urn"
+    }
+  },
+  "requirements": [
+    [
+      "triple_double"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

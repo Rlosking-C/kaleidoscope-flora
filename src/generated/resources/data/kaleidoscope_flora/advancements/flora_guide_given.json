@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "given": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "given"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

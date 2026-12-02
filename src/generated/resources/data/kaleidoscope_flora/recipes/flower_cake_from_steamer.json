@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "cook_tick": 600,
+  "ingredient": {
+    "item": "kaleidoscope_flora:raw_flower_cake"
+  },
+  "result": {
+    "item": "kaleidoscope_flora:flower_cake"
+  }
+}

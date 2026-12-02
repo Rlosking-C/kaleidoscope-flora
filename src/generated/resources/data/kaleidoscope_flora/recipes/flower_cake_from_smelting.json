@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "kaleidoscope_flora:raw_flower_cake"
+  },
+  "result": "kaleidoscope_flora:flower_cake"
+}

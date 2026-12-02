@@ -1,0 +1,32 @@
+{
+  "parent": "kaleidoscope_flora:root",
+  "criteria": {
+    "dawn": {
+      "conditions": {
+        "event": "lullaby_dawn"
+      },
+      "trigger": "kaleidoscope_flora:flora_event"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancement.kaleidoscope_flora.lullaby_dawn.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "item": "kaleidoscope_flora:lullaby"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancement.kaleidoscope_flora.lullaby_dawn"
+    }
+  },
+  "requirements": [
+    [
+      "dawn"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

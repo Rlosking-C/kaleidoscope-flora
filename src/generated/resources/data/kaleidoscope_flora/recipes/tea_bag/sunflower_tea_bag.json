@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:sunflower"
+    },
+    "B": {
+      "item": "minecraft:glow_berries"
+    },
+    "C": {
+      "item": "minecraft:honey_bottle"
+    },
+    "T": {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BTC",
+    "AAA"
+  ],
+  "result": {
+    "item": "kaleidoscope_flora:sunflower_tea_bag"
+  },
+  "show_notification": true
+}
